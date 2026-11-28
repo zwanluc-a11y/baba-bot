@@ -1,0 +1,36 @@
+# CLAUDE.md – Baba Bot
+
+Inkoopbot voor trading cards (BabaYan Enterprise). Lees `PLAN.md` voor de architectuur, het datamodel en de fasering. Werk fase voor fase en stop na elke fase voor review.
+
+## Harde regels
+- **Geen bod zonder menselijke goedkeuring.** Een uitgaand bod kan alleen ontstaan vanuit een `approve`-actie van een ingelogde gebruiker. De enige uitzondering is de automatische afwijzing onder de drempel, en die is uit te zetten.
+- **Geen echte berichten versturen en geen betaalde API's aanroepen** (Claude live, prijsbronnen) zonder bevestiging van de gebruiker. Voor eval-runs met de Claude API is tot €5 per run goedgekeurd.
+- **Geen scraper** (Collectosk of anders) zonder expliciete bevestiging dat we toestemming hebben.
+- **Nooit een prijs verzinnen.** Geen comps betekent `no_data` en een mens beoordeelt. Een indicatieve waarde (afgeleid van andere parallels) wordt altijd zichtbaar gelabeld en nooit automatisch aangeboden.
+- **Extractie gokt niet.** Wat niet zichtbaar is, wordt `null` of krijgt een lage confidence.
+- **Secrets alleen in `.env`.** Nooit in code, logs, fixtures of commits. Nieuwe variabelen komen ook in `.env.example`.
+- **Niets faalt stil.** Externe fouten geven status `waiting_external` of `error` met een reden.
+
+## Conventies
+- TypeScript strict, ESM, pnpm. Nuxt 4 (`app/` frontend, `server/` API). Postgres met Drizzle. pg-boss voor jobs. Vitest voor tests.
+- `core/` is framework-vrij: geen imports uit Nuxt, `db/` of `adapters/`. Afhankelijkheden gaan via interfaces in `core/ports/`.
+- Elke externe dienst heeft een adapter in `adapters/<soort>/` met een mock- of replay-variant. Welke actief is, kies je via env (bijvoorbeeld `PRICE_PROVIDERS=mock`).
+- Externe calls lopen via `core/infra` (cache, rate limit, kostenregistratie in `api_costs`).
+- Bedragen in **euro-centen als integer** (`*_cents`) in DB en logica. Pas in de UI formatteren.
+- Alle drempels, percentages en termijnen komen uit de config (`core/config`, versioned in `config_versions`). Nooit hardcoden.
+- Een nieuwe categorie komt in `core/categories/<naam>/` en wordt geregistreerd in `registry.ts`.
+- Extractie-prompts zijn versioned (`PROMPT_VERSION`). Na een wijziging: eval draaien en de resultaten vergelijken.
+- Claude API: officiële SDK `@anthropic-ai/sdk`, model uit env (`VISION_MODEL`, standaard `claude-opus-5-5`), structured outputs via `output_config.format`, adaptive thinking (staat standaard aan), effort instelbaar, server-side fallback bij een refusal. Controleer bij twijfel de actuele docs.
+- Teksten voor gebruikers: Nederlands als hoofdtaal, Engels als tweede taal. Elk bod bevat "onder voorbehoud van controle bij ontvangst".
+- Code, identifiers en commitberichten in het Engels. Documentatie en templates mogen Nederlands zijn.
+
+## Commando's (aanvullen zodra ze bestaan)
+- `pnpm dev`: dashboard
+- `pnpm worker`: pipeline-worker
+- `pnpm test`: Vitest
+- `pnpm eval [--live]`: eval op `fixtures/cards/` (zonder `--live` met replay, gratis)
+- `pnpm db:migrate`: migraties
+- `docker compose up -d db`: lokale Postgres
+
+## Git
+- Kleine, duidelijke commits. Branch per fase (`phase-1-extraction`, …), merge na review.
