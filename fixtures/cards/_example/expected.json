@@ -1,0 +1,22 @@
+{
+  "description": "Voorbeeld: kopieer deze map naar fixtures/cards/<korte-naam>/ en zet front.jpg + back.jpg ernaast.",
+  "fields": {
+    "category": "football",
+    "manufacturer": "Topps",
+    "season_or_year": "2025-26",
+    "set_name": ["Chrome UEFA Club Competitions", "Topps Chrome UEFA Club Competitions"],
+    "card_number": "64",
+    "player": "Lamine Yamal",
+    "team": ["FC Barcelona", "Barcelona"],
+    "insert_name": null,
+    "parallel": "Gold Refractor",
+    "parallel_observed_keywords": ["gold"],
+    "serial_number": "23/50",
+    "print_run": 50,
+    "autograph": "none",
+    "relic": "none",
+    "graded": null
+  },
+  "canonical_name": "2025-26 Topps Chrome UEFA Club Competitions #64 Lamine Yamal Gold Refractor /50",
+  "notes": "Laat een veld weg als je het zelf niet zeker weet: dan wordt het niet gescoord."
+}
