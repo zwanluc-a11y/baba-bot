@@ -5,6 +5,5 @@ dist/
 .env
 .env.*
 !.env.example
-eval-results/
 storage/
 *.log
