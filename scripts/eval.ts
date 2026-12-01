@@ -43,6 +43,7 @@ const { values: args } = parseArgs({
     only: { type: 'string' },
     'max-cost-eur': { type: 'string' },
     'confident-threshold': { type: 'string', default: '0.8' },
+    checklists: { type: 'string', default: 'data/checklists' },
   },
 })
 
@@ -76,7 +77,7 @@ console.log(
 const provider = createVisionProvider(env, CARDS_DIR)
 const allScores: (FieldScore & { slug: string })[] = []
 const allIdentity: (IdentityScore & { slug: string })[] = []
-const checklist = new LocalJsonChecklistProvider(path.resolve('data/checklists'))
+const checklist = new LocalJsonChecklistProvider(path.resolve(args.checklists!))
 const perCard: Record<string, unknown>[] = []
 let totalCostEur = 0
 let totalMs = 0

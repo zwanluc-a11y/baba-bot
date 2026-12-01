@@ -163,3 +163,33 @@ describe('matchChecklist', () => {
     expect(r.flags).toContain('season_from_checklist')
   })
 })
+
+describe('matchChecklist: checklist numbers differ from the printed code', () => {
+  // SYNTHETIC: mimics a checklist that numbers inserts 1..N instead of the printed "AM-KM".
+  const select = checklistSetSchema.parse({
+    category: 'football', manufacturer: 'Panini', season: '2025-26', name: 'Select Road to FIFA World Cup 2026', source: 'synthetic-test',
+    subsets: [
+      { name: 'Terrace', kind: 'base', autograph: 'none', relic: 'none', cards: [{ number: '80', player: 'Kylian Mbappé', team: 'France' }], parallels: [{ name: 'Silver', print_run: null }] },
+      { name: 'Signatures', kind: 'insert', relic: 'none', cards: [{ number: '3', player: 'Kylian Mbappé', team: 'France' }], parallels: [] },
+      { name: 'Autographed Memorabilia', kind: 'insert', cards: [{ number: '7', player: 'Kylian Mbappé', team: 'France' }], parallels: [{ name: 'Gold', print_run: 10 }] },
+    ],
+  })
+  const autoRelic = ext({
+    set_name: t('Select Road to FIFA World Cup 2026'), card_number: t('AM-KM'), player: t('Kylian Mbappé'), insert_name: t(null),
+    parallel_observed: t('silver prizm'), serial_number: t(null), print_run: n(null),
+    autograph: { value: null, confidence: 0.5, evidence: 'blue ink signature, sticker vs on-card unclear', source: 'photo' },
+    relic: { value: 'jersey', confidence: 0.9, evidence: 'jersey swatch', source: 'photo' },
+  })
+
+  it('does not fall back to a base card when the photo shows an autograph and a relic', () => {
+    const r = matchChecklist(autoRelic, [select], cfg)
+    expect(r.resolved?.subset).toBe('Autographed Memorabilia')
+    expect(r.resolved?.number).toBe('7')
+    expect(r.flags).toContain('card_number_differs')
+  })
+
+  it('uses the printed prefix initials to choose between autograph subsets', () => {
+    const r = matchChecklist({ ...autoRelic, relic: { value: null, confidence: 0, evidence: null, source: 'none' } }, [select], cfg)
+    expect(r.resolved?.subset).toBe('Autographed Memorabilia')
+  })
+})

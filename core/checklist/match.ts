@@ -23,6 +23,7 @@ export type MatchFlag =
   | 'autograph_from_checklist'
   | 'autograph_conflict'
   | 'season_from_checklist'
+  | 'card_number_differs'
 
 export interface VariantCandidate {
   label: string
@@ -84,7 +85,9 @@ function seasonScore(extracted: string | null, set: string): number {
   }
   const a = years(e)
   const b = years(s)
-  return a.some((y) => b.includes(y)) ? 0.8 : 0
+  if (a.some((y) => b.includes(y))) return 0.8
+  // Copyright year on the card is often one year off the product year (e.g. © 2024, released 2025).
+  return a.some((y) => b.some((z) => Math.abs(y - z) === 1)) ? 0.4 : 0
 }
 
 function nameScore(extracted: string | null, set: ChecklistSet): number {
@@ -105,21 +108,46 @@ interface CardHit {
 function findCards(set: ChecklistSet, ext: Extraction): CardHit[] {
   const num = ext.card_number.value ? normCardNumber(ext.card_number.value) : null
   const player = ext.player.value
-  const hits: CardHit[] = []
+  const byNumber: CardHit[] = []
+  const byPlayer: CardHit[] = []
   for (const subset of set.subsets) {
     for (const card of subset.cards) {
       const playerSim = player ? similarity(player, card.player) : 0
-      if (num && card.number && normCardNumber(card.number) === num) hits.push({ subset, card, how: 'number', playerSim })
-      else if (!num && playerSim >= 0.8) hits.push({ subset, card, how: 'player', playerSim })
+      if (num && card.number && normCardNumber(card.number) === num) byNumber.push({ subset, card, how: 'number', playerSim })
+      else if (playerSim >= 0.8) byPlayer.push({ subset, card, how: 'player', playerSim })
     }
   }
-  // Prefer the subset whose name matches the extracted insert name
+  // Number first. Without a number match, fall back to the player (some checklists number
+  // inserts differently from what is printed on the card, e.g. "7" vs "AM-KM"). A fallback hit
+  // must fit what the photo shows: an autographed or relic card cannot be a plain base card.
+  const hits = byNumber.length ? byNumber : byPlayer.filter((h) => fitsFeatures(h.subset, ext))
   const insert = ext.insert_name.value
-  return hits.sort((a, b) => {
-    const ia = insert && a.subset.name ? similarity(insert, a.subset.name) : 0
-    const ib = insert && b.subset.name ? similarity(insert, b.subset.name) : 0
-    return b.playerSim + ib - (a.playerSim + ia)
-  })
+  const rank = (h: CardHit) =>
+    h.playerSim + 1.5 * (insert && h.subset.name ? similarity(insert, h.subset.name) : 0) + prefixFit(num, h.subset.name)
+  return hits.sort((a, b) => rank(b) - rank(a))
+}
+
+const SIGNED = /signature|signed|autograph|ink/i
+
+/** Could this subset be the card on the photo, given visible autograph/relic? */
+function fitsFeatures(subset: ChecklistSubset, ext: Extraction): boolean {
+  const showsAuto = ext.autograph.value === 'sticker' || ext.autograph.value === 'on_card' || (ext.autograph.value === null && SIGNED.test(ext.autograph.evidence ?? ''))
+  const showsRelic = ext.relic.value !== null && ext.relic.value !== 'none'
+  const noAuto = ext.autograph.value === 'none' && ext.autograph.confidence >= 0.8
+  const noRelic = ext.relic.value === 'none' && ext.relic.confidence >= 0.8
+  if (showsAuto && subset.autograph === 'none') return false
+  if (showsRelic && subset.relic === 'none') return false
+  if (noAuto && subset.autograph && subset.autograph !== 'none') return false
+  if (noRelic && subset.relic && subset.relic !== 'none') return false
+  return true
+}
+
+/** "AM-KM" fits "Autographed Memorabilia" (initials), "FSA-LY" fits "Future Stars Autographs". */
+function prefixFit(num: string | null, subsetName: string | null): number {
+  const prefix = num && /^([A-Z]{1,5})-/.exec(num)?.[1]
+  if (!prefix || !subsetName) return 0
+  const initials = normText(subsetName).split(' ').map((w) => w[0]).join('').toUpperCase()
+  return initials === prefix ? 1 : initials.startsWith(prefix) || prefix.startsWith(initials) ? 0.5 : 0
 }
 
 /** Printed number on the card (from serial "07/25" or print_run). */
@@ -259,6 +287,7 @@ export function matchChecklist(ext: Extraction, sets: ChecklistSet[], cfg: Cfg):
   }
 
   if (ext.season_or_year.value && normSeason(ext.season_or_year.value) !== normSeason(set.season)) flags.push('season_from_checklist')
+  if (hit.how === 'player' && ext.card_number.value) flags.push('card_number_differs')
 
   const resolved: ResolvedCard = {
     category: set.category,
