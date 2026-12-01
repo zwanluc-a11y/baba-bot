@@ -46,7 +46,7 @@ export function parseTitle(title: string): { season: string; manufacturer: strin
   return { season, manufacturer, name: rest.trim() }
 }
 
-const ENTRY = /^(?:(?<num>(?=[A-Z0-9-]*\d)[A-Z0-9]+(?:-[A-Z0-9]+)*|[A-Z]{1,5}-[A-Z0-9]+)\s+)?(?<player>.+?)(?:\s+\((?<team>[^()]*)\))?(?:\s+-\s+(?<tag>[A-Z]{1,4}))?(?:\s+[–-]\s+(?<pr>\d+\/\d+|\/\d+))?\s*$/
+const ENTRY = /^(?:(?<num>(?=[A-Z0-9-]*\d)[A-Z0-9]+(?:-[A-Z0-9]+)*|[A-Z]{1,5}-[A-Z0-9]+)\s+)?(?<player>.+?)(?:\s+\((?<team>[^()]*)\))?(?:\s+[–-]\s+(?<tag>[A-Z]{1,4}))?(?:\s+[–-]\s+(?<pr>\d+\/\d+|\/\d+))?\s*$/
 
 export function parseCardEntry(raw: string): { number: string | null; player: string; team?: string; rookie: boolean; printRun: number | null } | null {
   const rookie = /alt="\s*RC\s*"/i.test(raw)
@@ -56,7 +56,7 @@ export function parseCardEntry(raw: string): { number: string | null; player: st
   if (!m?.groups) return null
   const g = m.groups
   const pr = g.pr ? Number(g.pr.split('/').pop()) : null
-  return { number: g.num ?? null, player: g.player!.trim(), ...(g.team ? { team: g.team.trim() } : {}), rookie, printRun: pr }
+  return { number: g.num ?? null, player: g.player!.trim(), ...(g.team ? { team: g.team.trim() } : {}), rookie: rookie || g.tag === 'RC', printRun: pr }
 }
 
 export function parseParallel(raw: string): { name: string; print_run: number | null } | null {
@@ -175,19 +175,25 @@ const LEGACY_TAB_KIND: Record<string, { kind: 'base' | 'insert'; auto: boolean; 
 }
 
 function parseLegacyChecklist(html: string): { subsets: ChecklistSubset[]; tabs: Record<string, string[]> } | null {
-  const at = html.search(/<h2[^>]*>\s*Checklist\s*<\/h2>/i)
+  const at = html.search(/<h2[^>]*>\s*Checkliste?\s*<\/h2>/i)
   if (at < 0) return null
   const seg = html.slice(at)
   const titles = [...seg.matchAll(/<span class="kt-title-text"[^>]*>([\s\S]*?)<\/span>/g)].map((m) => decode(m[1]!.replace(/<[^>]+>/g, '')).trim())
-  const panels = seg.split(/<div class="wp-block-kadence-tab kt-tab-inner-content kt-inner-tab-(\d+)[^"]*"[^>]*>/)
-  if (panels.length < 3) return null
+  let panels = seg.split(/<div class="wp-block-kadence-tab kt-tab-inner-content kt-inner-tab-(\d+)[^"]*"[^>]*>/)
+  // Oldest pages: no tabs, one list of <h3> subsets under the heading.
+  if (panels.length < 3) {
+    const after = seg.slice(seg.indexOf('</h2>') + 5)
+    const end = after.search(/<h2[^>]*>/)
+    panels = ['', '1', end >= 0 ? after.slice(0, end) : after]
+    titles.splice(0, titles.length, '(no tabs)')
+  }
   const subsets: ChecklistSubset[] = []
   const tabs: Record<string, string[]> = {}
   for (let i = 1; i < panels.length; i += 2) {
     const title = titles[Number(panels[i]) - 1] ?? `tab ${panels[i]}`
     const kind = LEGACY_TAB_KIND[title.toLowerCase()]
     if (kind === null) continue // Teams view: duplicates
-    const meta = kind ?? { kind: 'insert' as const, auto: /autograph|signature/i.test(title), relic: /memorabilia|relic|swatch|kit/i.test(title) }
+    const tabMeta = kind ?? null
     tabs[title] = []
     let body = panels[i + 1] ?? ''
     const stop = body.search(/<h2[^>]*>/)
@@ -196,6 +202,12 @@ function parseLegacyChecklist(html: string): { subsets: ChecklistSubset[]; tabs:
       const name = decode(block.slice(0, block.indexOf('</h3>')).replace(/<[^>]+>/g, '')).trim()
       if (!name) continue
       tabs[title]!.push(name)
+      // Without tabs, infer from the subset title.
+      const meta = tabMeta ?? {
+        kind: /^base( set)?$/i.test(name) ? ('base' as const) : ('insert' as const),
+        auto: /autograph|signature|signed/i.test(name),
+        relic: /memorabilia|relic|swatch|patch|kit/i.test(name),
+      }
       const parallels = [...block.matchAll(/<li[^>]*>\s*<strong>([\s\S]*?)<\/strong>/g)]
         .map((m) => parseParallel(m[1]!))
         .filter((p): p is NonNullable<typeof p> => !!p)
