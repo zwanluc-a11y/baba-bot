@@ -1,0 +1,118 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v2",
+  "recordedAt": "2026-12-01T22:25:58.160Z",
+  "raw": {
+    "photo_check": {
+      "cards_visible_front": 1,
+      "cards_visible_back": 1,
+      "same_card_front_and_back": "yes",
+      "readable": true,
+      "issues": [
+        "front photo slightly blurry",
+        "glare on front over player name area",
+        "card inside magnetic holder, reducing detail for condition"
+      ]
+    },
+    "scope": {
+      "is_sticker": false,
+      "is_match_attax_or_similar_game_card": false,
+      "looks_like_reprint_or_custom": false,
+      "notes": "Licensed Topps Chrome autograph card in a magnetic one-touch holder with a 'Baba Yan Enterprise' breaker sticker on top; the holder is not a grading slab."
+    },
+    "category": {
+      "value": "football",
+      "confidence": 0.99,
+      "evidence": "PSG / UEFA Champions League football card; back: 'Topps Chrome Sapphire UEFA Club Competitions'"
+    },
+    "manufacturer": {
+      "value": "Topps",
+      "confidence": 0.98,
+      "evidence": "front top left 'Topps Chrome' logo; back Topps logo and copyright line"
+    },
+    "season_or_year": {
+      "value": "2025/26",
+      "confidence": 0.95,
+      "evidence": "back: 'from TOPPS CHROME SAPPHIRE UEFA CLUB COMPETITIONS 2025/26'; copyright line '© 2026'"
+    },
+    "set_name": {
+      "value": "Chrome Sapphire UEFA Club Competitions",
+      "confidence": 0.93,
+      "evidence": "back: 'from TOPPS CHROME SAPPHIRE UEFA CLUB COMPETITIONS 2025/26'"
+    },
+    "card_number": {
+      "value": "CA-OD",
+      "confidence": 0.92,
+      "evidence": "back top center: 'CA-OD'"
+    },
+    "player": {
+      "value": "Ousmane Dembélé",
+      "confidence": 0.97,
+      "evidence": "back: 'OUSMANE DEMBÉLÉ'; front: 'DEMBÉLÉ' partly obscured by glare"
+    },
+    "team": {
+      "value": "Paris Saint-Germain",
+      "confidence": 0.97,
+      "evidence": "back: 'PARIS SAINT-GERMAIN'; PSG crest on front and back"
+    },
+    "insert_name": {
+      "value": "Autograph Card",
+      "confidence": 0.6,
+      "evidence": "back: 'AUTOGRAPH CARD'; front: 'Topps Certified Autograph Issue'"
+    },
+    "parallel_observed": {
+      "value": "orange sapphire border with cracked-ice/shattered pattern",
+      "confidence": 0.7,
+      "evidence": "front: orange border with a faceted shattered pattern; colour as seen in the photo, and sheen is hard to judge through the holder"
+    },
+    "serial_number": {
+      "value": "07/25",
+      "confidence": 0.85,
+      "evidence": "front right, below the signature area: '07/25' in gold print"
+    },
+    "print_run": {
+      "value": 25,
+      "confidence": 0.85,
+      "evidence": "front serial '07/25'"
+    },
+    "autograph": {
+      "value": "on_card",
+      "confidence": 0.7,
+      "evidence": "front: blue ink signature on the white signature panel, with no sticker outline visible; the front photo is slightly blurry"
+    },
+    "relic": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "no memorabilia window visible on front or back"
+    },
+    "graded": {
+      "is_graded": false,
+      "company": "",
+      "grade": "",
+      "cert_number": "",
+      "confidence": 0.97,
+      "evidence": "magnetic one-touch holder with a breaker sticker, and no grading label"
+    },
+    "condition_notes": {
+      "corners": "Appear sharp where visible; detail is limited by the holder and blur.",
+      "edges": "No obvious chipping visible; detail is limited.",
+      "surface": "No obvious scratches or dents visible; glare and blur limit inspection.",
+      "centering": "Front roughly 50/50 left/right and about 50/50 top/bottom (estimate).",
+      "summary": "Card appears clean with no obvious defects, but the holder, blur and glare prevent a detailed assessment.",
+      "confidence": 0.4,
+      "evidence": "front and back photos through a magnetic holder; front slightly blurry with glare"
+    }
+  },
+  "usage": {
+    "provider": "anthropic",
+    "operation": "extract",
+    "model": "claude-opus-5-5",
+    "inputTokens": 4783,
+    "outputTokens": 1840,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3596,
+    "costUsd": 0.073912,
+    "durationMs": 26827
+  },
+  "servedByFallback": false
+}

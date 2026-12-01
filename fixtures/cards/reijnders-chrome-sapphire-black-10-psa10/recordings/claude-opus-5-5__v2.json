@@ -1,0 +1,118 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v2",
+  "recordedAt": "2026-12-01T22:27:42.773Z",
+  "raw": {
+    "photo_check": {
+      "cards_visible_front": 1,
+      "cards_visible_back": 1,
+      "same_card_front_and_back": "yes",
+      "readable": true,
+      "issues": [
+        "photos taken at an angle",
+        "slab reflections/glare on back",
+        "serial number on front partly faint"
+      ]
+    },
+    "scope": {
+      "is_sticker": false,
+      "is_match_attax_or_similar_game_card": false,
+      "looks_like_reprint_or_custom": false,
+      "notes": "PSA-graded Topps Chrome football card; the PSA cert number 138733963 matches on the front and back labels."
+    },
+    "category": {
+      "value": "football",
+      "confidence": 0.98,
+      "evidence": "AC Milan player, UEFA Champions League logos, Topps Chrome branding"
+    },
+    "manufacturer": {
+      "value": "Topps",
+      "confidence": 0.97,
+      "evidence": "front 'Topps Chrome' logo; back 'topps' logo and copyright line; slab label 'TOPPS'"
+    },
+    "season_or_year": {
+      "value": "2024-25",
+      "confidence": 0.92,
+      "evidence": "slab label '2024-25'; back copyright line reads '© 2025 THE TOPPS COMPANY'"
+    },
+    "set_name": {
+      "value": "Chrome Sapphire UEFA Club Competitions",
+      "confidence": 0.72,
+      "evidence": "slab label 'TOPPS SAPPHIRE UCC' plus front 'Topps Chrome' logo; 'Sapphire' itself is not printed on the card"
+    },
+    "card_number": {
+      "value": "139",
+      "confidence": 0.97,
+      "evidence": "back, purple circle: '139'; slab label '#139'"
+    },
+    "player": {
+      "value": "Tijjani Reijnders",
+      "confidence": 0.98,
+      "evidence": "front bottom 'TIJJANI REIJNDERS'; back header; slab label"
+    },
+    "team": {
+      "value": "AC Milan",
+      "confidence": 0.97,
+      "evidence": "back: 'AC MILAN • MIDFIELDER'; club crest on front"
+    },
+    "insert_name": {
+      "value": "",
+      "confidence": 0.8,
+      "evidence": "no insert name printed; appears to be a base card design"
+    },
+    "parallel_observed": {
+      "value": "black border with shattered/crystal refractor pattern visible at bottom",
+      "confidence": 0.75,
+      "evidence": "front shows a black background and a sparkling shattered pattern near the bottom; slab label reads 'BLACK'"
+    },
+    "serial_number": {
+      "value": "04/10",
+      "confidence": 0.8,
+      "evidence": "front, bottom left next to crest: '04/10' (first digit faint)"
+    },
+    "print_run": {
+      "value": 10,
+      "confidence": 0.88,
+      "evidence": "front serial '/10'"
+    },
+    "autograph": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "no signature or sticker visible on the front"
+    },
+    "relic": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "no memorabilia window visible"
+    },
+    "graded": {
+      "is_graded": true,
+      "company": "PSA",
+      "grade": "10",
+      "cert_number": "138733963",
+      "confidence": 0.97,
+      "evidence": "PSA slab label: 'GEM MT 10', cert '138733963' (also on back label)"
+    },
+    "condition_notes": {
+      "corners": "appear sharp through the slab",
+      "edges": "appear clean, with no visible chipping",
+      "surface": "no visible scratches or print lines; slab reflections limit inspection",
+      "centering": "front roughly 50/50 left/right and 50/50 top/bottom; estimate is limited by the angled photo",
+      "summary": "Card appears in gem condition, consistent with its PSA 10 grade.",
+      "confidence": 0.55,
+      "evidence": "angled photos through the slab, with glare"
+    }
+  },
+  "usage": {
+    "provider": "anthropic",
+    "operation": "extract",
+    "model": "claude-opus-5-5",
+    "inputTokens": 4783,
+    "outputTokens": 1741,
+    "cacheReadTokens": 3596,
+    "cacheWriteTokens": 0,
+    "costUsd": 0.054671199999999996,
+    "durationMs": 22083
+  },
+  "servedByFallback": false
+}
