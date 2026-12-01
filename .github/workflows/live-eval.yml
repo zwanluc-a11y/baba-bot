@@ -1,0 +1,96 @@
+# Live eval op GitHub Actions.
+# Eenmalig: repo → Settings → Secrets and variables → Actions → New repository secret
+#           Name: ANTHROPIC_API_KEY   Secret: je Claude API-sleutel
+# Draaien:  repo → Actions → "Live eval" → Run workflow → kies branch → Run.
+# Resultaat: opnames + eval-resultaat worden teruggecommit op dezelfde branch,
+#            en het rapport staat in de samenvatting van de run.
+name: Live eval
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Claude-model
+        default: claude-opus-5-5
+        required: true
+      effort:
+        description: Effort (low, medium, high, xhigh, max)
+        default: high
+        required: true
+      max_cost_eur:
+        description: Maximaal budget in euro voor deze run
+        default: '5'
+        required: true
+      only:
+        description: Optioneel, één fixture-map (bijv. mbappe-select-fifa-field-level-zebra)
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-eval
+  cancel-in-progress: false
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm test
+
+      - name: Check API key
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::Repository secret ANTHROPIC_API_KEY ontbreekt (Settings → Secrets and variables → Actions)."
+            exit 1
+          fi
+
+      - name: Run live eval
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          VISION_BASE_URL: https://api.anthropic.com
+          IN_MODEL: ${{ inputs.model }}
+          IN_EFFORT: ${{ inputs.effort }}
+          IN_MAX_COST: ${{ inputs.max_cost_eur }}
+          IN_ONLY: ${{ inputs.only }}
+        run: |
+          set -o pipefail
+          args=(--live --model "$IN_MODEL" --effort "$IN_EFFORT" --max-cost-eur "$IN_MAX_COST")
+          if [ -n "$IN_ONLY" ]; then args+=(--only "$IN_ONLY"); fi
+          pnpm -s eval "${args[@]}" | tee eval-output.txt
+          {
+            echo '## Live eval'
+            echo '```'
+            cat eval-output.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit recordings and results
+        if: always()
+        env:
+          IN_MODEL: ${{ inputs.model }}
+          IN_EFFORT: ${{ inputs.effort }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fixtures/cards/*/recordings eval-results 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Niets om te committen."
+          else
+            git commit -m "Record live eval results ($IN_MODEL, effort $IN_EFFORT)"
+            git push
+          fi
