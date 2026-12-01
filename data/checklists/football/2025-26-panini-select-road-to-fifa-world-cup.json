@@ -1,0 +1,35 @@
+{
+  "category": "football",
+  "manufacturer": "Panini",
+  "season": "2025-26",
+  "name": "Select Road to FIFA World Cup",
+  "aliases": [
+    "Select Road to FIFA World Cup 2026",
+    "Select Road to FIFA World Cup 2026 Soccer",
+    "Panini Select Road to FIFA World Cup"
+  ],
+  "source": "manual (bevestigd door BabaYan op basis van eigen kaarten, 2026-12)",
+  "partial": true,
+  "subsets": [
+    {
+      "name": "Autograph Memorabilia",
+      "kind": "insert",
+      "autograph": "sticker",
+      "relic": "jersey",
+      "cards": [
+        {
+          "number": "AM-KM",
+          "player": "Kylian Mbappé",
+          "team": "France"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Silver Prizm",
+          "print_run": null,
+          "finish_hint": "silver prizm"
+        }
+      ]
+    }
+  ]
+}

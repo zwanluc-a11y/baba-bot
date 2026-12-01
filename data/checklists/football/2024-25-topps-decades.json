@@ -1,0 +1,35 @@
+{
+  "category": "football",
+  "manufacturer": "Topps",
+  "season": "2024-25",
+  "name": "Decades",
+  "aliases": [
+    "Topps Decades",
+    "Decades UEFA Champions League",
+    "Topps Decades UEFA Champions League"
+  ],
+  "source": "manual (bevestigd door BabaYan op basis van eigen kaarten, 2026-12)",
+  "partial": true,
+  "subsets": [
+    {
+      "name": "Silky Skills",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Ryan Giggs",
+          "team": "Manchester United"
+        }
+      ],
+      "parallels": [
+        {
+          "name": null,
+          "print_run": 1,
+          "finish_hint": "gold"
+        }
+      ]
+    }
+  ]
+}

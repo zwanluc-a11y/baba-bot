@@ -1,0 +1,45 @@
+{
+  "category": "football",
+  "manufacturer": "Panini",
+  "season": "2024-25",
+  "name": "Select FIFA",
+  "aliases": [
+    "Select FIFA Soccer",
+    "Panini Select FIFA",
+    "Select"
+  ],
+  "source": "manual (bevestigd door BabaYan op basis van eigen kaarten, 2026-12)",
+  "partial": true,
+  "subsets": [
+    {
+      "name": "Field Level",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "221",
+          "player": "Lamine Yamal",
+          "team": "Spain"
+        },
+        {
+          "number": "209",
+          "player": "Kylian Mbappé",
+          "team": "Real Madrid"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Winter Camo",
+          "print_run": 30,
+          "finish_hint": "camo blue white"
+        },
+        {
+          "name": "Zebra",
+          "print_run": null,
+          "finish_hint": "zebra"
+        }
+      ]
+    }
+  ]
+}

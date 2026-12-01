@@ -1,0 +1,37 @@
+{
+  "category": "football",
+  "manufacturer": "Topps",
+  "season": "2025-26",
+  "name": "Chrome Sapphire UEFA Club Competitions",
+  "aliases": [
+    "Topps Chrome Sapphire UEFA Club Competitions",
+    "Chrome Sapphire UCC",
+    "Topps Sapphire UCC",
+    "Sapphire UCC",
+    "Sapphire UEFA Club Competitions"
+  ],
+  "source": "manual (bevestigd door BabaYan op basis van eigen kaarten, 2026-12)",
+  "partial": true,
+  "subsets": [
+    {
+      "name": "Chrome Autographs",
+      "kind": "insert",
+      "autograph": "sticker",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "CA-OD",
+          "player": "Ousmane Dembélé",
+          "team": "Paris Saint-Germain"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Orange Sapphire",
+          "print_run": 25,
+          "finish_hint": "orange"
+        }
+      ]
+    }
+  ]
+}
