@@ -2,7 +2,7 @@
 
 Inkoopbot voor trading cards voor BabaYan Enterprise. Een particulier stuurt foto's (voor- en achterkant) via een chatkanaal. Het systeem herkent de kaart, zoekt vergelijkbare verkopen (comps) op en zet een biedvoorstel klaar voor het team. Pas na menselijke goedkeuring gaat het bod naar de inzender.
 
-Status: **plan, nog geen code**. Elke fase eindigt met een review-moment.
+Status (2026-12-01): fase 1 en 2 afgerond en gemerged; fase 3 gebouwd op `phase-3-pricing` (review volgt). Elke fase eindigt met een review-moment.
 
 ---
 

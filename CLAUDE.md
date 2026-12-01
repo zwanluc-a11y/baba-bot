@@ -31,10 +31,14 @@ Inkoopbot voor trading cards (BabaYan Enterprise). Lees `PLAN.md` voor de archit
 - `pnpm test`: Vitest
 - `pnpm eval [--live]`: eval op `fixtures/cards/` (zonder `--live` met replay, gratis)
 - `pnpm db:migrate`: migraties
-- `pnpm checklist:import [--url …]`: Collectosk-checklists importeren (beleefd, met cache)
+- `pnpm checklist:import [--url … | --sitemap]`: Collectosk-checklists importeren (beleefd, met cache)
+- `pnpm value`: hele keten op de fixtures (replay + synthetische prijzen), zonder DB
+- `pnpm intake <map> --submit` + `pnpm worker`: inzending via pg-boss door de pipeline
 - `docker compose up -d db`: lokale Postgres
 
 ## Tests & tooling
+- Prijzen in `fixtures/prices/` zijn SYNTHETISCH (verzonnen om zones te testen), nooit als marktdata presenteren.
+- Pipeline-test (`tests/pipeline.test.ts`) draait de hele keten op PGlite met een in-memory queue.
 - DB-tests draaien op PGlite (in-memory Postgres) met de echte migraties. Docker is niet nodig voor `pnpm test`.
 - Schema gewijzigd? Draai `pnpm db:generate` en commit de nieuwe migratie in `db/migrations/`.
 - `pnpm typecheck` controleert `core/`, `adapters/`, `db/`, `scripts/` en `tests/`. Nuxt-code wordt gecontroleerd via `nuxt build`/`nuxt typecheck`.
