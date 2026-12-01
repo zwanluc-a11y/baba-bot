@@ -39,6 +39,11 @@ describe('intake validation', () => {
     expect(codes).toEqual(['too_many_cards_in_photo', 'front_back_mismatch'])
   })
 
+  it('turns an unreadable vision verdict into an intake issue', () => {
+    const issues = validateVisionPhotoCheck({ cards_visible_front: 1, cards_visible_back: 1, same_card_front_and_back: true, readable: false, issues: ['back is blurry'] })
+    expect(issues).toEqual([{ code: 'unreadable', detail: 'back is blurry' }])
+  })
+
   it('maps file names to sides (nl + en)', () => {
     expect(sideFromFilename('IMG_voorkant.jpg')).toBe('front')
     expect(sideFromFilename('achter.png')).toBe('back')

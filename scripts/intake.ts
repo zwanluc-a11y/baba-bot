@@ -47,6 +47,7 @@ const ISSUE_TEXT_NL: Record<IntakeIssue['code'], string> = {
   too_blurry: 'De foto is niet scherp genoeg. Kun je hem opnieuw maken met goed licht en een stilgehouden camera?',
   too_many_cards_in_photo: 'Er staan meerdere kaarten op één foto. Wil je per kaart een aparte foto van voor- en achterkant sturen?',
   front_back_mismatch: 'De voor- en achterkant lijken niet bij dezelfde kaart te horen.',
+  unreadable: 'We kunnen niet alles goed lezen op de foto. Kun je hem opnieuw maken, scherp en zonder spiegeling?',
 }
 
 const vision = args.extract ? new AnthropicVisionProvider(visionEnvFromProcess({ provider: 'anthropic' })) : null
