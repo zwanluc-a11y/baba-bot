@@ -101,5 +101,6 @@ jobs:
             echo "Niets om te committen."
           else
             git commit -m "Record live eval results ($IN_MODEL, effort $IN_EFFORT)"
-            git push
+            # The branch may have moved while the eval ran: rebase our results commit on top.
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
           fi
