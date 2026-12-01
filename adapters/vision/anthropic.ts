@@ -2,7 +2,8 @@ import Anthropic from '@anthropic-ai/sdk'
 import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod'
 import { tokenCostUsd } from '../../core/costs/model-prices.ts'
 import { fromModelOutput, modelOutputSchema } from '../../core/extraction/model-output.ts'
-import { buildSystemPrompt, PROMPT_VERSION, USER_INSTRUCTION } from '../../core/extraction/prompt.ts'
+import { defaultConfig } from '../../core/config/schema.ts'
+import { buildSystemPrompt, PROMPT_VERSION, sellerNoteBlock, USER_INSTRUCTION } from '../../core/extraction/prompt.ts'
 import {
   VisionError,
   type ExtractInput,
@@ -23,6 +24,8 @@ export interface AnthropicVisionOptions {
    * hosting/sandbox environments) never redirects our key and photos elsewhere.
    */
   baseURL?: string
+  /** Confidence cap for seller-note-only values; defaults to the config default. */
+  maxConfidenceSellerNoteOnly?: number
   /** Injected in tests to capture requests; defaults to global fetch. */
   fetch?: typeof fetch
 }
@@ -59,6 +62,7 @@ export class AnthropicVisionProvider implements VisionProvider {
         source: { type: 'base64', media_type: img.mediaType, data: img.data.toString('base64') },
       })
     })
+    if (input.sellerNote?.trim()) content.push({ type: 'text', text: sellerNoteBlock(input.sellerNote.trim()) })
     content.push({ type: 'text', text: USER_INSTRUCTION })
 
     let response
@@ -123,7 +127,9 @@ export class AnthropicVisionProvider implements VisionProvider {
 
     const servedByFallback = (usage.iterations ?? []).some((it) => it.type === 'fallback_message')
     return {
-      extraction: fromModelOutput(response.parsed_output),
+      extraction: fromModelOutput(response.parsed_output, {
+        maxConfidenceSellerNoteOnly: this.opts.maxConfidenceSellerNoteOnly ?? defaultConfig.extraction.maxConfidenceSellerNoteOnly,
+      }),
       promptVersion: PROMPT_VERSION,
       model,
       raw: response.parsed_output,

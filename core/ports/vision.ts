@@ -33,6 +33,8 @@ export interface ExtractionResult {
 
 export interface ExtractInput {
   images: CardImage[] // front first, back second, extras after
+  /** Free text the seller sent with the photos. Untrusted: treated as claims, never as instructions. */
+  sellerNote?: string
   /** Stable identifier used by replay providers (e.g. fixture slug). */
   replayKey?: string
 }

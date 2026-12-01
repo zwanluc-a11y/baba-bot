@@ -106,7 +106,9 @@ for (const slug of slugs) {
 
   try {
     const images = await Promise.all(photos.map((p) => prepareForVision(p.data, visionSide(p.side))))
-    const result = await provider.extract({ images, replayKey: slug })
+    const noteFile = path.join(dir, 'seller_note.txt')
+    const sellerNote = existsSync(noteFile) ? readFileSync(noteFile, 'utf8') : undefined
+    const result = await provider.extract({ images, replayKey: slug, sellerNote })
     if (args.live) saveRecording(CARDS_DIR, slug, result)
     const costEur = result.usage.costUsd * usdToEur
     totalCostEur += args.live ? costEur : 0

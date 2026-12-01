@@ -4,11 +4,12 @@
  *   pnpm intake ./mijn-kaart                # one card: front.jpg + back.jpg in the folder
  *   pnpm intake ./inzending                 # several cards: one subfolder per card
  *   pnpm intake ./mijn-kaart --extract      # + Claude extraction (paid API call, needs ANTHROPIC_API_KEY)
+ *   pnpm intake ./mijn-kaart --extract --note "on-card auto, /25"   # with the seller's text (or seller_note.txt in the folder)
  *
  * From phase 3 this goes through the ChannelAdapter + job queue. For now it calls the steps directly.
  */
 import 'dotenv/config'
-import { readdirSync, statSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import path from 'node:path'
 import { parseArgs } from 'node:util'
 import { loadCardDir, visionSide } from '../adapters/image/load-card-dir.ts'
@@ -20,7 +21,7 @@ import { validateCardPhotos, validateVisionPhotoCheck, type IntakeIssue } from '
 
 const { values: args, positionals } = parseArgs({
   allowPositionals: true,
-  options: { extract: { type: 'boolean', default: false } },
+  options: { extract: { type: 'boolean', default: false }, note: { type: 'string' } },
 })
 
 const root = positionals[0]
@@ -71,7 +72,9 @@ for (const dir of cardDirs) {
 
   if (vision) {
     const images = await Promise.all(photos.map((p) => prepareForVision(p.data, visionSide(p.side))))
-    const result = await vision.extract({ images })
+    const noteFile = path.join(dir, 'seller_note.txt')
+    const sellerNote = args.note ?? (existsSync(noteFile) ? readFileSync(noteFile, 'utf8') : undefined)
+    const result = await vision.extract({ images, sellerNote })
     const photoIssues = validateVisionPhotoCheck(result.extraction.photo_check)
     for (const i of photoIssues) console.log(`  ✗ ${i.code} → bot: "${ISSUE_TEXT_NL[i.code]}"`)
     console.log(JSON.stringify(result.extraction, null, 2))

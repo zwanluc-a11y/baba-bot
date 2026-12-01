@@ -10,11 +10,19 @@ import { z } from 'zod'
  * Note: structured outputs do not support numeric min/max in the JSON schema, so
  * confidence bounds are enforced in `normalizeExtraction` instead.
  */
+/**
+ * Where a value comes from. The seller's own text is an unverified claim: a reviewer must be
+ * able to see which values are proven by the photos and which only rest on what the seller said.
+ */
+export const SOURCES = ['photo', 'seller_note', 'photo_and_seller_note', 'none'] as const
+export type FieldSource = (typeof SOURCES)[number]
+
 function field<T extends z.ZodType>(value: T) {
   return z.object({
     value: value.nullable(),
     confidence: z.number(),
     evidence: z.string().nullable(),
+    source: z.enum(SOURCES),
   })
 }
 
@@ -92,17 +100,31 @@ export const EXTRACTION_FIELDS: ExtractionField[] = [
   'condition_notes',
 ]
 
+export interface NormalizeOptions {
+  /** Max confidence for a value that only rests on the seller's text (from AppConfig.extraction). */
+  maxConfidenceSellerNoteOnly?: number
+}
+
 /**
  * Post-processing that does not change meaning: clamp confidences to [0,1], force
- * confidence 0 for null values, and derive print_run from serial_number when the
- * serial is clearly visible (e.g. "23/99" → 99) but the model left print_run empty.
+ * confidence 0 for null values, cap values that only rest on the seller's text, and derive
+ * print_run from serial_number when the serial is visible (e.g. "23/99" → 99) but the model
+ * left print_run empty.
  */
-export function normalizeExtraction(input: Extraction): Extraction {
+export function normalizeExtraction(input: Extraction, opts: NormalizeOptions = {}): Extraction {
   const out = structuredClone(input)
   for (const key of EXTRACTION_FIELDS) {
-    const f = out[key] as { value: unknown; confidence: number }
+    const f = out[key] as { value: unknown; confidence: number; source: FieldSource }
     f.confidence = Number.isFinite(f.confidence) ? Math.min(1, Math.max(0, f.confidence)) : 0
-    if (f.value === null) f.confidence = 0
+    if (f.value === null) {
+      f.confidence = 0
+      f.source = 'none'
+    } else if (f.source === 'none') {
+      f.source = 'photo' // a value without a stated source was read from the photos
+    }
+    if (f.source === 'seller_note' && opts.maxConfidenceSellerNoteOnly !== undefined) {
+      f.confidence = Math.min(f.confidence, opts.maxConfidenceSellerNoteOnly)
+    }
   }
   const serial = out.serial_number.value
   if (serial && out.print_run.value === null) {
@@ -112,6 +134,7 @@ export function normalizeExtraction(input: Extraction): Extraction {
         value: Number(m[1]),
         confidence: out.serial_number.confidence,
         evidence: 'derived from serial_number',
+        source: out.serial_number.source,
       }
     }
   }

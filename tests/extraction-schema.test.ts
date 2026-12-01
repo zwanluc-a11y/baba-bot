@@ -11,8 +11,8 @@ describe('extraction schema', () => {
 
   it('clamps confidence and zeroes it for null values', () => {
     const e = makeExtraction({
-      player: { value: 'Lamine Yamal', confidence: 1.4, evidence: 'x' },
-      team: { value: null, confidence: 0.7, evidence: null },
+      player: { value: 'Lamine Yamal', confidence: 1.4, evidence: 'x', source: 'photo' },
+      team: { value: null, confidence: 0.7, evidence: null, source: 'none' },
     })
     const n = normalizeExtraction(e)
     expect(n.player.confidence).toBe(1)
@@ -21,8 +21,8 @@ describe('extraction schema', () => {
 
   it('derives print_run from a visible serial number', () => {
     const e = makeExtraction({
-      serial_number: { value: '07/99', confidence: 0.9, evidence: 'back' },
-      print_run: { value: null, confidence: 0, evidence: null },
+      serial_number: { value: '07/99', confidence: 0.9, evidence: 'back', source: 'photo' },
+      print_run: { value: null, confidence: 0, evidence: null, source: 'none' },
     })
     expect(normalizeExtraction(e).print_run).toMatchObject({ value: 99, confidence: 0.9 })
   })

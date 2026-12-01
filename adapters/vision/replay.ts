@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
+import { defaultConfig } from '../../core/config/schema.ts'
 import { fromModelOutput, modelOutputSchema } from '../../core/extraction/model-output.ts'
 import { PROMPT_VERSION } from '../../core/extraction/prompt.ts'
 import {
@@ -73,7 +74,7 @@ export class ReplayVisionProvider implements VisionProvider {
       throw new VisionError(`Recording ${file} does not match the current schema`, 'invalid_output', false)
     }
     return {
-      extraction: fromModelOutput(parsed.data),
+      extraction: fromModelOutput(parsed.data, { maxConfidenceSellerNoteOnly: defaultConfig.extraction.maxConfidenceSellerNoteOnly }),
       promptVersion: rec.promptVersion,
       model: rec.model,
       raw: rec.raw,

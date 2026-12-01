@@ -22,10 +22,10 @@ describe('model output (wire) schema', () => {
   it('converts sentinels to nulls', () => {
     const e = fromModelOutput(
       makeModelOutput({
-        card_number: { value: '', confidence: 0.9, evidence: 'no number printed' },
-        print_run: { value: 0, confidence: 0, evidence: '' },
-        serial_number: { value: '', confidence: 0, evidence: '' },
-        autograph: { value: 'unknown', confidence: 0.2, evidence: '' },
+        card_number: { value: '', confidence: 0.9, evidence: 'no number printed', source: 'photo' },
+        print_run: { value: 0, confidence: 0, evidence: '', source: 'none' },
+        serial_number: { value: '', confidence: 0, evidence: '', source: 'none' },
+        autograph: { value: 'unknown', confidence: 0.2, evidence: '', source: 'none' },
       }),
     )
     expect(e.card_number.value).toBeNull()
@@ -40,7 +40,7 @@ describe('model output (wire) schema', () => {
 
   it('maps a graded slab', () => {
     const e = fromModelOutput(
-      makeModelOutput({ graded: { is_graded: true, company: 'PSA', grade: '10', cert_number: '138733963', confidence: 0.97, evidence: 'label' } }),
+      makeModelOutput({ graded: { is_graded: true, company: 'PSA', grade: '10', cert_number: '138733963', confidence: 0.97, evidence: 'label', source: 'photo' } }),
     )
     expect(e.graded.value).toEqual({ company: 'PSA', grade: '10', cert_number: '138733963' })
   })

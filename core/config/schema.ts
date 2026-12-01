@@ -44,6 +44,8 @@ export const appConfigSchema = z.object({
   extraction: z.object({
     /** Below this confidence a field is treated as unknown downstream. */
     minFieldConfidence: z.number().min(0).max(1),
+    /** Cap for values that only rest on the seller's text, never on the photos. */
+    maxConfidenceSellerNoteOnly: z.number().min(0).max(1),
   }),
   retention: z.object({ noDealDays: z.number().int().positive() }),
 })
@@ -90,6 +92,6 @@ export const defaultConfig: AppConfig = appConfigSchema.parse({
   grading: { psa10ToRawFactor: 3, requireGoodCondition: true },
   submission: { maxCardsForAutoOffer: 10 },
   intake: { minShortEdgePx: 600, minSharpness: 60 },
-  extraction: { minFieldConfidence: 0.5 },
+  extraction: { minFieldConfidence: 0.5, maxConfidenceSellerNoteOnly: 0.6 },
   retention: { noDealDays: 30 },
 })

@@ -47,8 +47,8 @@ describe('scoreExtraction', () => {
     const s = scoreExtraction(
       expected,
       makeExtraction({
-        player: { value: 'Pedri', confidence: 0.9, evidence: 'x' },
-        card_number: { value: null, confidence: 0, evidence: null },
+        player: { value: 'Pedri', confidence: 0.9, evidence: 'x', source: 'photo' },
+        card_number: { value: null, confidence: 0, evidence: null, source: 'none' },
       }),
     )
     expect(s.find((x) => x.field === 'player')?.outcome).toBe('wrong')
@@ -58,7 +58,7 @@ describe('scoreExtraction', () => {
   it('counts a hallucinated insert as wrong and skips unknown fields', () => {
     const s = scoreExtraction(
       { fields: { insert_name: null } },
-      makeExtraction({ insert_name: { value: 'Future Stars', confidence: 0.6, evidence: 'x' } }),
+      makeExtraction({ insert_name: { value: 'Future Stars', confidence: 0.6, evidence: 'x', source: 'photo' } }),
     )
     expect(s.find((x) => x.field === 'insert_name')?.outcome).toBe('wrong')
     expect(s.find((x) => x.field === 'player')?.outcome).toBe('skipped')
@@ -72,7 +72,7 @@ describe('scoreExtraction', () => {
   })
 
   it('compares graded company and grade', () => {
-    const e = makeExtraction({ graded: { value: { company: 'PSA', grade: 'GEM MT 10', cert_number: '123' }, confidence: 0.9, evidence: 'x' } })
+    const e = makeExtraction({ graded: { value: { company: 'PSA', grade: 'GEM MT 10', cert_number: '123' }, confidence: 0.9, evidence: 'x', source: 'photo' } })
     const s = scoreExtraction({ fields: { graded: { company: 'psa', grade: '10' } } }, e)
     expect(s.find((x) => x.field === 'graded')?.outcome).toBe('correct')
   })
@@ -80,7 +80,7 @@ describe('scoreExtraction', () => {
 
 describe('summary and calibration', () => {
   it('flags confident wrong answers', () => {
-    const s = scoreExtraction(expected, makeExtraction({ player: { value: 'Pedri', confidence: 0.9, evidence: 'x' } }))
+    const s = scoreExtraction(expected, makeExtraction({ player: { value: 'Pedri', confidence: 0.9, evidence: 'x', source: 'photo' } }))
     const sum = summarize(s, 0.8)
     expect(sum.find((x) => x.field === 'player')).toMatchObject({ wrong: 1, confidentWrong: 1 })
     const cal = calibration(s)
