@@ -10,12 +10,19 @@ import {
   type VisionProvider,
 } from '../../core/ports/vision.ts'
 
+export const DEFAULT_BASE_URL = 'https://api.anthropic.com'
+
 export interface AnthropicVisionOptions {
   model: string
   effort: 'low' | 'medium' | 'high' | 'xhigh' | 'max'
   /** Server-side fallback when the primary model declines (refusal). */
   fallbacks: boolean
   apiKey?: string
+  /**
+   * API endpoint. Pinned explicitly so an environment-wide ANTHROPIC_BASE_URL (set by some
+   * hosting/sandbox environments) never redirects our key and photos elsewhere.
+   */
+  baseURL?: string
   /** Injected in tests to capture requests; defaults to global fetch. */
   fetch?: typeof fetch
 }
@@ -34,7 +41,12 @@ export class AnthropicVisionProvider implements VisionProvider {
     if (!opts.apiKey && !process.env.ANTHROPIC_API_KEY) {
       throw new VisionError('ANTHROPIC_API_KEY is not set', 'config', false)
     }
-    this.client = new Anthropic({ apiKey: opts.apiKey, maxRetries: 2, ...(opts.fetch ? { fetch: opts.fetch } : {}) })
+    this.client = new Anthropic({
+      apiKey: opts.apiKey,
+      baseURL: opts.baseURL ?? DEFAULT_BASE_URL,
+      maxRetries: 2,
+      ...(opts.fetch ? { fetch: opts.fetch } : {}),
+    })
   }
 
   async extract(input: ExtractInput): Promise<ExtractionResult> {

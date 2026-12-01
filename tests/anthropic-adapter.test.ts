@@ -62,6 +62,17 @@ describe('AnthropicVisionProvider (mocked HTTP)', () => {
     expect(err).toMatchObject({ kind: 'refusal', retryable: false })
   })
 
+  it('always calls api.anthropic.com, even when ANTHROPIC_BASE_URL points elsewhere', async () => {
+    const saved = process.env.ANTHROPIC_BASE_URL
+    process.env.ANTHROPIC_BASE_URL = 'https://proxy.example.invalid'
+    const { fn, calls } = fakeFetch({ ...baseResponse, stop_reason: 'end_turn', content: [{ type: 'text', text: JSON.stringify(makeExtraction()) }] })
+    const p = new AnthropicVisionProvider({ model: 'claude-opus-5-5', effort: 'high', fallbacks: false, apiKey: 'test', fetch: fn })
+    await p.extract({ images: [img] })
+    expect(new URL(calls[0]!.url).host).toBe('api.anthropic.com')
+    if (saved === undefined) delete process.env.ANTHROPIC_BASE_URL
+    else process.env.ANTHROPIC_BASE_URL = saved
+  })
+
   it('requires an API key', () => {
     const saved = process.env.ANTHROPIC_API_KEY
     delete process.env.ANTHROPIC_API_KEY
