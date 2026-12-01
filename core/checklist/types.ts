@@ -57,6 +57,8 @@ export const checklistSetSchema = z.object({
   source: z.string(),
   /** true when only part of the set is entered. */
   partial: z.boolean().default(false),
+  /** Date of the last import (importers only). */
+  imported_at: z.string().optional(),
   subsets: z.array(subsetSchema).min(1),
 })
 
