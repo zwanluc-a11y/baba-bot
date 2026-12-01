@@ -4,14 +4,34 @@
     "category": "football",
     "manufacturer": "Panini",
     "season_or_year": "2025-26",
-    "set_name": ["Select Road to FIFA World Cup 2026", "Select Road to FIFA World Cup", "Select Road to FIFA World Cup 2026 Soccer"],
+    "set_name": [
+      "Select Road to FIFA World Cup 2026",
+      "Select Road to FIFA World Cup",
+      "Select Road to FIFA World Cup 2026 Soccer"
+    ],
     "card_number": "AM-KM",
-    "player": ["Kylian Mbappé", "Kylian Mbappe"],
-    "team": ["France", "Frankrijk"],
+    "player": [
+      "Kylian Mbappé",
+      "Kylian Mbappe"
+    ],
+    "team": [
+      "France",
+      "Frankrijk"
+    ],
     "serial_number": null,
     "print_run": null,
     "relic": "jersey",
-    "graded": null
+    "graded": null,
+    "autograph": "sticker",
+    "insert_name": [
+      "Autograph Memorabilia",
+      "Autographed Memorabilia"
+    ],
+    "parallel": "Silver Prizm",
+    "parallel_observed_keywords": [
+      "silver"
+    ]
   },
-  "notes": "TE BEVESTIGEN: autograph (on_card of sticker?), insert_name (bijv. 'Autograph Memorabilia'), parallel (zilver Prizm? 'PRIZM' staat op de achterkant), en of de kaart echt niet genummerd is."
+  "notes": "Bevestigd door BabaYan: sticker auto, insert Autograph Memorabilia, parallel Silver Prizm, niet genummerd.",
+  "canonical_name": "2025-26 Panini Select Road to FIFA World Cup #AM-KM Kylian Mbappé Autograph Memorabilia Silver Prizm"
 }
