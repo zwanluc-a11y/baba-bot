@@ -20,7 +20,8 @@
     "db:migrate": "tsx scripts/migrate.ts",
     "checklist:import": "NODE_USE_ENV_PROXY=1 tsx scripts/import-collectosk.ts",
     "value": "tsx scripts/value.ts",
-    "worker": "tsx worker/index.ts"
+    "worker": "tsx worker/index.ts",
+    "ebay:probe": "tsx scripts/ebay-probe.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
