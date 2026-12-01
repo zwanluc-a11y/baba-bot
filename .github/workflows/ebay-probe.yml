@@ -1,0 +1,50 @@
+# Controleert eBay Marketplace Insights-toegang en toont per testkaart wat eBay teruggeeft.
+# Secrets: EBAY_CLIENT_ID, EBAY_CLIENT_SECRET (Settings → Secrets and variables → Actions).
+# Draaien: Actions → "eBay probe" → Run workflow → kies branch. Resultaat in de samenvatting;
+# eBay-data wordt niet in de repo opgeslagen.
+name: eBay probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      marketplaces:
+        description: eBay-marktplaatsen (komma-gescheiden)
+        default: EBAY_US
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check branch
+        run: |
+          if [ ! -f scripts/ebay-probe.ts ]; then
+            echo "::error::Deze branch bevat de eBay-probe nog niet. Kies phase-3-pricing."
+            exit 1
+          fi
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.28.0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Probe eBay
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          IN_MARKETPLACES: ${{ inputs.marketplaces }}
+        run: |
+          set -o pipefail
+          if [ -z "$EBAY_CLIENT_ID" ] || [ -z "$EBAY_CLIENT_SECRET" ]; then
+            echo "::error::Secrets EBAY_CLIENT_ID en/of EBAY_CLIENT_SECRET ontbreken."
+            exit 1
+          fi
+          pnpm -s ebay:probe --marketplaces "$IN_MARKETPLACES" | tee probe.txt
+          { echo '## eBay probe'; echo '```'; cat probe.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
