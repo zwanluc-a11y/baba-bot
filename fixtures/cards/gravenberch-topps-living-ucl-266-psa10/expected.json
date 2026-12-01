@@ -1,0 +1,22 @@
+{
+  "description": "Ryan Gravenberch – 2021 Topps Living UEFA Champions League #266, AFC Ajax, RC. PSA GEM MT 10, cert 58762142. Achterkant-foto is wazig.",
+  "fields": {
+    "category": "football",
+    "manufacturer": "Topps",
+    "season_or_year": ["2021", "2020-21"],
+    "set_name": ["Living UEFA Champions League", "Topps Living UEFA Champions League", "Living UCL", "Topps Living UCL", "Living"],
+    "card_number": "266",
+    "player": "Ryan Gravenberch",
+    "team": ["AFC Ajax", "Ajax"],
+    "insert_name": null,
+    "parallel": null,
+    "parallel_observed_keywords": [],
+    "serial_number": null,
+    "print_run": null,
+    "autograph": "none",
+    "relic": "none",
+    "graded": { "company": "PSA", "grade": "10", "cert_number": "58762142" }
+  },
+  "canonical_name": "2021 Topps Living UEFA Champions League #266 Ryan Gravenberch RC PSA 10",
+  "notes": "Base card, rookie (RC-logo). Kaartnummer op de wazige achterkant lijkt '206'; PSA-label zegt #266. Goede test: het model moet het label volgen of twijfel tonen."
+}
