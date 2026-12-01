@@ -1,15 +1,9 @@
-import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod'
 import { describe, expect, it } from 'vitest'
 import { extractionSchema, normalizeExtraction } from '../core/extraction/schema.ts'
 import { buildSystemPrompt } from '../core/extraction/prompt.ts'
 import { makeExtraction } from './helpers.ts'
 
 describe('extraction schema', () => {
-  it('converts to a structured-output JSON schema without errors', () => {
-    const fmt = betaZodOutputFormat(extractionSchema)
-    expect(fmt.type).toBe('json_schema')
-    expect(JSON.stringify(fmt.schema)).toContain('parallel_observed')
-  })
 
   it('accepts a complete extraction', () => {
     expect(extractionSchema.safeParse(makeExtraction()).success).toBe(true)

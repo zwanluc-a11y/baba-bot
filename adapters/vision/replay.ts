@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
-import { extractionSchema, normalizeExtraction } from '../../core/extraction/schema.ts'
+import { fromModelOutput, modelOutputSchema } from '../../core/extraction/model-output.ts'
 import { PROMPT_VERSION } from '../../core/extraction/prompt.ts'
 import {
   VisionError,
@@ -68,12 +68,12 @@ export class ReplayVisionProvider implements VisionProvider {
       )
     }
     const rec = JSON.parse(readFileSync(file, 'utf8')) as Recording
-    const parsed = extractionSchema.safeParse(rec.raw)
+    const parsed = modelOutputSchema.safeParse(rec.raw)
     if (!parsed.success) {
       throw new VisionError(`Recording ${file} does not match the current schema`, 'invalid_output', false)
     }
     return {
-      extraction: normalizeExtraction(parsed.data),
+      extraction: fromModelOutput(parsed.data),
       promptVersion: rec.promptVersion,
       model: rec.model,
       raw: rec.raw,

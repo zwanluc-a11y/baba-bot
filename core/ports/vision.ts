@@ -24,7 +24,7 @@ export interface ExtractionResult {
   extraction: Extraction
   promptVersion: string
   model: string
-  /** Raw model output, stored for audit/debugging. */
+  /** Raw model output (wire format, see core/extraction/model-output.ts), stored for audit and replay. */
   raw: unknown
   usage: ApiUsage
   /** true when a server-side fallback model produced the answer. */
@@ -46,7 +46,7 @@ export interface VisionProvider {
 export class VisionError extends Error {
   constructor(
     message: string,
-    readonly kind: 'refusal' | 'unavailable' | 'invalid_output' | 'no_recording' | 'config',
+    readonly kind: 'refusal' | 'unavailable' | 'invalid_request' | 'invalid_output' | 'no_recording' | 'config',
     readonly retryable: boolean,
   ) {
     super(message)

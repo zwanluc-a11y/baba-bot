@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest'
 import { ReplayVisionProvider, saveRecording } from '../adapters/vision/replay.ts'
 import { PROMPT_VERSION } from '../core/extraction/prompt.ts'
 import { VisionError } from '../core/ports/vision.ts'
-import { makeExtraction } from './helpers.ts'
+import { makeExtraction, makeModelOutput } from './helpers.ts'
 
 describe('ReplayVisionProvider', () => {
   const dir = mkdtempSync(path.join(tmpdir(), 'baba-replay-'))
@@ -14,7 +14,7 @@ describe('ReplayVisionProvider', () => {
   it('replays a saved recording without API calls', async () => {
     saveRecording(dir, 'card-a', {
       extraction: makeExtraction(),
-      raw: makeExtraction(),
+      raw: makeModelOutput(),
       model: 'claude-opus-5-5',
       promptVersion: PROMPT_VERSION,
       usage,

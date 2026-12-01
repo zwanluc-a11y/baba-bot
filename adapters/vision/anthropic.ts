@@ -1,7 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod'
 import { tokenCostUsd } from '../../core/costs/model-prices.ts'
-import { extractionSchema, normalizeExtraction } from '../../core/extraction/schema.ts'
+import { fromModelOutput, modelOutputSchema } from '../../core/extraction/model-output.ts'
 import { buildSystemPrompt, PROMPT_VERSION, USER_INSTRUCTION } from '../../core/extraction/prompt.ts'
 import {
   VisionError,
@@ -69,7 +69,7 @@ export class AnthropicVisionProvider implements VisionProvider {
         // Stable system prompt first so it can be cached across cards.
         system: [{ type: 'text', text: this.system, cache_control: { type: 'ephemeral' } }],
         messages: [{ role: 'user', content }],
-        output_config: { effort: this.opts.effort, format: betaZodOutputFormat(extractionSchema) },
+        output_config: { effort: this.opts.effort, format: betaZodOutputFormat(modelOutputSchema) },
         ...(this.opts.fallbacks
           ? { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' as const }
           : {}),
@@ -80,6 +80,10 @@ export class AnthropicVisionProvider implements VisionProvider {
       }
       if (err instanceof Anthropic.APIConnectionError) {
         throw new VisionError(`Cannot reach Claude API: ${err.message}`, 'unavailable', true)
+      }
+      if (err instanceof Anthropic.BadRequestError || err instanceof Anthropic.AuthenticationError || err instanceof Anthropic.PermissionDeniedError) {
+        // Our request or key is wrong: retrying will not help and every next card fails the same way.
+        throw new VisionError(`Claude API rejected the request (${err.status}): ${err.message}`, 'invalid_request', false)
       }
       if (err instanceof Anthropic.APIError) {
         throw new VisionError(`Claude API error ${err.status}: ${err.message}`, 'unavailable', (err.status ?? 0) >= 500)
@@ -119,7 +123,7 @@ export class AnthropicVisionProvider implements VisionProvider {
 
     const servedByFallback = (usage.iterations ?? []).some((it) => it.type === 'fallback_message')
     return {
-      extraction: normalizeExtraction(response.parsed_output),
+      extraction: fromModelOutput(response.parsed_output),
       promptVersion: PROMPT_VERSION,
       model,
       raw: response.parsed_output,

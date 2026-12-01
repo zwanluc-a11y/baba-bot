@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { AnthropicVisionProvider } from '../adapters/vision/anthropic.ts'
 import { VisionError } from '../core/ports/vision.ts'
-import { makeExtraction } from './helpers.ts'
+import { makeModelOutput } from './helpers.ts'
 
 /** Fake fetch: records the request body and returns a canned Messages API response. No network. */
 function fakeFetch(response: Record<string, unknown>) {
@@ -29,7 +29,7 @@ describe('AnthropicVisionProvider (mocked HTTP)', () => {
     const { fn, calls } = fakeFetch({
       ...baseResponse,
       stop_reason: 'end_turn',
-      content: [{ type: 'text', text: JSON.stringify(makeExtraction()) }],
+      content: [{ type: 'text', text: JSON.stringify(makeModelOutput()) }],
     })
     const p = new AnthropicVisionProvider({ model: 'claude-opus-5-5', effort: 'high', fallbacks: true, apiKey: 'test', fetch: fn })
     const r = await p.extract({ images: [img, { ...img, side: 'back' }] })
@@ -65,7 +65,7 @@ describe('AnthropicVisionProvider (mocked HTTP)', () => {
   it('always calls api.anthropic.com, even when ANTHROPIC_BASE_URL points elsewhere', async () => {
     const saved = process.env.ANTHROPIC_BASE_URL
     process.env.ANTHROPIC_BASE_URL = 'https://proxy.example.invalid'
-    const { fn, calls } = fakeFetch({ ...baseResponse, stop_reason: 'end_turn', content: [{ type: 'text', text: JSON.stringify(makeExtraction()) }] })
+    const { fn, calls } = fakeFetch({ ...baseResponse, stop_reason: 'end_turn', content: [{ type: 'text', text: JSON.stringify(makeModelOutput()) }] })
     const p = new AnthropicVisionProvider({ model: 'claude-opus-5-5', effort: 'high', fallbacks: false, apiKey: 'test', fetch: fn })
     await p.extract({ images: [img] })
     expect(new URL(calls[0]!.url).host).toBe('api.anthropic.com')
@@ -78,5 +78,18 @@ describe('AnthropicVisionProvider (mocked HTTP)', () => {
     delete process.env.ANTHROPIC_API_KEY
     expect(() => new AnthropicVisionProvider({ model: 'claude-opus-5-5', effort: 'high', fallbacks: true })).toThrow(VisionError)
     if (saved) process.env.ANTHROPIC_API_KEY = saved
+  })
+})
+
+describe('AnthropicVisionProvider error mapping', () => {
+  it('maps a 400 (e.g. schema rejected) to a non-retryable invalid_request', async () => {
+    const fn = (async () =>
+      new Response(JSON.stringify({ type: 'error', error: { type: 'invalid_request_error', message: 'Schemas contains too many parameters with union types' } }), {
+        status: 400,
+        headers: { 'content-type': 'application/json' },
+      })) as typeof fetch
+    const p = new AnthropicVisionProvider({ model: 'claude-opus-5-5', effort: 'high', fallbacks: true, apiKey: 'test', fetch: fn })
+    const err = await p.extract({ images: [img] }).catch((e) => e)
+    expect(err).toMatchObject({ kind: 'invalid_request', retryable: false })
   })
 })
