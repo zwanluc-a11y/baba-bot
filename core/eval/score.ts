@@ -16,7 +16,8 @@ export const expectedSchema = z.object({
       manufacturer: accepted,
       season_or_year: accepted,
       set_name: accepted,
-      card_number: accepted,
+      /** null = the card has no number printed (e.g. some inserts). */
+      card_number: accepted.nullable(),
       player: accepted,
       team: accepted,
       insert_name: accepted.nullable(),

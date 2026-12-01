@@ -144,6 +144,12 @@ for (const slug of slugs) {
     if (err instanceof VisionError) {
       console.log(`- ${slug}: ERROR ${err.kind}: ${err.message}`)
       perCard.push({ slug, error: { kind: err.kind, message: err.message } })
+      if (err.kind === 'invalid_request' || err.kind === 'config') {
+        // Same request shape for every card: stop instead of failing N times.
+        console.log('  Stopping: this error will repeat for every card. Fix the request/config first.')
+        process.exitCode = 1
+        break
+      }
       continue
     }
     throw err
