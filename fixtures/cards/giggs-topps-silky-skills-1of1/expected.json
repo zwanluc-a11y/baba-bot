@@ -19,6 +19,7 @@
     "relic": "none",
     "graded": null,
     "season_or_year": [
+      "2025",
       "2024-25",
       "2024"
     ],
@@ -28,8 +29,9 @@
       "Decades UEFA Champions League",
       "Topps Decades UEFA Champions League"
     ],
-    "card_number": null
+    "card_number": null,
+    "parallel": "Gold"
   },
-  "notes": "Bevestigd door BabaYan: set Topps Decades, seizoen 2024-25, geen kaartnummer. Exacte parallelnaam onbekend, dus 'parallel' wordt niet gescoord en staat niet in de canonieke naam (wel 1/1). Aanvullen zodra de checklist bekend is. Seizoen: op de kaart staat alleen '© 2024'; '2024' telt als correcte aflezing, het seizoen 2024-25 komt in fase 2 uit de checklist.",
-  "canonical_name": "2024-25 Topps Decades Ryan Giggs Silky Skills 1/1"
+  "notes": "Collectosk (bevestigd als bron, 2026-12-01): set '2025 Topps Decades 1990's Edition UEFA Club Competitions', Silky Skills hoort bij de base set, goud 1/1 = 'Gold'. Kaart toont © 2024; '2024' telt als correcte aflezing.",
+  "canonical_name": "2025 Topps Decades 1990's Edition UEFA Club Competitions Ryan Giggs Silky Skills Gold 1/1"
 }

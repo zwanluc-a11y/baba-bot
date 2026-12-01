@@ -1,0 +1,29 @@
+{
+  "match": {
+    "manufacturer": "Topps",
+    "season": "2025-26",
+    "name": "Chrome Sapphire Edition UEFA Club Competitions"
+  },
+  "display_name": "Chrome Sapphire UEFA Club Competitions",
+  "aliases": [
+    "Topps Chrome Sapphire UEFA Club Competitions",
+    "Chrome Sapphire UCC",
+    "Topps Sapphire UCC",
+    "Sapphire UCC"
+  ],
+  "subsets": [
+    {
+      "subset": "Base Autographs",
+      "display_name": "Chrome Autographs",
+      "autograph": "sticker",
+      "note": "Weergavenamen en sticker-auto: Bevestigd door BabaYan, 2026-12-01. Alleen 'Orange' is als 'Orange Sapphire' bevestigd; andere kleuren houden de Collectosk-naam."
+    }
+  ],
+  "parallel_suffix": {
+    "suffix": " Sapphire",
+    "except": [
+      "Padparadscha"
+    ]
+  },
+  "note": "Alle kleurparallels krijgen 'Sapphire' (bevestigd door BabaYan, 2026-12-01)."
+}

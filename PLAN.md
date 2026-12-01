@@ -20,7 +20,7 @@ Status: **plan, nog geen code**. Elke fase eindigt met een review-moment.
 | Rollen | `reviewer` en `admin`, inloggen met e-mail en wachtwoord. |
 | Stack | TypeScript, Nuxt 4, Postgres (ook lokaal, via Docker), Drizzle ORM, pg-boss als job queue, Vitest. |
 | Vision | Claude API, standaard `claude-opus-5-5`, met structured outputs. Model en effort zijn instelbaar, zodat de eval-set modellen kan vergelijken. |
-| Checklist | Begin met lokale data (JSON/CSV-import). Scraper **alleen na schriftelijke toestemming van Collectosk** (zie §9). |
+| Checklist | Lokale data (JSON) als basis. **Toestemming voor Collectosk bevestigd (2026-12-01)**; een Collectosk-import vult de lokale data zodra `collectosk.com` in de netwerkinstellingen is toegestaan (zie §9). |
 | Hosting | Nog open. De code wordt host-onafhankelijk (zie §8). Pas nodig in fase 5. |
 
 ---

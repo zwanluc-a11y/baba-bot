@@ -66,28 +66,8 @@ export const SCORED_FIELDS: ExtractionField[] = [
   'graded',
 ]
 
-export function normText(s: string): string {
-  return s
-    .normalize('NFKD')
-    .replace(/[̀-ͯ]/g, '')
-    .toLowerCase()
-    .replace(/&/g, ' and ')
-    .replace(/[^a-z0-9/]+/g, ' ')
-    .trim()
-    .replace(/\s+/g, ' ')
-}
-
-/** "2025/26", "2025-2026", "2025 – 26" → "2025-26"; "2024" stays "2024". */
-export function normSeason(s: string): string {
-  const m = /(\d{4})\s*[-/–]\s*(\d{2,4})/.exec(s)
-  if (m) return `${m[1]}-${m[2]!.slice(-2)}`
-  const y = /(\d{4})/.exec(s)
-  return y ? y[1]! : normText(s)
-}
-
-export function normCardNumber(s: string): string {
-  return s.replace(/^\s*(no\.?|#)\s*/i, '').replace(/\s+/g, '').toUpperCase()
-}
+export { normCardNumber, normSeason, normText } from '../text/normalize.ts'
+import { normCardNumber, normSeason, normText } from '../text/normalize.ts'
 
 /** "23 / 99", "#23/99" → "23/99" */
 export function normSerial(s: string): string {

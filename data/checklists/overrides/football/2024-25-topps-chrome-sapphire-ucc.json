@@ -1,0 +1,21 @@
+{
+  "match": {
+    "manufacturer": "Topps",
+    "season": "2024-25",
+    "name": "Chrome Sapphire Edition UEFA Club Competitions"
+  },
+  "display_name": "Chrome Sapphire UEFA Club Competitions",
+  "aliases": [
+    "Topps Chrome Sapphire UEFA Club Competitions",
+    "Chrome Sapphire UCC",
+    "Topps Sapphire UCC",
+    "Sapphire UCC"
+  ],
+  "note": "Setnaam zonder 'Edition': Bevestigd door BabaYan, 2026-12-01. Alle kleurparallels krijgen 'Sapphire' (bevestigd door BabaYan, 2026-12-01).",
+  "parallel_suffix": {
+    "suffix": " Sapphire",
+    "except": [
+      "Padparadscha"
+    ]
+  }
+}

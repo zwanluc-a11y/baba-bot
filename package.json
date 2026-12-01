@@ -17,7 +17,8 @@
     "eval": "tsx scripts/eval.ts",
     "intake": "tsx scripts/intake.ts",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "tsx scripts/migrate.ts"
+    "db:migrate": "tsx scripts/migrate.ts",
+    "checklist:import": "NODE_USE_ENV_PROXY=1 tsx scripts/import-collectosk.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",

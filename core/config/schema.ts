@@ -47,6 +47,14 @@ export const appConfigSchema = z.object({
     /** Cap for values that only rest on the seller's text, never on the photos. */
     maxConfidenceSellerNoteOnly: z.number().min(0).max(1),
   }),
+  checklist: z.object({
+    /** Minimum score (0..1) for a set to count as matched. */
+    minSetScore: z.number().min(0).max(1),
+    /** Player names at least this similar to the checklist spelling are auto-corrected (and flagged). */
+    nameAutoCorrectMinSimilarity: z.number().min(0).max(1),
+    /** If the best two variants score closer than this, the parallel is ambiguous → photo request. */
+    parallelAmbiguityMargin: z.number().min(0).max(1),
+  }),
   retention: z.object({ noDealDays: z.number().int().positive() }),
 })
   .superRefine((cfg, ctx) => {
@@ -93,5 +101,6 @@ export const defaultConfig: AppConfig = appConfigSchema.parse({
   submission: { maxCardsForAutoOffer: 10 },
   intake: { minShortEdgePx: 600, minSharpness: 60 },
   extraction: { minFieldConfidence: 0.5, maxConfidenceSellerNoteOnly: 0.6 },
+  checklist: { minSetScore: 0.55, nameAutoCorrectMinSimilarity: 0.85, parallelAmbiguityMargin: 0.15 },
   retention: { noDealDays: 30 },
 })

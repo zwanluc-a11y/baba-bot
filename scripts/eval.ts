@@ -24,6 +24,10 @@ import {
   summarize,
   type FieldScore,
 } from '../core/eval/score.ts'
+import { LocalJsonChecklistProvider } from '../adapters/checklist/local-json.ts'
+import { matchChecklist } from '../core/checklist/match.ts'
+import { IDENTITY_CHECKS, scoreIdentity, type IdentityScore } from '../core/eval/identity-score.ts'
+import { canonicalName } from '../core/naming/canonical.ts'
 import { PROMPT_VERSION } from '../core/extraction/prompt.ts'
 import { validateCardPhotos, validateVisionPhotoCheck } from '../core/intake/validate.ts'
 import { VisionError } from '../core/ports/vision.ts'
@@ -39,6 +43,7 @@ const { values: args } = parseArgs({
     only: { type: 'string' },
     'max-cost-eur': { type: 'string' },
     'confident-threshold': { type: 'string', default: '0.8' },
+    checklists: { type: 'string', default: 'data/checklists' },
   },
 })
 
@@ -71,6 +76,8 @@ console.log(
 
 const provider = createVisionProvider(env, CARDS_DIR)
 const allScores: (FieldScore & { slug: string })[] = []
+const allIdentity: (IdentityScore & { slug: string })[] = []
+const checklist = new LocalJsonChecklistProvider(path.resolve(args.checklists!))
 const perCard: Record<string, unknown>[] = []
 let totalCostEur = 0
 let totalMs = 0
@@ -132,8 +139,25 @@ for (const slug of slugs) {
         `    ${s.outcome.padEnd(9)} ${s.field.padEnd(18)} expected=${JSON.stringify(s.expected)} got=${JSON.stringify(s.predicted)} (conf ${s.confidence.toFixed(2)})`,
       )
     }
+    // Phase 2: checklist match + canonical name
+    const sets = await checklist.findSets({ category: result.extraction.category.value ?? 'football', manufacturer: result.extraction.manufacturer.value })
+    const match = matchChecklist(result.extraction, sets, defaultConfig.checklist)
+    const canonical = match.resolved ? canonicalName(match.resolved) : null
+    const identity = scoreIdentity(expected.data, match, canonical)
+    allIdentity.push(...identity.map((s) => ({ ...s, slug })))
+    console.log(
+      `    → ${match.status}${canonical ? `: ${canonical}` : ''}` +
+        (match.flags.length ? ` [${match.flags.join(', ')}]` : '') +
+        (match.photoRequests.length ? ` photo: ${match.photoRequests.join(', ')}` : ''),
+    )
+    for (const s of identity.filter((s) => s.outcome === 'wrong')) {
+      console.log(`    ✗ ${s.check.padEnd(15)} expected=${JSON.stringify(s.expected)} got=${JSON.stringify(s.got)}`)
+    }
     perCard.push({
       slug,
+      match: { status: match.status, flags: match.flags, photoRequests: match.photoRequests, candidates: match.candidates, corrections: match.corrections, confidence: match.confidence },
+      canonical,
+      identity,
       model: result.model,
       servedByFallback: result.servedByFallback,
       costEur,
@@ -174,6 +198,12 @@ const overall = answered.length ? answered.filter((s) => s.outcome === 'correct'
 console.log(`\nOverall field accuracy: ${pct(overall)} over ${answered.length} scored fields`)
 console.log('Calibration (answered fields):')
 for (const b of calib) console.log(`  conf ${b.range[0].toFixed(2)}–${b.range[1].toFixed(2)}: n=${String(b.count).padStart(3)} acc ${pct(b.accuracy)}`)
+console.log('\nAfter checklist match:')
+for (const c of IDENTITY_CHECKS) {
+  const rows = allIdentity.filter((r) => r.check === c && r.outcome !== 'skipped')
+  const ok = rows.filter((r) => r.outcome === 'correct').length
+  console.log(`  ${c.padEnd(15)} ${pct(rows.length ? ok / rows.length : NaN)}  (${ok}/${rows.length})`)
+}
 if (args.live) console.log(`Cost: €${totalCostEur.toFixed(3)} | total time ${(totalMs / 1000).toFixed(1)}s`)
 
 mkdirSync(RESULTS_DIR, { recursive: true })
@@ -182,7 +212,7 @@ const out = path.join(RESULTS_DIR, `${stamp}__${env.model}__${PROMPT_VERSION}__$
 writeFileSync(
   out,
   JSON.stringify(
-    { stamp, env, promptVersion: PROMPT_VERSION, overall, summary, calibration: calib, totalCostEur, perCard },
+    { stamp, env, promptVersion: PROMPT_VERSION, overall, summary, calibration: calib, identity: IDENTITY_CHECKS.map((c) => { const rows = allIdentity.filter((r) => r.check === c && r.outcome !== 'skipped'); return { check: c, scored: rows.length, correct: rows.filter((r) => r.outcome === 'correct').length } }), totalCostEur, perCard },
     null,
     2,
   ) + '\n',

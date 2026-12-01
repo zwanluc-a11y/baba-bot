@@ -1,0 +1,1913 @@
+{
+  "category": "football",
+  "manufacturer": "Topps",
+  "season": "2025",
+  "name": "Decades 1990's Edition UEFA Club Competitions",
+  "aliases": [],
+  "release_date": "2025-05-06",
+  "source": "collectosk https://www.collectosk.com/2025-topps-decades-1990s-edition-uefa-club-competitions-soccer-cards/",
+  "partial": false,
+  "imported_at": "2026-12-01",
+  "subsets": [
+    {
+      "name": "Adidas Predator",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Edwin van der Sar",
+          "team": "AFC Ajax"
+        },
+        {
+          "number": null,
+          "player": "Marcel Desailly",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Patrick Vieira",
+          "team": "Arsenal"
+        },
+        {
+          "number": null,
+          "player": "Paul Gascoigne",
+          "team": "Rangers FC"
+        },
+        {
+          "number": null,
+          "player": "Rui Costa",
+          "team": "ACF Fiorentina"
+        },
+        {
+          "number": null,
+          "player": "Zinédine Zidane",
+          "team": "Juventus"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Big Man at the Back",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Alessandro Costacurta",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Alessandro Nesta",
+          "team": "SS Lazio"
+        },
+        {
+          "number": null,
+          "player": "Ciro Ferrara",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "David Seaman",
+          "team": "Arsenal"
+        },
+        {
+          "number": null,
+          "player": "Jaap Stam",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Jürgen Kohler",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": null,
+          "player": "Martin Keown",
+          "team": "Arsenal"
+        },
+        {
+          "number": null,
+          "player": "Miguel Ángel Nadal",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Steve Bruce",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Tony Adams",
+          "team": "Arsenal"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Iconic Kits",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Albert Ferrer",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Andrei Kanchelskis",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Filippo Inzaghi",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Gabriel Batistuta",
+          "team": "ACF Fiorentina"
+        },
+        {
+          "number": null,
+          "player": "Ian Wright",
+          "team": "Arsenal"
+        },
+        {
+          "number": null,
+          "player": "Ivan Zamorano",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": null,
+          "player": "Matthias Sammer",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": null,
+          "player": "Patrick Kluivert",
+          "team": "AFC Ajax"
+        },
+        {
+          "number": null,
+          "player": "Robbie Fowler",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": null,
+          "player": "Ruud Gullit",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Stefan Effenberg",
+          "team": "FC Bayern München"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Mercurial Talents",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Andrea Pirlo",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": null,
+          "player": "Clarence Seedorf",
+          "team": "AFC Ajax"
+        },
+        {
+          "number": null,
+          "player": "David Trezeguet",
+          "team": "AS Monaco"
+        },
+        {
+          "number": null,
+          "player": "Fernando Morientes",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": null,
+          "player": "Francesco Totti",
+          "team": "AS Roma"
+        },
+        {
+          "number": null,
+          "player": "Gary Neville",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Henrik Larsson",
+          "team": "Feyenoord"
+        },
+        {
+          "number": null,
+          "player": "Jamie Carragher",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": null,
+          "player": "Michael Owen",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": null,
+          "player": "Nicolas Anelka",
+          "team": "Arsenal"
+        },
+        {
+          "number": null,
+          "player": "Paul Scholes",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Steve McManaman",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": null,
+          "player": "Thierry Henry",
+          "team": "AS Monaco"
+        },
+        {
+          "number": null,
+          "player": "Zé Roberto",
+          "team": "Real Madrid C.F."
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Partnerships",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Dwight Yorke / Andy Cole",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Filippo Inzaghi / Zinédine Zidane",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Ivan Zamorano (FC Internazionale Milano) / Marcelo Salas",
+          "team": "SS Lazio"
+        },
+        {
+          "number": null,
+          "player": "Marco van Basten / Ruud Gullit",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Ronaldo / Rivaldo",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Rui Costa / Gabriel Batistuta",
+          "team": "ACF Fiorentina"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Pioneer",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Dennis Bergkamp",
+          "team": "Arsenal"
+        },
+        {
+          "number": null,
+          "player": "Eric Cantona",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Franco Baresi",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Frank Rijkaard",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Hristo Stoichkov",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Lothar Matthäus",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": null,
+          "player": "Marco van Basten",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Michael Laudrup",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Paolo Maldini",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Pep Guardiola",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Peter Schmeichel",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Ronaldo",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": null,
+          "player": "Zinédine Zidane",
+          "team": "Juventus"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Planet Football",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Alex Ferguson"
+        },
+        {
+          "number": null,
+          "player": "Bob Wilson"
+        },
+        {
+          "number": null,
+          "player": "Clive Tyldesley"
+        },
+        {
+          "number": null,
+          "player": "David O’Leary"
+        },
+        {
+          "number": null,
+          "player": "Dino Zoff"
+        },
+        {
+          "number": null,
+          "player": "Franz Beckenbauer"
+        },
+        {
+          "number": null,
+          "player": "Glenn Hoddle"
+        },
+        {
+          "number": null,
+          "player": "Graeme Souness"
+        },
+        {
+          "number": null,
+          "player": "James Richardson"
+        },
+        {
+          "number": null,
+          "player": "Jim Rosenthal"
+        },
+        {
+          "number": null,
+          "player": "Kenny Dalglish"
+        },
+        {
+          "number": null,
+          "player": "Kevin Keegan"
+        },
+        {
+          "number": null,
+          "player": "Ottmar Hitzfeld"
+        },
+        {
+          "number": null,
+          "player": "Pierluigi Collina"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Silky Skills",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Dennis Bergkamp",
+          "team": "Arsenal"
+        },
+        {
+          "number": null,
+          "player": "Gianfranco Zola",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": null,
+          "player": "Paul Gascoigne",
+          "team": "Rangers FC"
+        },
+        {
+          "number": null,
+          "player": "Rivaldo",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Roberto Carlos",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": null,
+          "player": "Ronaldo",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Rui Costa",
+          "team": "ACF Fiorentina"
+        },
+        {
+          "number": null,
+          "player": "Ryan Giggs",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Zinédine Zidane",
+          "team": "Juventus"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Target man",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Andriy Shevchenko",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Christian Vieri",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": null,
+          "player": "Fabrizio Ravanelli",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Gabriel Batistuta",
+          "team": "ACF Fiorentina"
+        },
+        {
+          "number": null,
+          "player": "Oliver Bierhoff",
+          "team": "AC Milan"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Terrace Heroes",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Aldair",
+          "team": "AS Roma"
+        },
+        {
+          "number": null,
+          "player": "Andreas Möller",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": null,
+          "player": "Angelo Di Livio",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Brian Laudrup",
+          "team": "Rangers FC"
+        },
+        {
+          "number": null,
+          "player": "Cafu",
+          "team": "AS Roma"
+        },
+        {
+          "number": null,
+          "player": "Davor Šuker",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": null,
+          "player": "Demetrio Albertini",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Dennis Wise",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": null,
+          "player": "Dunga",
+          "team": "ACF Fiorentina"
+        },
+        {
+          "number": null,
+          "player": "Dwight Yorke",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Gary Lineker",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "number": null,
+          "player": "Giovane Élber",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": null,
+          "player": "Giuseppe Bergomi",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": null,
+          "player": "Guillermo Amor",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Jari Litmanen",
+          "team": "AFC Ajax"
+        },
+        {
+          "number": null,
+          "player": "Javier Zanetti",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": null,
+          "player": "Jean-Pierre Papin",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Jens Nowotny",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": null,
+          "player": "Jörg Albertz",
+          "team": "Rangers FC"
+        },
+        {
+          "number": null,
+          "player": "Lars Ricken",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": null,
+          "player": "Marcelo Salas",
+          "team": "SS Lazio"
+        },
+        {
+          "number": null,
+          "player": "Marco Simone",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Mario Basler",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": null,
+          "player": "Mehmet Scholl",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": null,
+          "player": "Nicky Butt",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Paul Ince",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Pavel Nedvěd",
+          "team": "SS Lazio"
+        },
+        {
+          "number": null,
+          "player": "Ray Parlour",
+          "team": "Arsenal"
+        },
+        {
+          "number": null,
+          "player": "Ronald Koeman",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Roy Keane",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Rudi Völler",
+          "team": "AS Roma"
+        },
+        {
+          "number": null,
+          "player": "Teddy Sheringham",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Thomas Häßler",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Zvonimir Boban",
+          "team": "AC Milan"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Triple Threat",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Alessandro Costacurta / Paolo Maldini / Franco Baresi",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Clarence Seedorf / Patrick Kluivert / Jari Litmanen",
+          "team": "AFC Ajax"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Adidas Predator Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Edwin van der Sar",
+          "team": "AFC Ajax"
+        },
+        {
+          "number": null,
+          "player": "Marcel Desailly",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Paul Gascoigne",
+          "team": "Rangers FC"
+        },
+        {
+          "number": null,
+          "player": "Rui Costa",
+          "team": "ACF Fiorentina"
+        },
+        {
+          "number": null,
+          "player": "Zinédine Zidane",
+          "team": "Juventus"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Big Man at the Back Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Alessandro Costacurta",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Ciro Ferrara",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Jaap Stam",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Jürgen Kohler",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": null,
+          "player": "Miguel Ángel Nadal",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Steve Bruce",
+          "team": "Manchester United"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Iconic Kits Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Albert Ferrer",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Andrei Kanchelskis",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Filippo Inzaghi",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Ivan Zamorano",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": null,
+          "player": "Matthias Sammer",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": null,
+          "player": "Patrick Kluivert",
+          "team": "AFC Ajax"
+        },
+        {
+          "number": null,
+          "player": "Robbie Fowler",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": null,
+          "player": "Ruud Gullit",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Stefan Effenberg",
+          "team": "FC Bayern München"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Mercurial Talents Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Andrea Pirlo",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": null,
+          "player": "David Trezeguet",
+          "team": "AS Monaco"
+        },
+        {
+          "number": null,
+          "player": "Fernando Morientes",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": null,
+          "player": "Francesco Totti",
+          "team": "AS Roma"
+        },
+        {
+          "number": null,
+          "player": "Gary Neville",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Henrik Larsson",
+          "team": "Feyenoord"
+        },
+        {
+          "number": null,
+          "player": "Jamie Carragher",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": null,
+          "player": "Michael Owen",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": null,
+          "player": "Paul Scholes",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Steve McManaman",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": null,
+          "player": "Thierry Henry",
+          "team": "AS Monaco"
+        },
+        {
+          "number": null,
+          "player": "Zé Roberto",
+          "team": "Real Madrid C.F."
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Pioneer Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Eric Cantona",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Franco Baresi",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Frank Rijkaard",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Hristo Stoichkov",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Lothar Matthäus",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": null,
+          "player": "Marco van Basten",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Michael Laudrup",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Paolo Maldini",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Pep Guardiola",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Peter Schmeichel",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Ronaldo",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": null,
+          "player": "Zinédine Zidane",
+          "team": "Juventus"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Silky Skills Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Gianfranco Zola",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": null,
+          "player": "Paul Gascoigne",
+          "team": "Rangers FC"
+        },
+        {
+          "number": null,
+          "player": "Rivaldo",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Roberto Carlos",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": null,
+          "player": "Ryan Giggs",
+          "team": "Manchester United"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Target man Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Andriy Shevchenko",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Christian Vieri",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": null,
+          "player": "Fabrizio Ravanelli",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Oliver Bierhoff",
+          "team": "AC Milan"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Terrace Heroes Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Aldair",
+          "team": "AS Roma"
+        },
+        {
+          "number": null,
+          "player": "Andreas Möller",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": null,
+          "player": "Angelo Di Livio",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Brian Laudrup",
+          "team": "Rangers FC"
+        },
+        {
+          "number": null,
+          "player": "Cafu",
+          "team": "AS Roma"
+        },
+        {
+          "number": null,
+          "player": "Davor Šuker",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": null,
+          "player": "Dennis Wise",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": null,
+          "player": "Dunga",
+          "team": "ACF Fiorentina"
+        },
+        {
+          "number": null,
+          "player": "Dwight Yorke",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Gary Lineker",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "number": null,
+          "player": "Giovane Élber",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": null,
+          "player": "Giuseppe Bergomi",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": null,
+          "player": "Guillermo Amor",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Jari Litmanen",
+          "team": "AFC Ajax"
+        },
+        {
+          "number": null,
+          "player": "Javier Zanetti",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": null,
+          "player": "Jean-Pierre Papin",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Jens Nowotny",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": null,
+          "player": "Jörg Albertz",
+          "team": "Rangers FC"
+        },
+        {
+          "number": null,
+          "player": "Lars Ricken",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": null,
+          "player": "Marcelo Salas",
+          "team": "SS Lazio"
+        },
+        {
+          "number": null,
+          "player": "Marco Simone",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Mario Basler",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": null,
+          "player": "Mehmet Scholl",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": null,
+          "player": "Nicky Butt",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Paul Ince",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Pavel Nedvěd",
+          "team": "SS Lazio"
+        },
+        {
+          "number": null,
+          "player": "Ronald Koeman",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Roy Keane",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Teddy Sheringham",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Thomas Häßler",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Zvonimir Boban",
+          "team": "AC Milan"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Only1 Autograph",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Eric Cantona",
+          "team": "Manchester United"
+        }
+      ],
+      "parallels": []
+    },
+    {
+      "name": "Partnerships Dual Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Dwight Yorke / Andy Cole",
+          "team": "Manchester United"
+        },
+        {
+          "number": null,
+          "player": "Filippo Inzaghi / Zinédine Zidane",
+          "team": "Juventus"
+        },
+        {
+          "number": null,
+          "player": "Ivan Zamorano (FC Internazionale Milano) / Marcelo Salas",
+          "team": "SS Lazio"
+        },
+        {
+          "number": null,
+          "player": "Marco van Basten / Ruud Gullit",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Ronaldo / Rivaldo",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": null,
+          "player": "Rui Costa / Gabriel Batistuta",
+          "team": "ACF Fiorentina"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Planet Football Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Bob Wilson"
+        },
+        {
+          "number": null,
+          "player": "Clive Tyldesley"
+        },
+        {
+          "number": null,
+          "player": "David O’Leary"
+        },
+        {
+          "number": null,
+          "player": "Dino Zoff"
+        },
+        {
+          "number": null,
+          "player": "Franz Beckenbauer"
+        },
+        {
+          "number": null,
+          "player": "Glenn Hoddle"
+        },
+        {
+          "number": null,
+          "player": "Graeme Souness"
+        },
+        {
+          "number": null,
+          "player": "James Richardson"
+        },
+        {
+          "number": null,
+          "player": "Jim Rosenthal"
+        },
+        {
+          "number": null,
+          "player": "Kenny Dalglish"
+        },
+        {
+          "number": null,
+          "player": "Kevin Keegan"
+        },
+        {
+          "number": null,
+          "player": "Ottmar Hitzfeld"
+        },
+        {
+          "number": null,
+          "player": "Pierluigi Collina"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue",
+          "print_run": 49
+        },
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Triple Threat Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": null,
+          "player": "Alessandro Costacurta / Paolo Maldini / Franco Baresi",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Clarence Seedorf / Patrick Kluivert / Jari Litmanen",
+          "team": "AFC Ajax"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Retro Autograph Relics",
+      "kind": "insert",
+      "cards": [
+        {
+          "number": null,
+          "player": "Alessandro Costacurta",
+          "team": "AC Milan"
+        },
+        {
+          "number": null,
+          "player": "Christian Vieri",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": null,
+          "player": "Davor Šuker",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": null,
+          "player": "Francesco Totti",
+          "team": "AS Roma"
+        },
+        {
+          "number": null,
+          "player": "Gianfranco Zola",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": null,
+          "player": "Oliver Kahn",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": null,
+          "player": "Paul Gascoigne",
+          "team": "Rangers FC"
+        },
+        {
+          "number": null,
+          "player": "Rivaldo",
+          "team": "FC Barcelona"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Purple",
+          "print_run": 25
+        },
+        {
+          "name": "Red",
+          "print_run": 10
+        },
+        {
+          "name": "Orange",
+          "print_run": 5
+        },
+        {
+          "name": "Gold",
+          "print_run": 1
+        }
+      ]
+    }
+  ]
+}

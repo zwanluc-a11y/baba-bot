@@ -1,0 +1,2458 @@
+{
+  "category": "football",
+  "manufacturer": "Topps",
+  "season": "2024-25",
+  "name": "Chrome Sapphire Edition UEFA Club Competitions",
+  "aliases": [],
+  "release_date": "2025-06-12",
+  "source": "collectosk https://www.collectosk.com/2024-25-topps-chrome-sapphire-edition-uefa-club-competitions-soccer-cards/",
+  "partial": false,
+  "imported_at": "2026-12-01",
+  "subsets": [
+    {
+      "name": null,
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Kylian Mbappé",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "2",
+          "player": "Alessandro Bastoni",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "3",
+          "player": "Alejandro Grimaldo",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": "4",
+          "player": "Kang-in Lee",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "5",
+          "player": "Gabriel Martinelli",
+          "team": "Arsenal"
+        },
+        {
+          "number": "6",
+          "player": "Gavi",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "7",
+          "player": "Vini Jr.",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "8",
+          "player": "Antoine Griezmann",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "9",
+          "player": "Erling Haaland",
+          "team": "Manchester City"
+        },
+        {
+          "number": "10",
+          "player": "Harry Kane",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "11",
+          "player": "Rafael Leão",
+          "team": "AC Milan"
+        },
+        {
+          "number": "12",
+          "player": "Samuel Mbangula",
+          "team": "Juventus",
+          "rookie": true
+        },
+        {
+          "number": "13",
+          "player": "Jack Butland",
+          "team": "Rangers FC"
+        },
+        {
+          "number": "14",
+          "player": "Chido Obi",
+          "team": "Manchester United",
+          "rookie": true
+        },
+        {
+          "number": "15",
+          "player": "Ibrahim Mbaye",
+          "team": "Paris Saint-Germain",
+          "rookie": true
+        },
+        {
+          "number": "16",
+          "player": "Pau Víctor",
+          "team": "FC Barcelona",
+          "rookie": true
+        },
+        {
+          "number": "17",
+          "player": "Kevin de Bruyne",
+          "team": "Manchester City"
+        },
+        {
+          "number": "18",
+          "player": "Toby Collyer",
+          "team": "Manchester United",
+          "rookie": true
+        },
+        {
+          "number": "19",
+          "player": "Iker Losada",
+          "team": "Real Betis Balompié",
+          "rookie": true
+        },
+        {
+          "number": "20",
+          "player": "Loïs Openda",
+          "team": "RB Leipzig"
+        },
+        {
+          "number": "21",
+          "player": "Folarin Balogun",
+          "team": "AS Monaco"
+        },
+        {
+          "number": "22",
+          "player": "Jude Bellingham",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "23",
+          "player": "Nicolò Barella",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "24",
+          "player": "Ronald Araújo",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "25",
+          "player": "Douglas Luiz",
+          "team": "Juventus"
+        },
+        {
+          "number": "26",
+          "player": "James Tavernier",
+          "team": "Rangers FC"
+        },
+        {
+          "number": "27",
+          "player": "Lamine Yamal",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "28",
+          "player": "Nico Williams",
+          "team": "Athletic Club"
+        },
+        {
+          "number": "29",
+          "player": "Kobbie Mainoo",
+          "team": "Manchester United"
+        },
+        {
+          "number": "30",
+          "player": "Marlon Gomes",
+          "team": "FC Shakhtar Donetsk",
+          "rookie": true
+        },
+        {
+          "number": "31",
+          "player": "Gonçalo Ramos",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "32",
+          "player": "Cole Palmer",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "33",
+          "player": "Ollie Watkins",
+          "team": "Aston Villa"
+        },
+        {
+          "number": "34",
+          "player": "Kevin Zeroli",
+          "team": "AC Milan",
+          "rookie": true
+        },
+        {
+          "number": "35",
+          "player": "Conor Gallagher",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "36",
+          "player": "Gianluca Prestianni",
+          "team": "SL Benfica",
+          "rookie": true
+        },
+        {
+          "number": "37",
+          "player": "Xavi Simons",
+          "team": "RB Leipzig"
+        },
+        {
+          "number": "38",
+          "player": "Morgan Rogers",
+          "team": "Aston Villa"
+        },
+        {
+          "number": "39",
+          "player": "Marc Bernal",
+          "team": "FC Barcelona",
+          "rookie": true
+        },
+        {
+          "number": "40",
+          "player": "Viggo Gebel",
+          "team": "RB Leipzig",
+          "rookie": true
+        },
+        {
+          "number": "41",
+          "player": "Nicolas Jackson",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "42",
+          "player": "Jamal Musiala",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "43",
+          "player": "Quinten Timber",
+          "team": "Feyenoord",
+          "rookie": true
+        },
+        {
+          "number": "44",
+          "player": "Virgil van Dijk",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "45",
+          "player": "James Maddison",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "number": "46",
+          "player": "Nicolo Savona",
+          "team": "Juventus",
+          "rookie": true
+        },
+        {
+          "number": "47",
+          "player": "Phil Foden",
+          "team": "Manchester City"
+        },
+        {
+          "number": "48",
+          "player": "Rodrygo",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "49",
+          "player": "Ross McCausland",
+          "team": "Rangers FC"
+        },
+        {
+          "number": "50",
+          "player": "Lautaro Martínez",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "51",
+          "player": "Serhou Guirassy",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "52",
+          "player": "Unai Hernández",
+          "team": "FC Barcelona",
+          "rookie": true
+        },
+        {
+          "number": "53",
+          "player": "Declan Rice",
+          "team": "Arsenal"
+        },
+        {
+          "number": "54",
+          "player": "Victor Boniface",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": "55",
+          "player": "Minjae Kim",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "56",
+          "player": "Savinho",
+          "team": "Manchester City"
+        },
+        {
+          "number": "57",
+          "player": "Takumi Minamino",
+          "team": "AS Monaco"
+        },
+        {
+          "number": "58",
+          "player": "Jamie Bynoe-Gittens",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "59",
+          "player": "Kenan Yıldız",
+          "team": "Juventus"
+        },
+        {
+          "number": "60",
+          "player": "Ángel Di María",
+          "team": "SL Benfica"
+        },
+        {
+          "number": "61",
+          "player": "Aleksandar Pavlović",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "62",
+          "player": "Martin Ødegaard",
+          "team": "Arsenal"
+        },
+        {
+          "number": "63",
+          "player": "Ricardo Pepi",
+          "team": "PSV Eindhoven"
+        },
+        {
+          "number": "64",
+          "player": "Maghnes Akliouche",
+          "team": "AS Monaco"
+        },
+        {
+          "number": "65",
+          "player": "Theo Hernández",
+          "team": "AC Milan"
+        },
+        {
+          "number": "66",
+          "player": "Daniel Yañez",
+          "team": "Real Madrid C.F.",
+          "rookie": true
+        },
+        {
+          "number": "67",
+          "player": "Patrik Schick",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": "68",
+          "player": "Heung-Min Son",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "number": "69",
+          "player": "Jérémy Doku",
+          "team": "Manchester City"
+        },
+        {
+          "number": "70",
+          "player": "Fikayo Tomori",
+          "team": "AC Milan"
+        },
+        {
+          "number": "71",
+          "player": "Destiny Udogie",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "number": "72",
+          "player": "Oihan Sancet",
+          "team": "Athletic Club"
+        },
+        {
+          "number": "73",
+          "player": "Alex Jimenez",
+          "team": "AC Milan",
+          "rookie": true
+        },
+        {
+          "number": "74",
+          "player": "Ayase Ueda",
+          "team": "Feyenoord"
+        },
+        {
+          "number": "75",
+          "player": "Ken Izekor",
+          "team": "Bayer 04 Leverkusen",
+          "rookie": true
+        },
+        {
+          "number": "76",
+          "player": "Christian Pulisic",
+          "team": "AC Milan"
+        },
+        {
+          "number": "77",
+          "player": "Bukayo Saka",
+          "team": "Arsenal"
+        },
+        {
+          "number": "78",
+          "player": "Jeremie Frimpong",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": "79",
+          "player": "Yunus Musah",
+          "team": "AC Milan"
+        },
+        {
+          "number": "80",
+          "player": "Cyriel Dessers",
+          "team": "Rangers FC"
+        },
+        {
+          "number": "81",
+          "player": "Michael Olise",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "82",
+          "player": "Mattia Liberali",
+          "team": "AC Milan",
+          "rookie": true
+        },
+        {
+          "number": "83",
+          "player": "Assan Ouédraogo",
+          "team": "RB Leipzig",
+          "rookie": true
+        },
+        {
+          "number": "84",
+          "player": "Johnny Cardoso",
+          "team": "Real Betis Balompié"
+        },
+        {
+          "number": "85",
+          "player": "Toni Fernández",
+          "team": "FC Barcelona",
+          "rookie": true
+        },
+        {
+          "number": "86",
+          "player": "Nicolás Otamendi",
+          "team": "SL Benfica"
+        },
+        {
+          "number": "87",
+          "player": "Mohamed Salah",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "88",
+          "player": "Timothy Weah",
+          "team": "Juventus"
+        },
+        {
+          "number": "89",
+          "player": "Darwin Núñez",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "90",
+          "player": "Julian Brandt",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "91",
+          "player": "Oscar Bobb",
+          "team": "Manchester City"
+        },
+        {
+          "number": "92",
+          "player": "Matty Warhurst",
+          "team": "Manchester City",
+          "rookie": true
+        },
+        {
+          "number": "93",
+          "player": "Eduardo Camavinga",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "94",
+          "player": "Dani Olmo",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "95",
+          "player": "Benjamin Šeško",
+          "team": "RB Leipzig"
+        },
+        {
+          "number": "96",
+          "player": "Alphonso Davies",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "97",
+          "player": "Jesper Uneken",
+          "team": "PSV Eindhoven",
+          "rookie": true
+        },
+        {
+          "number": "98",
+          "player": "João Palhinha",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "99",
+          "player": "Thomas Müller",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "100",
+          "player": "Endrick",
+          "team": "Real Madrid C.F.",
+          "rookie": true
+        },
+        {
+          "number": "101",
+          "player": "Manuel Neuer",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "102",
+          "player": "Tosin Adarabioyo",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "103",
+          "player": "Kassoum Ouattara",
+          "team": "AS Monaco",
+          "rookie": true
+        },
+        {
+          "number": "104",
+          "player": "Trent Alexander-Arnold",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "105",
+          "player": "Karim Adeyemi",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "106",
+          "player": "Omari Kellyman",
+          "team": "Chelsea FC",
+          "rookie": true
+        },
+        {
+          "number": "107",
+          "player": "Gleison Bremer",
+          "team": "Juventus"
+        },
+        {
+          "number": "108",
+          "player": "Geovany Quenda",
+          "team": "Sporting CP",
+          "rookie": true
+        },
+        {
+          "number": "109",
+          "player": "Ousmane Dembélé",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "110",
+          "player": "Samu Aghehowa",
+          "team": "FC Porto"
+        },
+        {
+          "number": "111",
+          "player": "Marcus Thuram",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "112",
+          "player": "Lucas Bergvall",
+          "team": "Tottenham Hotspur",
+          "rookie": true
+        },
+        {
+          "number": "113",
+          "player": "Noni Madueke",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "114",
+          "player": "Emiliano Martínez",
+          "team": "Aston Villa"
+        },
+        {
+          "number": "115",
+          "player": "Marc Guiu",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "116",
+          "player": "Bradley Barcola",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "117",
+          "player": "Deniz Gül",
+          "team": "FC Porto",
+          "rookie": true
+        },
+        {
+          "number": "118",
+          "player": "Kjell Wätjen",
+          "team": "Borussia Dortmund",
+          "rookie": true
+        },
+        {
+          "number": "119",
+          "player": "Georgiy Sudakov",
+          "team": "FC Shakhtar Donetsk"
+        },
+        {
+          "number": "120",
+          "player": "Tygo Land",
+          "team": "PSV Eindhoven",
+          "rookie": true
+        },
+        {
+          "number": "121",
+          "player": "Joshua Zirkzee",
+          "team": "Manchester United"
+        },
+        {
+          "number": "122",
+          "player": "Ousmane Diomande",
+          "team": "Sporting CP"
+        },
+        {
+          "number": "123",
+          "player": "Pablo Barrios",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "124",
+          "player": "Federico Chiesa",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "125",
+          "player": "Kai Havertz",
+          "team": "Arsenal"
+        },
+        {
+          "number": "126",
+          "player": "Antoni Milambo",
+          "team": "Feyenoord"
+        },
+        {
+          "number": "127",
+          "player": "Alistair Johnston",
+          "team": "Celtic FC"
+        },
+        {
+          "number": "128",
+          "player": "Andrea Natali",
+          "team": "Bayer 04 Leverkusen",
+          "rookie": true
+        },
+        {
+          "number": "129",
+          "player": "Federico Dimarco",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "130",
+          "player": "Daizen Maeda",
+          "team": "Celtic FC"
+        },
+        {
+          "number": "131",
+          "player": "Viktor Gyökeres",
+          "team": "Sporting CP"
+        },
+        {
+          "number": "132",
+          "player": "Rafael Nel",
+          "team": "Sporting CP",
+          "rookie": true
+        },
+        {
+          "number": "133",
+          "player": "Leon Bailey",
+          "team": "Aston Villa"
+        },
+        {
+          "number": "134",
+          "player": "Pedro Gonçalves",
+          "team": "Sporting CP"
+        },
+        {
+          "number": "135",
+          "player": "Arthur Vermeeren",
+          "team": "RB Leipzig"
+        },
+        {
+          "number": "136",
+          "player": "Cesare Casadei",
+          "team": "Chelsea FC",
+          "rookie": true
+        },
+        {
+          "number": "137",
+          "player": "Rodrigo Mora",
+          "team": "FC Porto",
+          "rookie": true
+        },
+        {
+          "number": "138",
+          "player": "Givairo Read",
+          "team": "Feyenoord",
+          "rookie": true
+        },
+        {
+          "number": "139",
+          "player": "Tijjani Reijnders",
+          "team": "AC Milan"
+        },
+        {
+          "number": "140",
+          "player": "Kyogo Furuhashi",
+          "team": "Celtic FC"
+        },
+        {
+          "number": "141",
+          "player": "Leroy Sané",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "142",
+          "player": "Ian Maatsen",
+          "team": "Aston Villa"
+        },
+        {
+          "number": "143",
+          "player": "Isco",
+          "team": "Real Betis Balompié"
+        },
+        {
+          "number": "144",
+          "player": "Justin Oboavwoduo",
+          "team": "Manchester City",
+          "rookie": true
+        },
+        {
+          "number": "145",
+          "player": "Unai Gómez",
+          "team": "Athletic Club"
+        },
+        {
+          "number": "146",
+          "player": "Aingeru Olabarrieta",
+          "team": "Athletic Club",
+          "rookie": true
+        },
+        {
+          "number": "147",
+          "player": "Alejandro Garnacho",
+          "team": "Manchester United"
+        },
+        {
+          "number": "148",
+          "player": "Noah Darvich",
+          "team": "FC Barcelona",
+          "rookie": true
+        },
+        {
+          "number": "149",
+          "player": "Luka Modrić",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "150",
+          "player": "Florian Wirtz",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": "151",
+          "player": "Arne Engels",
+          "team": "Celtic FC"
+        },
+        {
+          "number": "152",
+          "player": "Bruno Fernandes",
+          "team": "Manchester United"
+        },
+        {
+          "number": "153",
+          "player": "Marc-André ter Stegen",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "154",
+          "player": "Myles Lewis-Skelly",
+          "team": "Arsenal",
+          "rookie": true
+        },
+        {
+          "number": "155",
+          "player": "Nicolas Raskin",
+          "team": "Rangers FC"
+        },
+        {
+          "number": "156",
+          "player": "João Simões",
+          "team": "Sporting CP",
+          "rookie": true
+        },
+        {
+          "number": "157",
+          "player": "Kevin",
+          "team": "FC Shakhtar Donetsk",
+          "rookie": true
+        },
+        {
+          "number": "158",
+          "player": "Ethan Nwaneri",
+          "team": "Arsenal",
+          "rookie": true
+        },
+        {
+          "number": "159",
+          "player": "Maximilian Beier",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "160",
+          "player": "Weston McKennie",
+          "team": "Juventus"
+        },
+        {
+          "number": "161",
+          "player": "Héctor Bellerín",
+          "team": "Real Betis Balompié"
+        },
+        {
+          "number": "162",
+          "player": "Fermín López",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "163",
+          "player": "Gianluigi Donnarumma",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "164",
+          "player": "Federico Valverde",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "165",
+          "player": "Hakan Çalhanoğlu",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "166",
+          "player": "Julien Duranville",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "167",
+          "player": "Vinícius Tobias",
+          "team": "FC Shakhtar Donetsk",
+          "rookie": true
+        },
+        {
+          "number": "168",
+          "player": "Gregor Kobel",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "169",
+          "player": "Luis Díaz",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "170",
+          "player": "Archie Gray",
+          "team": "Tottenham Hotspur",
+          "rookie": true
+        },
+        {
+          "number": "171",
+          "player": "Julián Álvarez",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "172",
+          "player": "Frenkie de Jong",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "173",
+          "player": "Senny Mayulu",
+          "team": "Paris Saint-Germain",
+          "rookie": true
+        },
+        {
+          "number": "174",
+          "player": "Pedri",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "175",
+          "player": "Antonio Nusa",
+          "team": "RB Leipzig"
+        },
+        {
+          "number": "176",
+          "player": "Dušan Vlahović",
+          "team": "Juventus"
+        },
+        {
+          "number": "177",
+          "player": "Conrad Harder",
+          "team": "Sporting CP",
+          "rookie": true
+        },
+        {
+          "number": "178",
+          "player": "Johan Bakayoko",
+          "team": "PSV Eindhoven"
+        },
+        {
+          "number": "179",
+          "player": "Harry Amass",
+          "team": "Manchester United",
+          "rookie": true
+        },
+        {
+          "number": "180",
+          "player": "Ethan Wheatley",
+          "team": "Manchester United",
+          "rookie": true
+        },
+        {
+          "number": "181",
+          "player": "Álvaro Carreras",
+          "team": "SL Benfica",
+          "rookie": true
+        },
+        {
+          "number": "182",
+          "player": "Alexis Mac Allister",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "183",
+          "player": "Francesco Camarda",
+          "team": "AC Milan"
+        },
+        {
+          "number": "184",
+          "player": "Rasmus Højlund",
+          "team": "Manchester United"
+        },
+        {
+          "number": "185",
+          "player": "George Ilenikhena",
+          "team": "AS Monaco",
+          "rookie": true
+        },
+        {
+          "number": "186",
+          "player": "Raúl Asencio",
+          "team": "Real Madrid C.F.",
+          "rookie": true
+        },
+        {
+          "number": "187",
+          "player": "Martim Fernandes",
+          "team": "FC Porto",
+          "rookie": true
+        },
+        {
+          "number": "188",
+          "player": "Assane Diao",
+          "team": "Real Betis Balompié"
+        },
+        {
+          "number": "189",
+          "player": "Santiago Giménez",
+          "team": "Feyenoord"
+        },
+        {
+          "number": "190",
+          "player": "Trey Nyoni",
+          "team": "Liverpool FC",
+          "rookie": true
+        },
+        {
+          "number": "191",
+          "player": "Cole Campbell",
+          "team": "Borussia Dortmund",
+          "rookie": true
+        },
+        {
+          "number": "192",
+          "player": "Rodrigo de Paul",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "193",
+          "player": "Jayden Danns",
+          "team": "Liverpool FC",
+          "rookie": true
+        },
+        {
+          "number": "194",
+          "player": "Isaac Babadi",
+          "team": "PSV Eindhoven"
+        },
+        {
+          "number": "195",
+          "player": "Davide Frattesi",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "196",
+          "player": "Pau Cubarsi",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "197",
+          "player": "Warren Zaïre-Emery",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "198",
+          "player": "Mike Maignan",
+          "team": "AC Milan"
+        },
+        {
+          "number": "199",
+          "player": "Mikey Moore",
+          "team": "Tottenham Hotspur",
+          "rookie": true
+        },
+        {
+          "number": "200",
+          "player": "Robert Lewandowski",
+          "team": "FC Barcelona"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Yellow",
+          "print_run": 75
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Padparadscha",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Base Image Variations",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "15",
+          "player": "Ibrahim Mbaye",
+          "team": "Paris Saint-Germain",
+          "rookie": true
+        },
+        {
+          "number": "27",
+          "player": "Lamine Yamal",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "29",
+          "player": "Kobbie Mainoo",
+          "team": "Manchester United"
+        },
+        {
+          "number": "62",
+          "player": "Martin Ødegaard",
+          "team": "Arsenal"
+        },
+        {
+          "number": "76",
+          "player": "Christian Pulisic",
+          "team": "AC Milan"
+        },
+        {
+          "number": "100",
+          "player": "Endrick",
+          "team": "Real Madrid C.F.",
+          "rookie": true
+        },
+        {
+          "number": "108",
+          "player": "Geovany Quenda",
+          "team": "Sporting CP",
+          "rookie": true
+        },
+        {
+          "number": "118",
+          "player": "Kjell Wätjen",
+          "team": "Borussia Dortmund",
+          "rookie": true
+        },
+        {
+          "number": "173",
+          "player": "Ronaldinho",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "178",
+          "player": "Ronaldo",
+          "team": "PSV Eindhoven"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Padparadscha",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Final Destination",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "FD-1",
+          "player": "Alistair Johnston",
+          "team": "Celtic FC"
+        },
+        {
+          "number": "FD-2",
+          "player": "Morten Hjulmand",
+          "team": "Sporting CP"
+        },
+        {
+          "number": "FD-3",
+          "player": "Minjae Kim",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "FD-4",
+          "player": "Alessandro Bastoni",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "FD-5",
+          "player": "Takumi Minamino",
+          "team": "AS Monaco"
+        },
+        {
+          "number": "FD-6",
+          "player": "Rodri",
+          "team": "Manchester City"
+        },
+        {
+          "number": "FD-7",
+          "player": "Arda Güler",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "FD-8",
+          "player": "Ben White",
+          "team": "Arsenal"
+        },
+        {
+          "number": "FD-9",
+          "player": "Ronald Araújo",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "FD-10",
+          "player": "Julian Brandt",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "FD-11",
+          "player": "Bernardo Silva",
+          "team": "Manchester City"
+        },
+        {
+          "number": "FD-12",
+          "player": "Conrad Harder",
+          "team": "Sporting CP",
+          "rookie": true
+        },
+        {
+          "number": "FD-13",
+          "player": "Rodrygo",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "FD-14",
+          "player": "Morgan Rogers",
+          "team": "Aston Villa"
+        },
+        {
+          "number": "FD-15",
+          "player": "Nico Schlotterbeck",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "FD-16",
+          "player": "Alexis Mac Allister",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "FD-17",
+          "player": "Gleison Bremer",
+          "team": "Juventus"
+        },
+        {
+          "number": "FD-18",
+          "player": "Patrik Schick",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": "FD-19",
+          "player": "Koke",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "FD-20",
+          "player": "Myles Lewis-Skelly",
+          "team": "Arsenal",
+          "rookie": true
+        },
+        {
+          "number": "FD-21",
+          "player": "Nicolás Otamendi",
+          "team": "SL Benfica"
+        },
+        {
+          "number": "FD-22",
+          "player": "Georgiy Sudakov",
+          "team": "FC Shakhtar Donetsk"
+        },
+        {
+          "number": "FD-23",
+          "player": "Ayase Ueda",
+          "team": "Feyenoord"
+        },
+        {
+          "number": "FD-24",
+          "player": "Douglas Luiz",
+          "team": "Juventus"
+        },
+        {
+          "number": "FD-25",
+          "player": "João Neves",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "FD-26",
+          "player": "Mike Maignan",
+          "team": "AC Milan"
+        },
+        {
+          "number": "FD-27",
+          "player": "Benjamin Šeško",
+          "team": "RB Leipzig"
+        },
+        {
+          "number": "FD-28",
+          "player": "Henrikh Mkhitaryan",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "FD-29",
+          "player": "Tygo Land",
+          "team": "PSV Eindhoven",
+          "rookie": true
+        },
+        {
+          "number": "FD-30",
+          "player": "Fermín López",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "FD-31",
+          "player": "Lucas Beraldo",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "FD-32",
+          "player": "Alisson Becker",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "FD-33",
+          "player": "Serge Gnabry",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "FD-34",
+          "player": "Álvaro Carreras",
+          "team": "SL Benfica",
+          "rookie": true
+        },
+        {
+          "number": "FD-35",
+          "player": "Alejandro Grimaldo",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": "FD-36",
+          "player": "Fikayo Tomori",
+          "team": "AC Milan"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Padparadscha",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Infinite Sapphire",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "IS-1",
+          "player": "Endrick",
+          "team": "Real Madrid C.F.",
+          "rookie": true
+        },
+        {
+          "number": "IS-2",
+          "player": "Kaká",
+          "team": "AC Milan"
+        },
+        {
+          "number": "IS-3",
+          "player": "Harry Kane",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "IS-4",
+          "player": "Phil Foden",
+          "team": "Manchester City"
+        },
+        {
+          "number": "IS-5",
+          "player": "Zlatan Ibrahimović",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "IS-6",
+          "player": "Lamine Yamal",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "IS-7",
+          "player": "Mohamed Salah",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "IS-8",
+          "player": "Bukayo Saka",
+          "team": "Arsenal"
+        },
+        {
+          "number": "IS-9",
+          "player": "Kylian Mbappé",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "IS-10",
+          "player": "Johan Cruyff",
+          "team": "FC Barcelona"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Sapphire Selections",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "SS-1",
+          "player": "Julián Álvarez",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "SS-2",
+          "player": "Santiago Giménez",
+          "team": "Feyenoord"
+        },
+        {
+          "number": "SS-3",
+          "player": "Florian Wirtz",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": "SS-4",
+          "player": "Jayden Danns",
+          "team": "Liverpool FC",
+          "rookie": true
+        },
+        {
+          "number": "SS-5",
+          "player": "Endrick",
+          "team": "Real Madrid C.F.",
+          "rookie": true
+        },
+        {
+          "number": "SS-6",
+          "player": "Kenan Yıldız",
+          "team": "Juventus"
+        },
+        {
+          "number": "SS-7",
+          "player": "Vini Jr.",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "SS-8",
+          "player": "Lamine Yamal",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "SS-9",
+          "player": "Kylian Mbappé",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "SS-10",
+          "player": "Samuel Mbangula",
+          "team": "Juventus",
+          "rookie": true
+        },
+        {
+          "number": "SS-11",
+          "player": "Bradley Barcola",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "SS-12",
+          "player": "Ollie Watkins",
+          "team": "Aston Villa"
+        },
+        {
+          "number": "SS-13",
+          "player": "Bukayo Saka",
+          "team": "Arsenal"
+        },
+        {
+          "number": "SS-14",
+          "player": "Nicolò Barella",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "SS-15",
+          "player": "Mohamed Salah",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "SS-16",
+          "player": "Jamal Musiala",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "SS-17",
+          "player": "Chido Obi",
+          "team": "Manchester United",
+          "rookie": true
+        },
+        {
+          "number": "SS-18",
+          "player": "Cole Palmer",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "SS-19",
+          "player": "Johan Bakayoko",
+          "team": "PSV Eindhoven"
+        },
+        {
+          "number": "SS-20",
+          "player": "Jude Bellingham",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "SS-21",
+          "player": "Serhou Guirassy",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "SS-22",
+          "player": "Rafael Leão",
+          "team": "AC Milan"
+        },
+        {
+          "number": "SS-23",
+          "player": "Savinho",
+          "team": "Manchester City"
+        },
+        {
+          "number": "SS-24",
+          "player": "Heung-Min Son",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "number": "SS-25",
+          "player": "Erling Haaland",
+          "team": "Manchester City"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Padparadscha",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Wonderkids",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "WK-1",
+          "player": "Lamine Yamal",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "WK-2",
+          "player": "Endrick",
+          "team": "Real Madrid C.F.",
+          "rookie": true
+        },
+        {
+          "number": "WK-3",
+          "player": "Chido Obi",
+          "team": "Manchester United",
+          "rookie": true
+        },
+        {
+          "number": "WK-4",
+          "player": "Ibrahim Mbaye",
+          "team": "Paris Saint-Germain",
+          "rookie": true
+        },
+        {
+          "number": "WK-5",
+          "player": "Archie Gray",
+          "team": "Tottenham Hotspur",
+          "rookie": true
+        },
+        {
+          "number": "WK-6",
+          "player": "Pau Víctor",
+          "team": "FC Barcelona",
+          "rookie": true
+        },
+        {
+          "number": "WK-7",
+          "player": "Aleksandar Pavlović",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "WK-8",
+          "player": "Ethan Nwaneri",
+          "team": "Arsenal",
+          "rookie": true
+        },
+        {
+          "number": "WK-9",
+          "player": "Bradley Barcola",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "WK-10",
+          "player": "Unai Hernández",
+          "team": "FC Barcelona",
+          "rookie": true
+        },
+        {
+          "number": "WK-11",
+          "player": "Kjell Wätjen",
+          "team": "Borussia Dortmund",
+          "rookie": true
+        },
+        {
+          "number": "WK-12",
+          "player": "Ethan Wheatley",
+          "team": "Manchester United",
+          "rookie": true
+        },
+        {
+          "number": "WK-13",
+          "player": "Pau Cubarsi",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "WK-14",
+          "player": "Francesco Camarda",
+          "team": "AC Milan"
+        },
+        {
+          "number": "WK-15",
+          "player": "Senny Mayulu",
+          "team": "Paris Saint-Germain",
+          "rookie": true
+        },
+        {
+          "number": "WK-16",
+          "player": "Lucas Bergvall",
+          "team": "Tottenham Hotspur",
+          "rookie": true
+        },
+        {
+          "number": "WK-17",
+          "player": "Savinho",
+          "team": "Manchester City"
+        },
+        {
+          "number": "WK-18",
+          "player": "Trey Nyoni",
+          "team": "Liverpool FC",
+          "rookie": true
+        },
+        {
+          "number": "WK-19",
+          "player": "Kenan Yıldız",
+          "team": "Juventus"
+        },
+        {
+          "number": "WK-20",
+          "player": "Kevin",
+          "team": "FC Shakhtar Donetsk",
+          "rookie": true
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Padparadscha",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Base Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "CA-AC",
+          "player": "Álvaro Carreras",
+          "team": "SL Benfica",
+          "rookie": true
+        },
+        {
+          "number": "CA-AG",
+          "player": "Antoine Griezmann",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "CA-AH",
+          "player": "Archie Gray",
+          "team": "Tottenham Hotspur",
+          "rookie": true
+        },
+        {
+          "number": "CA-AI",
+          "player": "Andrés Iniesta",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-AP",
+          "player": "Andrea Pirlo",
+          "team": "AC Milan"
+        },
+        {
+          "number": "CA-BE",
+          "player": "Bernardo Silva",
+          "team": "Manchester City"
+        },
+        {
+          "number": "CA-BF",
+          "player": "Bruno Fernandes",
+          "team": "Manchester United"
+        },
+        {
+          "number": "CA-BS",
+          "player": "Bukayo Saka",
+          "team": "Arsenal"
+        },
+        {
+          "number": "CA-CH",
+          "player": "Federico Chiesa",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "CA-CO",
+          "player": "Chido Obi",
+          "team": "Manchester United",
+          "rookie": true
+        },
+        {
+          "number": "CA-CP",
+          "player": "Cole Palmer",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "CA-DB",
+          "player": "Dennis Bergkamp",
+          "team": "Arsenal"
+        },
+        {
+          "number": "CA-DD",
+          "player": "Didier Drogba",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "CA-DM",
+          "player": "Donyell Malen",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "CA-DN",
+          "player": "Darwin Núñez",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "CA-DS",
+          "player": "David Silva",
+          "team": "Manchester City"
+        },
+        {
+          "number": "CA-DV",
+          "player": "David Villa",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-E",
+          "player": "Endrick",
+          "team": "Real Madrid C.F.",
+          "rookie": true
+        },
+        {
+          "number": "CA-EH",
+          "player": "Erling Haaland",
+          "team": "Manchester City"
+        },
+        {
+          "number": "CA-EM",
+          "player": "Emiliano Martínez",
+          "team": "Aston Villa"
+        },
+        {
+          "number": "CA-EN",
+          "player": "Ethan Nwaneri",
+          "team": "Arsenal",
+          "rookie": true
+        },
+        {
+          "number": "CA-EW",
+          "player": "Ethan Wheatley",
+          "team": "Manchester United",
+          "rookie": true
+        },
+        {
+          "number": "CA-FL",
+          "player": "Frank Lampard",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "CA-FT",
+          "player": "Fernando Torres",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "CA-GB",
+          "player": "Gareth Bale",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "number": "CA-GI",
+          "player": "George Ilenikhena",
+          "team": "AS Monaco",
+          "rookie": true
+        },
+        {
+          "number": "CA-GL",
+          "player": "Arda Güler",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "CA-GQ",
+          "player": "Geovany Quenda",
+          "team": "Sporting CP",
+          "rookie": true
+        },
+        {
+          "number": "CA-GU",
+          "player": "Ruud Gullit",
+          "team": "AC Milan"
+        },
+        {
+          "number": "CA-GV",
+          "player": "Gavi",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-GW",
+          "player": "George Weah",
+          "team": "AC Milan"
+        },
+        {
+          "number": "CA-GY",
+          "player": "Serhou Guirassy",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "CA-HE",
+          "player": "Theo Hernández",
+          "team": "AC Milan"
+        },
+        {
+          "number": "CA-HK",
+          "player": "Harry Kane",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "CA-HL",
+          "player": "Henrik Larsson",
+          "team": "Celtic FC"
+        },
+        {
+          "number": "CA-HS",
+          "player": "Heung-Min Son",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "number": "CA-HZ",
+          "player": "Eden Hazard",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "CA-JA",
+          "player": "Julián Álvarez",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "CA-JB",
+          "player": "Jude Bellingham",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "CA-JD",
+          "player": "Jayden Danns",
+          "team": "Liverpool FC",
+          "rookie": true
+        },
+        {
+          "number": "CA-JF",
+          "player": "João Félix",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "CA-JM",
+          "player": "Jamal Musiala",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "CA-JO",
+          "player": "Jay-Jay Okocha",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "CA-JT",
+          "player": "John Terry",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "CA-KA",
+          "player": "Karim Adeyemi",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "CA-KD",
+          "player": "Kevin de Bruyne",
+          "team": "Manchester City"
+        },
+        {
+          "number": "CA-KI",
+          "player": "Ken Izekor",
+          "team": "Bayer 04 Leverkusen",
+          "rookie": true
+        },
+        {
+          "number": "CA-KK",
+          "player": "Kaká",
+          "team": "AC Milan"
+        },
+        {
+          "number": "CA-KM",
+          "player": "Kobbie Mainoo",
+          "team": "Manchester United"
+        },
+        {
+          "number": "CA-KW",
+          "player": "Kjell Wätjen",
+          "team": "Borussia Dortmund",
+          "rookie": true
+        },
+        {
+          "number": "CA-LA",
+          "player": "Lautaro Martínez",
+          "team": "FC Internazionale Milano"
+        },
+        {
+          "number": "CA-LB",
+          "player": "Lucas Bergvall",
+          "team": "Tottenham Hotspur",
+          "rookie": true
+        },
+        {
+          "number": "CA-LE",
+          "player": "Rafael Leão",
+          "team": "AC Milan"
+        },
+        {
+          "number": "CA-LM",
+          "player": "Lionel Messi",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-LO",
+          "player": "Lothar Matthäus",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "CA-LS",
+          "player": "Leroy Sané",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "CA-LU",
+          "player": "Luka Modrić",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "CA-MB",
+          "player": "Michael Ballack",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "CA-MI",
+          "player": "Mikey Moore",
+          "team": "Tottenham Hotspur",
+          "rookie": true
+        },
+        {
+          "number": "CA-MR",
+          "player": "Rodrigo Mora",
+          "team": "FC Porto",
+          "rookie": true
+        },
+        {
+          "number": "CA-MW",
+          "player": "Matty Warhurst",
+          "team": "Manchester City",
+          "rookie": true
+        },
+        {
+          "number": "CA-ND",
+          "player": "Noah Darvich",
+          "team": "FC Barcelona",
+          "rookie": true
+        },
+        {
+          "number": "CA-NE",
+          "player": "Neymar Jr",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-NI",
+          "player": "Nicolo Savona",
+          "team": "Juventus",
+          "rookie": true
+        },
+        {
+          "number": "CA-NW",
+          "player": "Nico Williams",
+          "team": "Athletic Club"
+        },
+        {
+          "number": "CA-OB",
+          "player": "Oscar Bobb",
+          "team": "Manchester City"
+        },
+        {
+          "number": "CA-OW",
+          "player": "Ollie Watkins",
+          "team": "Aston Villa"
+        },
+        {
+          "number": "CA-OZ",
+          "player": "Mesut Özil",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "CA-PF",
+          "player": "Phil Foden",
+          "team": "Manchester City"
+        },
+        {
+          "number": "CA-PG",
+          "player": "Paul Gascoigne",
+          "team": "Rangers FC"
+        },
+        {
+          "number": "CA-PI",
+          "player": "Pedri",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-PL",
+          "player": "Philipp Lahm",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "CA-PM",
+          "player": "Paolo Maldini",
+          "team": "AC Milan"
+        },
+        {
+          "number": "CA-PN",
+          "player": "Pavel Nedvěd",
+          "team": "Juventus"
+        },
+        {
+          "number": "CA-PV",
+          "player": "Pau Víctor",
+          "team": "FC Barcelona",
+          "rookie": true
+        },
+        {
+          "number": "CA-RI",
+          "player": "Ronaldinho",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-RL",
+          "player": "Robert Lewandowski",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-RO",
+          "player": "Ronaldo",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "CA-RP",
+          "player": "Raphinha",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-RV",
+          "player": "Rivaldo",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "CA-RY",
+          "player": "Rodrygo",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "CA-SA",
+          "player": "Sergio Agüero",
+          "team": "Manchester City"
+        },
+        {
+          "number": "CA-SG",
+          "player": "Steven Gerrard",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "CA-SM",
+          "player": "Senny Mayulu",
+          "team": "Paris Saint-Germain",
+          "rookie": true
+        },
+        {
+          "number": "CA-SV",
+          "player": "Savinho",
+          "team": "Manchester City"
+        },
+        {
+          "number": "CA-SW",
+          "player": "Bastian Schweinsteiger",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "CA-TH",
+          "player": "Thierry Henry",
+          "team": "Arsenal"
+        },
+        {
+          "number": "CA-TN",
+          "player": "Trey Nyoni",
+          "team": "Liverpool FC",
+          "rookie": true
+        },
+        {
+          "number": "CA-VB",
+          "player": "Victor Boniface",
+          "team": "Bayer 04 Leverkusen"
+        },
+        {
+          "number": "CA-VG",
+          "player": "Viktor Gyökeres",
+          "team": "Sporting CP"
+        },
+        {
+          "number": "CA-VJ",
+          "player": "Vini Jr.",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "CA-VP",
+          "player": "Robin van Persie",
+          "team": "Manchester United"
+        },
+        {
+          "number": "CA-VV",
+          "player": "Virgil van Dijk",
+          "team": "Liverpool FC"
+        },
+        {
+          "number": "CA-WZ",
+          "player": "Warren Zaïre-Emery",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "CA-XS",
+          "player": "Xavi Simons",
+          "team": "RB Leipzig"
+        },
+        {
+          "number": "CA-ZI",
+          "player": "Zlatan Ibrahimović",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "CA-ZZ",
+          "player": "Zinédine Zidane",
+          "team": "Real Madrid C.F."
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Yellow",
+          "print_run": 75
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Padparadscha",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Future Stars Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "FSA-AM",
+          "player": "Antoni Milambo",
+          "team": "Feyenoord"
+        },
+        {
+          "number": "FSA-BB",
+          "player": "Bradley Barcola",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "FSA-FC",
+          "player": "Francesco Camarda",
+          "team": "AC Milan"
+        },
+        {
+          "number": "FSA-JD",
+          "player": "Julien Duranville",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "FSA-KY",
+          "player": "Kenan Yıldız",
+          "team": "Juventus"
+        },
+        {
+          "number": "FSA-LY",
+          "player": "Lamine Yamal",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "FSA-MR",
+          "player": "Morgan Rogers",
+          "team": "Aston Villa"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Yellow",
+          "print_run": 75
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Padparadscha",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Sapphire Selections Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "SSA-BB",
+          "player": "Bradley Barcola",
+          "team": "Paris Saint-Germain"
+        },
+        {
+          "number": "SSA-CP",
+          "player": "Cole Palmer",
+          "team": "Chelsea FC"
+        },
+        {
+          "number": "SSA-E",
+          "player": "Endrick",
+          "team": "Real Madrid C.F.",
+          "rookie": true
+        },
+        {
+          "number": "SSA-EH",
+          "player": "Erling Haaland",
+          "team": "Manchester City"
+        },
+        {
+          "number": "SSA-GU",
+          "player": "Serhou Guirassy",
+          "team": "Borussia Dortmund"
+        },
+        {
+          "number": "SSA-HS",
+          "player": "Heung-Min Son",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "number": "SSA-JA",
+          "player": "Julián Álvarez",
+          "team": "Atlético de Madrid"
+        },
+        {
+          "number": "SSA-JB",
+          "player": "Jude Bellingham",
+          "team": "Real Madrid C.F."
+        },
+        {
+          "number": "SSA-JM",
+          "player": "Jamal Musiala",
+          "team": "FC Bayern München"
+        },
+        {
+          "number": "SSA-KY",
+          "player": "Kenan Yıldız",
+          "team": "Juventus"
+        },
+        {
+          "number": "SSA-LY",
+          "player": "Lamine Yamal",
+          "team": "FC Barcelona"
+        },
+        {
+          "number": "SSA-RL",
+          "player": "Rafael Leão",
+          "team": "AC Milan"
+        },
+        {
+          "number": "SSA-SV",
+          "player": "Savinho",
+          "team": "Manchester City"
+        },
+        {
+          "number": "SSA-VI",
+          "player": "Vini Jr.",
+          "team": "Real Madrid C.F."
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    }
+  ]
+}
