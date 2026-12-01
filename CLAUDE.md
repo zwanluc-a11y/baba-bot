@@ -5,7 +5,7 @@ Inkoopbot voor trading cards (BabaYan Enterprise). Lees `PLAN.md` voor de archit
 ## Harde regels
 - **Geen bod zonder menselijke goedkeuring.** Een uitgaand bod kan alleen ontstaan vanuit een `approve`-actie van een ingelogde gebruiker. De enige uitzondering is de automatische afwijzing onder de drempel, en die is uit te zetten.
 - **Geen echte berichten versturen en geen betaalde API's aanroepen** (Claude live, prijsbronnen) zonder bevestiging van de gebruiker. Voor eval-runs met de Claude API is tot €5 per run goedgekeurd.
-- **Geen scraper** (Collectosk of anders) zonder expliciete bevestiging dat we toestemming hebben.
+- **Geen scraper** zonder expliciete bevestiging dat we toestemming hebben. **Collectosk: toestemming bevestigd door BabaYan op 2026-12-01.** Scrape beleefd (≥ 2 s per request, caching, alleen wat nodig is) en stop bij blokkades of gewijzigde voorwaarden. `collectosk.com` moet in de netwerkinstellingen van de omgeving toegestaan zijn; werk daar niet omheen. Andere bronnen: eerst vragen.
 - **Nooit een prijs verzinnen.** Geen comps betekent `no_data` en een mens beoordeelt. Een indicatieve waarde (afgeleid van andere parallels) wordt altijd zichtbaar gelabeld en nooit automatisch aangeboden.
 - **Extractie gokt niet.** Wat niet zichtbaar is, wordt `null` of krijgt een lage confidence.
 - **Secrets alleen in `.env`.** Nooit in code, logs, fixtures of commits. Nieuwe variabelen komen ook in `.env.example`.
@@ -18,7 +18,8 @@ Inkoopbot voor trading cards (BabaYan Enterprise). Lees `PLAN.md` voor de archit
 - Externe calls lopen via `core/infra` (cache, rate limit, kostenregistratie in `api_costs`).
 - Bedragen in **euro-centen als integer** (`*_cents`) in DB en logica. Pas in de UI formatteren.
 - Alle drempels, percentages en termijnen komen uit de config (`core/config`, versioned in `config_versions`). Nooit hardcoden.
-- Een nieuwe categorie komt in `core/categories/<naam>/` en wordt geregistreerd in `registry.ts`.
+- Een nieuwe categorie komt in `core/categories/<naam>/` en wordt geregistreerd in `registry.ts`. De plugin levert ook `formatCanonicalName`.
+- Checklistdata: `data/checklists/<categorie>/*.json` (formaat in `core/checklist/types.ts`). Alleen bekende feiten, verzin geen kaarten of parallels. De matcher (`core/checklist/match.ts`) kiest uitsluitend uit de checklist; bij twijfel: vlag + fotoverzoek.
 - Extractie-prompts zijn versioned (`PROMPT_VERSION`). Na een wijziging: eval draaien en de resultaten vergelijken.
 - Claude API: officiële SDK `@anthropic-ai/sdk`, model uit env (`VISION_MODEL`, standaard `claude-opus-5-5`), structured outputs via `output_config.format`, adaptive thinking (staat standaard aan), effort instelbaar, server-side fallback bij een refusal. Controleer bij twijfel de actuele docs.
 - Teksten voor gebruikers: Nederlands als hoofdtaal, Engels als tweede taal. Elk bod bevat "onder voorbehoud van controle bij ontvangst".
