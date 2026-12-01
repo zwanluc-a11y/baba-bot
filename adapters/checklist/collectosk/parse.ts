@@ -126,7 +126,13 @@ export function parseCollectoskPage(html: string, url: string, category = 'footb
         ...(TAB_RELIC.has(tab) ? {} : { relic: 'none' as const }),
         // A shared print run on all cards (" – /49") is the base version's print run.
         ...(printRuns.length === 1 && printRuns[0] ? { base_print_run: printRuns[0] } : {}),
-        cards: cards.map((c) => ({ number: c.number, player: c.player, ...(c.team ? { team: c.team } : {}), ...(c.rookie ? { rookie: true } : {}) })),
+        cards: cards.map((c) => ({
+          number: c.number,
+          player: c.player,
+          ...(c.team ? { team: c.team } : {}),
+          ...(c.rookie ? { rookie: true } : {}),
+          ...(c.printRun && !(printRuns.length === 1) ? { print_run: c.printRun } : {}),
+        })),
         parallels: ownParallels.map((p) => ({ name: p.name, print_run: p.print_run })),
       })
     }

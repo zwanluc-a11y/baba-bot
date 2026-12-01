@@ -27,11 +27,17 @@ export const checklistCardSchema = z.object({
   player: z.string(),
   team: z.string().optional(),
   rookie: z.boolean().optional(),
+  /** Print run of this card's base version when it differs per card (e.g. one player /10, others /49). */
+  print_run: z.number().int().positive().optional(),
+  /** Code printed on the card when the checklist numbers it differently (e.g. checklist "39", card "IA-LS"). */
+  printed_number: z.string().optional(),
 })
 
 export const subsetSchema = z.object({
   /** null = base set. Otherwise insert/subset name, e.g. "Chrome Autographs", "Field Level". */
   name: z.string().nullable(),
+  /** Other names for this subset (e.g. the source's name when a display name is used). */
+  aliases: z.array(z.string()).optional(),
   kind: z.enum(['base', 'insert']),
   /** Known autograph type for this subset; omit if unknown. */
   autograph: autographType.optional(),

@@ -184,12 +184,28 @@ describe('matchChecklist: checklist numbers differ from the printed code', () =>
   it('does not fall back to a base card when the photo shows an autograph and a relic', () => {
     const r = matchChecklist(autoRelic, [select], cfg)
     expect(r.resolved?.subset).toBe('Autographed Memorabilia')
-    expect(r.resolved?.number).toBe('7')
+    expect(r.resolved?.number).toBe('AM-KM') // printed code wins over the checklist's sequence number
     expect(r.flags).toContain('card_number_differs')
   })
 
   it('uses the printed prefix initials to choose between autograph subsets', () => {
     const r = matchChecklist({ ...autoRelic, relic: { value: null, confidence: 0, evidence: null, source: 'none' } }, [select], cfg)
     expect(r.resolved?.subset).toBe('Autographed Memorabilia')
+  })
+})
+
+describe('matchChecklist: colour contradiction', () => {
+  it('does not pick "Gold /10" when the photo shows blue and the base version is also /10', () => {
+    const imm = checklistSetSchema.parse({
+      category: 'football', manufacturer: 'Panini', season: '2024-25', name: 'Immaculate Collection', source: 'synthetic-test',
+      subsets: [{ name: 'Immaculate Autographs', kind: 'insert', cards: [{ number: '39', player: 'Luis Suárez', print_run: 10 }], parallels: [{ name: 'Gold', print_run: 10 }, { name: 'Sapphire', print_run: 25 }] }],
+    })
+    const r = matchChecklist(
+      ext({ set_name: t('Immaculate Collection'), season_or_year: t('2024-25'), card_number: t('IA-LS'), player: t('Luis Suárez'), insert_name: t('Immaculate Autographs'),
+        parallel_observed: t('blue foil accents on white design'), serial_number: t('10/10'), print_run: n(10) }),
+      [imm], cfg,
+    )
+    expect(r.resolved?.parallel).toBeNull()
+    expect(r.resolved?.printRun).toBe(10)
   })
 })
