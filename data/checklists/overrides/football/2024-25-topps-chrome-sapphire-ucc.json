@@ -11,5 +11,11 @@
     "Topps Sapphire UCC",
     "Sapphire UCC"
   ],
-  "note": "Setnaam zonder 'Edition': Bevestigd door BabaYan, 2026-12-01."
+  "note": "Setnaam zonder 'Edition': Bevestigd door BabaYan, 2026-12-01. Alle kleurparallels krijgen 'Sapphire' (bevestigd door BabaYan, 2026-12-01).",
+  "parallel_suffix": {
+    "suffix": " Sapphire",
+    "except": [
+      "Padparadscha"
+    ]
+  }
 }

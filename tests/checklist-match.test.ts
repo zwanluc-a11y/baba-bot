@@ -209,3 +209,17 @@ describe('matchChecklist: colour contradiction', () => {
     expect(r.resolved?.printRun).toBe(10)
   })
 })
+
+describe('overrides: parallel suffix', () => {
+  it('appends the suffix to every named parallel except the listed ones, keeping the old name as alias', async () => {
+    const { applyOverride, overrideSchema } = await import('../core/checklist/overrides.ts')
+    const set = checklistSetSchema.parse({
+      category: 'football', manufacturer: 'Topps', season: '2025-26', name: 'Chrome Sapphire Edition', source: 'synthetic-test',
+      subsets: [{ name: null, kind: 'base', cards: [{ number: '1', player: 'A' }], parallels: [{ name: 'Gold', print_run: 50 }, { name: 'Padparadscha', print_run: 1 }, { name: 'Orange Sapphire', print_run: 25 }] }],
+    })
+    const o = overrideSchema.parse({ match: { manufacturer: 'Topps', season: '2025-26', name: 'Chrome Sapphire Edition' }, parallel_suffix: { suffix: ' Sapphire', except: ['Padparadscha'] } })
+    const out = applyOverride(set, o)
+    expect(out.subsets[0]!.parallels.map((p) => p.name)).toEqual(['Gold Sapphire', 'Padparadscha', 'Orange Sapphire'])
+    expect(out.subsets[0]!.parallels[0]!.aliases).toEqual(['Gold'])
+  })
+})

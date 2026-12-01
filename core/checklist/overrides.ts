@@ -34,6 +34,8 @@ export const overrideSchema = z.object({
   match: z.object({ manufacturer: z.string(), season: z.string(), name: z.string() }),
   display_name: z.string().optional(),
   aliases: z.array(z.string()).optional(),
+  /** Append a word to every named parallel in the set (e.g. " Sapphire"), except the listed names. */
+  parallel_suffix: z.object({ suffix: z.string(), except: z.array(z.string()).default([]) }).optional(),
   subsets: z.array(subsetOverride).default([]),
   note: z.string().optional(),
 })
@@ -54,6 +56,18 @@ export function applyOverride(set: ChecklistSet, o: ChecklistOverride): Checklis
     out.aliases = [...new Set([...out.aliases, out.name, ...(o.aliases ?? [])])]
     out.name = o.display_name
   } else if (o.aliases) out.aliases = [...new Set([...out.aliases, ...o.aliases])]
+
+  if (o.parallel_suffix) {
+    const { suffix, except } = o.parallel_suffix
+    const skip = new Set(except.map(normText))
+    for (const sub of out.subsets) {
+      for (const p of sub.parallels) {
+        if (!p.name || skip.has(normText(p.name)) || normText(p.name).endsWith(normText(suffix))) continue
+        p.aliases = [...new Set([...(p.aliases ?? []), p.name])]
+        p.name = `${p.name}${suffix}`
+      }
+    }
+  }
 
   for (const so of o.subsets) {
     const sub = out.subsets.find((x) => (x.name === null && so.subset === null) || (x.name && so.subset && normText(x.name) === normText(so.subset)))
