@@ -1,0 +1,42 @@
+{
+  "canonical_name": "2024-25 Panini Immaculate Collection #IA-LS Luis Suárez Immaculate Autographs /10",
+  "note": "SYNTHETIC: verzonnen prijzen om alle zones/methodes te testen. GEEN marktdata. Scenario: alleen aangrenzende parallels: indicatieve waarde, nooit automatisch",
+  "comps": [
+    {
+      "relation": "adjacent_parallel",
+      "title": "synthetic comp",
+      "days_ago": 9,
+      "grade_company": null,
+      "grade": null,
+      "price": 260,
+      "currency": "USD",
+      "url": null,
+      "parallel": "Sapphire",
+      "print_run": 25
+    },
+    {
+      "relation": "adjacent_parallel",
+      "title": "synthetic comp",
+      "days_ago": 30,
+      "grade_company": null,
+      "grade": null,
+      "price": 240,
+      "currency": "USD",
+      "url": null,
+      "parallel": "Sapphire",
+      "print_run": 25
+    },
+    {
+      "relation": "adjacent_parallel",
+      "title": "synthetic comp",
+      "days_ago": 45,
+      "grade_company": null,
+      "grade": null,
+      "price": 1500,
+      "currency": "USD",
+      "url": null,
+      "parallel": "Platinum",
+      "print_run": 1
+    }
+  ]
+}

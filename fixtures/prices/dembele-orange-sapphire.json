@@ -1,0 +1,58 @@
+{
+  "canonical_name": "2025-26 Topps Chrome Sapphire UEFA Club Competitions #CA-OD Ousmane Dembélé Chrome Autographs Orange Sapphire /25",
+  "note": "SYNTHETIC: verzonnen prijzen om alle zones/methodes te testen. GEEN marktdata. Scenario: ≥ €250: eerst close-ups",
+  "comps": [
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 6,
+      "grade_company": null,
+      "grade": null,
+      "price": 450,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 18,
+      "grade_company": null,
+      "grade": null,
+      "price": 420,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 27,
+      "grade_company": null,
+      "grade": null,
+      "price": 480,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 70,
+      "grade_company": null,
+      "grade": null,
+      "price": 390,
+      "currency": "EUR",
+      "url": null
+    },
+    {
+      "relation": "adjacent_parallel",
+      "title": "synthetic comp",
+      "days_ago": 30,
+      "grade_company": null,
+      "grade": null,
+      "price": 900,
+      "currency": "USD",
+      "url": null,
+      "parallel": "Red Sapphire",
+      "print_run": 5
+    }
+  ]
+}

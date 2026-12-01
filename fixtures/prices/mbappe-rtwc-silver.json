@@ -1,0 +1,36 @@
+{
+  "canonical_name": "2025-26 Panini Select Road to FIFA World Cup #AM-KM Kylian Mbappé Autograph Memorabilia Silver Prizm",
+  "note": "SYNTHETIC: verzonnen prijzen om alle zones/methodes te testen. GEEN marktdata. Scenario: 2 exacte comps: thin_exact → mens",
+  "comps": [
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 11,
+      "grade_company": null,
+      "grade": null,
+      "price": 310,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 40,
+      "grade_company": null,
+      "grade": null,
+      "price": 340,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "same_player",
+      "title": "Mbappé Select Signatures",
+      "days_ago": 20,
+      "grade_company": null,
+      "grade": null,
+      "price": 500,
+      "currency": "USD",
+      "url": null
+    }
+  ]
+}

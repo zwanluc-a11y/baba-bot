@@ -1,0 +1,46 @@
+{
+  "canonical_name": "2024-25 Panini Select FIFA #209 Kylian Mbappé Field Level Zebra",
+  "note": "SYNTHETIC: verzonnen prijzen om alle zones/methodes te testen. GEEN marktdata. Scenario: €40–65: menselijke beoordeling",
+  "comps": [
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 3,
+      "grade_company": null,
+      "grade": null,
+      "price": 60,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 9,
+      "grade_company": null,
+      "grade": null,
+      "price": 58,
+      "currency": "EUR",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 21,
+      "grade_company": null,
+      "grade": null,
+      "price": 70,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 50,
+      "grade_company": null,
+      "grade": null,
+      "price": 52,
+      "currency": "EUR",
+      "url": null
+    }
+  ]
+}

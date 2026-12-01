@@ -1,0 +1,76 @@
+{
+  "canonical_name": "2024-25 Panini Select FIFA #221 Lamine Yamal Field Level Winter Camo /30",
+  "note": "SYNTHETIC: verzonnen prijzen om alle zones/methodes te testen. GEEN marktdata. Scenario: normaal voorstel + grading-kandidaat (PSA 10 ≈ 4× raw)",
+  "comps": [
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 5,
+      "grade_company": null,
+      "grade": null,
+      "price": 150,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 12,
+      "grade_company": null,
+      "grade": null,
+      "price": 140,
+      "currency": "EUR",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 20,
+      "grade_company": null,
+      "grade": null,
+      "price": 165,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 33,
+      "grade_company": null,
+      "grade": null,
+      "price": 135,
+      "currency": "GBP",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 8,
+      "grade_company": "PSA",
+      "grade": "10",
+      "price": 600,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 40,
+      "grade_company": "PSA",
+      "grade": "10",
+      "price": 560,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "same_player",
+      "title": "Yamal Field Level Zebra",
+      "days_ago": 15,
+      "grade_company": null,
+      "grade": null,
+      "price": 90,
+      "currency": "USD",
+      "url": null
+    }
+  ]
+}

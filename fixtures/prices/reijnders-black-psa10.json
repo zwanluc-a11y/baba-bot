@@ -1,0 +1,56 @@
+{
+  "canonical_name": "2024-25 Topps Chrome Sapphire UEFA Club Competitions #139 Tijjani Reijnders Black Sapphire /10 PSA 10",
+  "note": "SYNTHETIC: verzonnen prijzen om alle zones/methodes te testen. GEEN marktdata. Scenario: normaal voorstel, gegradeerd; raw comps tellen niet",
+  "comps": [
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 4,
+      "grade_company": "PSA",
+      "grade": "10",
+      "price": 210,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 16,
+      "grade_company": "PSA",
+      "grade": "10",
+      "price": 195,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 35,
+      "grade_company": "PSA",
+      "grade": "10",
+      "price": 230,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "raw copy",
+      "days_ago": 7,
+      "grade_company": null,
+      "grade": null,
+      "price": 95,
+      "currency": "USD",
+      "url": null
+    },
+    {
+      "relation": "exact",
+      "title": "synthetic comp",
+      "days_ago": 12,
+      "grade_company": "PSA",
+      "grade": "9",
+      "price": 120,
+      "currency": "USD",
+      "url": null
+    }
+  ]
+}
