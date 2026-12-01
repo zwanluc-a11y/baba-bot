@@ -1,17 +1,32 @@
 {
-  "description": "Ryan Giggs – Topps (2024) UEFA Champions League, insert 'Silky Skills', goud, 1/1. Rauw in magnetische one-touch.",
+  "description": "Ryan Giggs – 2024-25 Topps Decades, insert 'Silky Skills', Manchester United, goud, 1/1, geen kaartnummer. Rauw in magnetische one-touch.",
   "fields": {
     "category": "football",
     "manufacturer": "Topps",
     "player": "Ryan Giggs",
-    "team": ["Manchester United", "Man United", "Man Utd"],
+    "team": [
+      "Manchester United",
+      "Man United",
+      "Man Utd"
+    ],
     "insert_name": "Silky Skills",
-    "parallel_observed_keywords": ["gold"],
+    "parallel_observed_keywords": [
+      "gold"
+    ],
     "serial_number": "1/1",
     "print_run": 1,
     "autograph": "none",
     "relic": "none",
-    "graded": null
+    "graded": null,
+    "season_or_year": "2024-25",
+    "set_name": [
+      "Decades",
+      "Topps Decades",
+      "Decades UEFA Champions League",
+      "Topps Decades UEFA Champions League"
+    ],
+    "card_number": null
   },
-  "notes": "TE BEVESTIGEN: setnaam (logo linksboven), seizoen (copyright 2024), kaartnummer (niet zichtbaar op de foto's) en exacte parallelnaam (Gold? Superfractor?)."
+  "notes": "Bevestigd door BabaYan: set Topps Decades, seizoen 2024-25, geen kaartnummer. Exacte parallelnaam onbekend, dus 'parallel' wordt niet gescoord en staat niet in de canonieke naam (wel 1/1). Aanvullen zodra de checklist bekend is.",
+  "canonical_name": "2024-25 Topps Decades Ryan Giggs Silky Skills 1/1"
 }
