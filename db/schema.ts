@@ -109,6 +109,8 @@ export const cards = pgTable(
     /** Number of attempts for the current step (external retries). */
     attempts: integer('attempts').notNull().default(0),
     canonicalName: text('canonical_name'),
+    /** Text the seller sent with this card (untrusted claim). */
+    sellerNote: text('seller_note'),
     flags: jsonb('flags').$type<string[]>().notNull().default([]),
     currentValuationId: uuid('current_valuation_id'),
     createdAt: createdAt(),
@@ -247,13 +249,15 @@ export const valuations = pgTable('valuations', {
     .notNull()
     .references(() => cards.id, { onDelete: 'cascade' }),
   marketValueCents: integer('market_value_cents'), // null = no data
-  method: text('method').notNull().$type<'median_exact' | 'indicative' | 'no_data'>(),
+  method: text('method').notNull().$type<'median_exact' | 'thin_exact' | 'indicative' | 'no_data'>(),
   compCount: integer('comp_count').notNull(),
   zone: text('zone').notNull(),
   offerPct: real('offer_pct'),
   offerCents: integer('offer_cents'),
   gradingCandidate: boolean('grading_candidate').notNull().default(false),
   flags: jsonb('flags').$type<string[]>().notNull().default([]),
+  /** Full valuation (reasons, indicative range, used comps) for the dashboard. */
+  details: jsonb('details'),
   configVersionId: uuid('config_version_id').references(() => configVersions.id),
   createdAt: createdAt(),
 })

@@ -19,13 +19,15 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx scripts/migrate.ts",
     "checklist:import": "NODE_USE_ENV_PROXY=1 tsx scripts/import-collectosk.ts",
-    "value": "tsx scripts/value.ts"
+    "value": "tsx scripts/value.ts",
+    "worker": "tsx worker/index.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^0.45.4",
     "nuxt": "^4.7.0",
+    "pg-boss": "^12.40.1",
     "postgres": "^3.4.9",
     "sharp": "^0.35.5",
     "vue": "^3.5.46",

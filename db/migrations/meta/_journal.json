@@ -8,6 +8,13 @@
       "when": 1795870763395,
       "tag": "0000_amusing_puppet_master",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796166569945,
+      "tag": "0001_shiny_frog_thor",
+      "breakpoints": true
     }
   ]
 }
