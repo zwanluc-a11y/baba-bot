@@ -1,0 +1,4939 @@
+{
+  "category": "football",
+  "manufacturer": "Panini",
+  "season": "2025-26",
+  "name": "Select Road to FIFA World Cup 2026",
+  "aliases": [],
+  "release_date": "2026-07-22",
+  "source": "collectosk https://www.collectosk.com/2025-26-panini-select-road-to-fifa-world-cup-2026-soccer-cards/",
+  "partial": false,
+  "imported_at": "2026-12-01",
+  "subsets": [
+    {
+      "name": "Terrace",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Jamal Musiala",
+          "team": "Germany"
+        },
+        {
+          "number": "2",
+          "player": "Kai Havertz",
+          "team": "Germany"
+        },
+        {
+          "number": "3",
+          "player": "Nick Woltemade",
+          "team": "Germany"
+        },
+        {
+          "number": "4",
+          "player": "Antonio Rüdiger",
+          "team": "Germany"
+        },
+        {
+          "number": "5",
+          "player": "Jamie Leweling",
+          "team": "Germany"
+        },
+        {
+          "number": "6",
+          "player": "Karim Adeyemi",
+          "team": "Germany"
+        },
+        {
+          "number": "7",
+          "player": "Lewis Koumas",
+          "team": "Cymru"
+        },
+        {
+          "number": "8",
+          "player": "Brennan Johnson",
+          "team": "Cymru"
+        },
+        {
+          "number": "9",
+          "player": "Erling Haaland",
+          "team": "Norway"
+        },
+        {
+          "number": "10",
+          "player": "Sindre Walle Egeli",
+          "team": "Norway"
+        },
+        {
+          "number": "11",
+          "player": "Luis Díaz",
+          "team": "Colombia"
+        },
+        {
+          "number": "12",
+          "player": "Daniel Munoz",
+          "team": "Colombia"
+        },
+        {
+          "number": "13",
+          "player": "James Rodríguez",
+          "team": "Colombia"
+        },
+        {
+          "number": "14",
+          "player": "Hyeon-gyu Oh",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "15",
+          "player": "Hyeon-Woo Jo",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "16",
+          "player": "Federico Valverde",
+          "team": "Uruguay"
+        },
+        {
+          "number": "17",
+          "player": "Maximiliano Araujo",
+          "team": "Uruguay"
+        },
+        {
+          "number": "18",
+          "player": "Manuel Ugarte",
+          "team": "Uruguay"
+        },
+        {
+          "number": "19",
+          "player": "Victor Froholdt",
+          "team": "Denmark"
+        },
+        {
+          "number": "20",
+          "player": "Mika Biereth",
+          "team": "Denmark"
+        },
+        {
+          "number": "21",
+          "player": "Victor Boniface",
+          "team": "Nigeria"
+        },
+        {
+          "number": "22",
+          "player": "Tolu Arokodare",
+          "team": "Nigeria"
+        },
+        {
+          "number": "23",
+          "player": "Giuliano Simeone",
+          "team": "Argentina"
+        },
+        {
+          "number": "24",
+          "player": "Kasper Schmeichel",
+          "team": "Denmark"
+        },
+        {
+          "number": "25",
+          "player": "Raul Jimenez",
+          "team": "Mexico"
+        },
+        {
+          "number": "26",
+          "player": "Luis Malagon",
+          "team": "Mexico"
+        },
+        {
+          "number": "27",
+          "player": "Patrik Schick",
+          "team": "Czechia"
+        },
+        {
+          "number": "28",
+          "player": "Pavel Šulc",
+          "team": "Czechia"
+        },
+        {
+          "number": "29",
+          "player": "Nicolò Barella",
+          "team": "Italy"
+        },
+        {
+          "number": "30",
+          "player": "Giacomo Raspadori",
+          "team": "Italy"
+        },
+        {
+          "number": "31",
+          "player": "Pio Esposito",
+          "team": "Italy"
+        },
+        {
+          "number": "32",
+          "player": "Mateo Retegui",
+          "team": "Italy"
+        },
+        {
+          "number": "33",
+          "player": "Federico Dimarco",
+          "team": "Italy"
+        },
+        {
+          "number": "34",
+          "player": "Josip Stanišić",
+          "team": "Croatia"
+        },
+        {
+          "number": "35",
+          "player": "Luka Modrić",
+          "team": "Croatia"
+        },
+        {
+          "number": "36",
+          "player": "Luka Vušković",
+          "team": "Croatia"
+        },
+        {
+          "number": "37",
+          "player": "Robert Lewandowski",
+          "team": "Poland"
+        },
+        {
+          "number": "38",
+          "player": "Nicola Zalewski",
+          "team": "Poland"
+        },
+        {
+          "number": "39",
+          "player": "Eberechi Eze",
+          "team": "England"
+        },
+        {
+          "number": "40",
+          "player": "Anthony Gordon",
+          "team": "England"
+        },
+        {
+          "number": "41",
+          "player": "Declan Rice",
+          "team": "England"
+        },
+        {
+          "number": "42",
+          "player": "Harry Kane",
+          "team": "England"
+        },
+        {
+          "number": "43",
+          "player": "Marc Guehi",
+          "team": "England"
+        },
+        {
+          "number": "44",
+          "player": "Cole Palmer",
+          "team": "England"
+        },
+        {
+          "number": "45",
+          "player": "Alexander Isak",
+          "team": "Sweden"
+        },
+        {
+          "number": "46",
+          "player": "Anthony Elanga",
+          "team": "Sweden"
+        },
+        {
+          "number": "47",
+          "player": "Vitinha",
+          "team": "Portugal"
+        },
+        {
+          "number": "48",
+          "player": "Cristiano Ronaldo",
+          "team": "Portugal"
+        },
+        {
+          "number": "49",
+          "player": "Diogo Costa",
+          "team": "Portugal"
+        },
+        {
+          "number": "50",
+          "player": "Nuno Mendes",
+          "team": "Portugal"
+        },
+        {
+          "number": "51",
+          "player": "Pedro Neto",
+          "team": "Portugal"
+        },
+        {
+          "number": "52",
+          "player": "Achraf Hakimi",
+          "team": "Morocco"
+        },
+        {
+          "number": "53",
+          "player": "Bilal El Khannouss",
+          "team": "Morocco"
+        },
+        {
+          "number": "54",
+          "player": "Dušan Vlahović",
+          "team": "Serbia"
+        },
+        {
+          "number": "55",
+          "player": "Aleksandar Stanković",
+          "team": "Serbia"
+        },
+        {
+          "number": "56",
+          "player": "Lionel Messi",
+          "team": "Argentina"
+        },
+        {
+          "number": "57",
+          "player": "Cristian Romero",
+          "team": "Argentina"
+        },
+        {
+          "number": "58",
+          "player": "Enzo Fernández",
+          "team": "Argentina"
+        },
+        {
+          "number": "59",
+          "player": "Nico Paz",
+          "team": "Argentina"
+        },
+        {
+          "number": "60",
+          "player": "Emiliano Martínez",
+          "team": "Argentina"
+        },
+        {
+          "number": "61",
+          "player": "Loïs Openda",
+          "team": "Belgium"
+        },
+        {
+          "number": "62",
+          "player": "Thibaut Courtois",
+          "team": "Belgium"
+        },
+        {
+          "number": "63",
+          "player": "Kevin de Bruyne",
+          "team": "Belgium"
+        },
+        {
+          "number": "64",
+          "player": "Charles de Ketelaere",
+          "team": "Belgium"
+        },
+        {
+          "number": "65",
+          "player": "Malick Fofana",
+          "team": "Belgium"
+        },
+        {
+          "number": "66",
+          "player": "Heung-Min Son",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "67",
+          "player": "Jens Castrop",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "68",
+          "player": "Lamine Yamal",
+          "team": "Spain"
+        },
+        {
+          "number": "69",
+          "player": "Rodri",
+          "team": "Spain"
+        },
+        {
+          "number": "70",
+          "player": "Mikel Merino",
+          "team": "Spain"
+        },
+        {
+          "number": "71",
+          "player": "Mikel Oyarzabal",
+          "team": "Spain"
+        },
+        {
+          "number": "72",
+          "player": "Jesus Rodriguez",
+          "team": "Spain"
+        },
+        {
+          "number": "73",
+          "player": "Benjamin Šeško",
+          "team": "Slovenia"
+        },
+        {
+          "number": "74",
+          "player": "Timi Max Elšnik",
+          "team": "Slovenia"
+        },
+        {
+          "number": "75",
+          "player": "Eduardo Camavinga",
+          "team": "France"
+        },
+        {
+          "number": "76",
+          "player": "Bradley Barcola",
+          "team": "France"
+        },
+        {
+          "number": "77",
+          "player": "Michael Olise",
+          "team": "France"
+        },
+        {
+          "number": "78",
+          "player": "Rayan Cherki",
+          "team": "France"
+        },
+        {
+          "number": "79",
+          "player": "Mike Maignan",
+          "team": "France"
+        },
+        {
+          "number": "80",
+          "player": "Kylian Mbappé",
+          "team": "France"
+        },
+        {
+          "number": "81",
+          "player": "Christian Pulisic",
+          "team": "United States"
+        },
+        {
+          "number": "82",
+          "player": "Alex Freeman",
+          "team": "United States"
+        },
+        {
+          "number": "83",
+          "player": "Folarin Balogun",
+          "team": "United States"
+        },
+        {
+          "number": "84",
+          "player": "Antonee Robinson",
+          "team": "United States"
+        },
+        {
+          "number": "85",
+          "player": "Damion Downs",
+          "team": "United States"
+        },
+        {
+          "number": "86",
+          "player": "Cody Gakpo",
+          "team": "Netherlands"
+        },
+        {
+          "number": "87",
+          "player": "Luciano Valente",
+          "team": "Netherlands"
+        },
+        {
+          "number": "88",
+          "player": "Denzel Dumfries",
+          "team": "Netherlands"
+        },
+        {
+          "number": "89",
+          "player": "Xavi Simons",
+          "team": "Netherlands"
+        },
+        {
+          "number": "90",
+          "player": "Jurriën Timber",
+          "team": "Netherlands"
+        },
+        {
+          "number": "91",
+          "player": "Granit Xhaka",
+          "team": "Switzerland"
+        },
+        {
+          "number": "92",
+          "player": "Dan Ndoye",
+          "team": "Switzerland"
+        },
+        {
+          "number": "93",
+          "player": "Gregor Kobel",
+          "team": "Switzerland"
+        },
+        {
+          "number": "94",
+          "player": "Nicolas Jackson",
+          "team": "Senegal"
+        },
+        {
+          "number": "95",
+          "player": "Iliman Ndiaye",
+          "team": "Senegal"
+        },
+        {
+          "number": "96",
+          "player": "Raphinha",
+          "team": "Brazil"
+        },
+        {
+          "number": "97",
+          "player": "Richarlison",
+          "team": "Brazil"
+        },
+        {
+          "number": "98",
+          "player": "Bruno Guimaraes",
+          "team": "Brazil"
+        },
+        {
+          "number": "99",
+          "player": "Vini Jr.",
+          "team": "Brazil"
+        },
+        {
+          "number": "100",
+          "player": "Gabriel",
+          "team": "Brazil"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Checkerboard",
+          "print_run": null
+        },
+        {
+          "name": "Checkerboard",
+          "print_run": null
+        },
+        {
+          "name": "Flash",
+          "print_run": null
+        },
+        {
+          "name": "Green Ice",
+          "print_run": null
+        },
+        {
+          "name": "Honeycomb",
+          "print_run": null
+        },
+        {
+          "name": "Ice",
+          "print_run": null
+        },
+        {
+          "name": "Multicolor",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Pink Ice",
+          "print_run": null
+        },
+        {
+          "name": "Purple Mojo",
+          "print_run": null
+        },
+        {
+          "name": "Red & Green Flash",
+          "print_run": null
+        },
+        {
+          "name": "Red Ice",
+          "print_run": null
+        },
+        {
+          "name": "Red Pandora",
+          "print_run": null
+        },
+        {
+          "name": "Silver",
+          "print_run": null
+        },
+        {
+          "name": "White Sparkle",
+          "print_run": null
+        },
+        {
+          "name": "Orange Mojo",
+          "print_run": 825
+        },
+        {
+          "name": "Orange Ice",
+          "print_run": 749
+        },
+        {
+          "name": "Purple Ice",
+          "print_run": 599
+        },
+        {
+          "name": "Pink Mojo",
+          "print_run": 399
+        },
+        {
+          "name": "Black & White Ice",
+          "print_run": 380
+        },
+        {
+          "name": "Camo",
+          "print_run": 199
+        },
+        {
+          "name": "Purple",
+          "print_run": 150
+        },
+        {
+          "name": "Bronze Checkerboard",
+          "print_run": 130
+        },
+        {
+          "name": "White Ice",
+          "print_run": 129
+        },
+        {
+          "name": "Blue Ice",
+          "print_run": 125
+        },
+        {
+          "name": "Pink",
+          "print_run": 99
+        },
+        {
+          "name": "Red Wave",
+          "print_run": 68
+        },
+        {
+          "name": "Panini Logo",
+          "print_run": 61
+        },
+        {
+          "name": "Winter Camo",
+          "print_run": 49
+        },
+        {
+          "name": "Purple Dragon Scale",
+          "print_run": 48
+        },
+        {
+          "name": "White Flash",
+          "print_run": 28
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "White",
+          "print_run": 20
+        },
+        {
+          "name": "Jade Dragon Scale",
+          "print_run": 18
+        },
+        {
+          "name": "Pink Wave",
+          "print_run": 13
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Ice",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Mojo",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Wave",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": 3
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        },
+        {
+          "name": "Black Dragon Scale",
+          "print_run": 1
+        },
+        {
+          "name": "Black Ice",
+          "print_run": 1
+        },
+        {
+          "name": "Black Mojo",
+          "print_run": 1
+        },
+        {
+          "name": "Black Snakeskin Pulsar",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Mezzanine",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "101",
+          "player": "Joshua Kimmich",
+          "team": "Germany"
+        },
+        {
+          "number": "102",
+          "player": "Florian Wirtz",
+          "team": "Germany"
+        },
+        {
+          "number": "103",
+          "player": "David Raum",
+          "team": "Germany"
+        },
+        {
+          "number": "104",
+          "player": "Nnamdi Collins",
+          "team": "Germany"
+        },
+        {
+          "number": "105",
+          "player": "Angelo Stiller",
+          "team": "Germany"
+        },
+        {
+          "number": "106",
+          "player": "Maximilian Beier",
+          "team": "Germany"
+        },
+        {
+          "number": "107",
+          "player": "Neco Williams",
+          "team": "Cymru"
+        },
+        {
+          "number": "108",
+          "player": "Jordan James",
+          "team": "Cymru"
+        },
+        {
+          "number": "109",
+          "player": "Martin Ødegaard",
+          "team": "Norway"
+        },
+        {
+          "number": "110",
+          "player": "Thelo Aasgaard",
+          "team": "Norway"
+        },
+        {
+          "number": "111",
+          "player": "Jaminton Campaz",
+          "team": "Colombia"
+        },
+        {
+          "number": "112",
+          "player": "Jhon Arias",
+          "team": "Colombia"
+        },
+        {
+          "number": "113",
+          "player": "Richard Rios",
+          "team": "Colombia"
+        },
+        {
+          "number": "114",
+          "player": "Thiago Almada",
+          "team": "Argentina"
+        },
+        {
+          "number": "115",
+          "player": "Min-Hyuk Yang",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "116",
+          "player": "Darwin Núñez",
+          "team": "Uruguay"
+        },
+        {
+          "number": "117",
+          "player": "Ronald Araújo",
+          "team": "Uruguay"
+        },
+        {
+          "number": "118",
+          "player": "Facundo Pellistri",
+          "team": "Uruguay"
+        },
+        {
+          "number": "119",
+          "player": "Rasmus Højlund",
+          "team": "Denmark"
+        },
+        {
+          "number": "120",
+          "player": "Morten Hjulmand",
+          "team": "Denmark"
+        },
+        {
+          "number": "121",
+          "player": "Victor Osimhen",
+          "team": "Nigeria"
+        },
+        {
+          "number": "122",
+          "player": "Raphael Onyedika",
+          "team": "Nigeria"
+        },
+        {
+          "number": "123",
+          "player": "Mikkel Damsgaard",
+          "team": "Denmark"
+        },
+        {
+          "number": "124",
+          "player": "Patrick Dorgu",
+          "team": "Denmark"
+        },
+        {
+          "number": "125",
+          "player": "Gilberto Mora",
+          "team": "Mexico"
+        },
+        {
+          "number": "126",
+          "player": "Santiago Giménez",
+          "team": "Mexico"
+        },
+        {
+          "number": "127",
+          "player": "Tomas Soucek",
+          "team": "Czechia"
+        },
+        {
+          "number": "128",
+          "player": "Matej Kovar",
+          "team": "Czechia"
+        },
+        {
+          "number": "129",
+          "player": "Gianluigi Donnarumma",
+          "team": "Italy"
+        },
+        {
+          "number": "130",
+          "player": "Alessandro Bastoni",
+          "team": "Italy"
+        },
+        {
+          "number": "131",
+          "player": "Moise Kean",
+          "team": "Italy"
+        },
+        {
+          "number": "132",
+          "player": "Davide Frattesi",
+          "team": "Italy"
+        },
+        {
+          "number": "133",
+          "player": "Sandro Tonali",
+          "team": "Italy"
+        },
+        {
+          "number": "134",
+          "player": "Joško Gvardiol",
+          "team": "Croatia"
+        },
+        {
+          "number": "135",
+          "player": "Petar Sučić",
+          "team": "Croatia"
+        },
+        {
+          "number": "136",
+          "player": "Andrej Kramarić",
+          "team": "Croatia"
+        },
+        {
+          "number": "137",
+          "player": "Jakub Kiwior",
+          "team": "Poland"
+        },
+        {
+          "number": "138",
+          "player": "Piotr Zieliński",
+          "team": "Poland"
+        },
+        {
+          "number": "139",
+          "player": "Bukayo Saka",
+          "team": "England"
+        },
+        {
+          "number": "140",
+          "player": "Trent Alexander-Arnold",
+          "team": "England"
+        },
+        {
+          "number": "141",
+          "player": "Noni Madueke",
+          "team": "England"
+        },
+        {
+          "number": "142",
+          "player": "Phil Foden",
+          "team": "England"
+        },
+        {
+          "number": "143",
+          "player": "Jordan Pickford",
+          "team": "England"
+        },
+        {
+          "number": "144",
+          "player": "Jude Bellingham",
+          "team": "England"
+        },
+        {
+          "number": "145",
+          "player": "Viktor Gyökeres",
+          "team": "Sweden"
+        },
+        {
+          "number": "146",
+          "player": "Hugo Larsson",
+          "team": "Sweden"
+        },
+        {
+          "number": "147",
+          "player": "Bernardo Silva",
+          "team": "Portugal"
+        },
+        {
+          "number": "148",
+          "player": "Francisco Conceicao",
+          "team": "Portugal"
+        },
+        {
+          "number": "149",
+          "player": "Bruno Fernandes",
+          "team": "Portugal"
+        },
+        {
+          "number": "150",
+          "player": "Rafael Leão",
+          "team": "Portugal"
+        },
+        {
+          "number": "151",
+          "player": "João Neves",
+          "team": "Portugal"
+        },
+        {
+          "number": "152",
+          "player": "Youssef En-Nesyri",
+          "team": "Morocco"
+        },
+        {
+          "number": "153",
+          "player": "Brahim Díaz",
+          "team": "Morocco"
+        },
+        {
+          "number": "154",
+          "player": "Ivan Ilic",
+          "team": "Serbia"
+        },
+        {
+          "number": "155",
+          "player": "Mihajlo Cvetkovic",
+          "team": "Serbia"
+        },
+        {
+          "number": "156",
+          "player": "Rodrigo de Paul",
+          "team": "Argentina"
+        },
+        {
+          "number": "157",
+          "player": "Lautaro Martínez",
+          "team": "Argentina"
+        },
+        {
+          "number": "158",
+          "player": "Franco Mastantuono",
+          "team": "Argentina"
+        },
+        {
+          "number": "159",
+          "player": "Julián Álvarez",
+          "team": "Argentina"
+        },
+        {
+          "number": "160",
+          "player": "Alexis Mac Allister",
+          "team": "Argentina"
+        },
+        {
+          "number": "161",
+          "player": "Leandro Trossard",
+          "team": "Belgium"
+        },
+        {
+          "number": "162",
+          "player": "Amadou Onana",
+          "team": "Belgium"
+        },
+        {
+          "number": "163",
+          "player": "Youri Tielemans",
+          "team": "Belgium"
+        },
+        {
+          "number": "164",
+          "player": "Romelu Lukaku",
+          "team": "Belgium"
+        },
+        {
+          "number": "165",
+          "player": "Jérémy Doku",
+          "team": "Belgium"
+        },
+        {
+          "number": "166",
+          "player": "Kang-in Lee",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "167",
+          "player": "Min-Jae Kim",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "168",
+          "player": "Pedri",
+          "team": "Spain"
+        },
+        {
+          "number": "169",
+          "player": "Unai Simon",
+          "team": "Spain"
+        },
+        {
+          "number": "170",
+          "player": "Nico Williams",
+          "team": "Spain"
+        },
+        {
+          "number": "171",
+          "player": "Dani Olmo",
+          "team": "Spain"
+        },
+        {
+          "number": "172",
+          "player": "Martín Zubimendi",
+          "team": "Spain"
+        },
+        {
+          "number": "173",
+          "player": "Jan Oblak",
+          "team": "Slovenia"
+        },
+        {
+          "number": "174",
+          "player": "Adam Gnezda Čerin",
+          "team": "Slovenia"
+        },
+        {
+          "number": "175",
+          "player": "William Saliba",
+          "team": "France"
+        },
+        {
+          "number": "176",
+          "player": "Désiré Doué",
+          "team": "France"
+        },
+        {
+          "number": "177",
+          "player": "Marcus Thuram",
+          "team": "France"
+        },
+        {
+          "number": "178",
+          "player": "Manu Kone",
+          "team": "France"
+        },
+        {
+          "number": "179",
+          "player": "Aurélien Tchouameni",
+          "team": "France"
+        },
+        {
+          "number": "180",
+          "player": "Ousmane Dembélé",
+          "team": "France"
+        },
+        {
+          "number": "181",
+          "player": "Malik Tillman",
+          "team": "United States"
+        },
+        {
+          "number": "182",
+          "player": "Tanner Tessmann",
+          "team": "United States"
+        },
+        {
+          "number": "183",
+          "player": "Diego Luna",
+          "team": "United States"
+        },
+        {
+          "number": "184",
+          "player": "Weston McKennie",
+          "team": "United States"
+        },
+        {
+          "number": "185",
+          "player": "Tyler Adams",
+          "team": "United States"
+        },
+        {
+          "number": "186",
+          "player": "Micky van de Ven",
+          "team": "Netherlands"
+        },
+        {
+          "number": "187",
+          "player": "Tijjani Reijnders",
+          "team": "Netherlands"
+        },
+        {
+          "number": "188",
+          "player": "Memphis Depay",
+          "team": "Netherlands"
+        },
+        {
+          "number": "189",
+          "player": "Virgil van Dijk",
+          "team": "Netherlands"
+        },
+        {
+          "number": "190",
+          "player": "Ryan Gravenberch",
+          "team": "Netherlands"
+        },
+        {
+          "number": "191",
+          "player": "Manuel Akanji",
+          "team": "Switzerland"
+        },
+        {
+          "number": "192",
+          "player": "Johan Manzambi",
+          "team": "Switzerland"
+        },
+        {
+          "number": "193",
+          "player": "Breel Embolo",
+          "team": "Switzerland"
+        },
+        {
+          "number": "194",
+          "player": "El HadjI Malick Diouf",
+          "team": "Senegal"
+        },
+        {
+          "number": "195",
+          "player": "Lamine Camara",
+          "team": "Senegal"
+        },
+        {
+          "number": "196",
+          "player": "Alisson Becker",
+          "team": "Brazil"
+        },
+        {
+          "number": "197",
+          "player": "Endrick",
+          "team": "Brazil"
+        },
+        {
+          "number": "198",
+          "player": "Savinho",
+          "team": "Brazil"
+        },
+        {
+          "number": "199",
+          "player": "Gabriel Martinelli",
+          "team": "Brazil"
+        },
+        {
+          "number": "200",
+          "player": "Rodrygo",
+          "team": "Brazil"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Checkerboard",
+          "print_run": null
+        },
+        {
+          "name": "Checkerboard",
+          "print_run": null
+        },
+        {
+          "name": "Flash",
+          "print_run": null
+        },
+        {
+          "name": "Green Ice",
+          "print_run": null
+        },
+        {
+          "name": "Honeycomb",
+          "print_run": null
+        },
+        {
+          "name": "Ice",
+          "print_run": null
+        },
+        {
+          "name": "Multicolor",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Pink Ice",
+          "print_run": null
+        },
+        {
+          "name": "Purple Mojo",
+          "print_run": null
+        },
+        {
+          "name": "Red & Green Flash",
+          "print_run": null
+        },
+        {
+          "name": "Red Ice",
+          "print_run": null
+        },
+        {
+          "name": "Red Pandora",
+          "print_run": null
+        },
+        {
+          "name": "Silver",
+          "print_run": null
+        },
+        {
+          "name": "White Sparkle",
+          "print_run": null
+        },
+        {
+          "name": "Orange Mojo",
+          "print_run": 825
+        },
+        {
+          "name": "Orange Ice",
+          "print_run": 749
+        },
+        {
+          "name": "Purple Ice",
+          "print_run": 599
+        },
+        {
+          "name": "Pink Mojo",
+          "print_run": 399
+        },
+        {
+          "name": "Black & White Ice",
+          "print_run": 380
+        },
+        {
+          "name": "Camo",
+          "print_run": 199
+        },
+        {
+          "name": "Purple",
+          "print_run": 150
+        },
+        {
+          "name": "Bronze Checkerboard",
+          "print_run": 130
+        },
+        {
+          "name": "White Ice",
+          "print_run": 129
+        },
+        {
+          "name": "Blue Ice",
+          "print_run": 125
+        },
+        {
+          "name": "Pink",
+          "print_run": 99
+        },
+        {
+          "name": "Red Wave",
+          "print_run": 68
+        },
+        {
+          "name": "Panini Logo",
+          "print_run": 61
+        },
+        {
+          "name": "Winter Camo",
+          "print_run": 49
+        },
+        {
+          "name": "Purple Dragon Scale",
+          "print_run": 48
+        },
+        {
+          "name": "White Flash",
+          "print_run": 28
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "White",
+          "print_run": 20
+        },
+        {
+          "name": "Jade Dragon Scale",
+          "print_run": 18
+        },
+        {
+          "name": "Pink Wave",
+          "print_run": 13
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Ice",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Mojo",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Wave",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": 3
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        },
+        {
+          "name": "Black Dragon Scale",
+          "print_run": 1
+        },
+        {
+          "name": "Black Ice",
+          "print_run": 1
+        },
+        {
+          "name": "Black Mojo",
+          "print_run": 1
+        },
+        {
+          "name": "Black Snakeskin Pulsar",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Field Level",
+      "kind": "base",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "201",
+          "player": "Lautaro Martínez",
+          "team": "Argentina"
+        },
+        {
+          "number": "202",
+          "player": "Julián Álvarez",
+          "team": "Argentina"
+        },
+        {
+          "number": "203",
+          "player": "Phil Foden",
+          "team": "England"
+        },
+        {
+          "number": "204",
+          "player": "Franco Mastantuono",
+          "team": "Argentina"
+        },
+        {
+          "number": "205",
+          "player": "Kevin de Bruyne",
+          "team": "Belgium"
+        },
+        {
+          "number": "206",
+          "player": "Declan Rice",
+          "team": "England"
+        },
+        {
+          "number": "207",
+          "player": "Cristiano Ronaldo",
+          "team": "Portugal"
+        },
+        {
+          "number": "208",
+          "player": "Harry Kane",
+          "team": "England"
+        },
+        {
+          "number": "209",
+          "player": "Cole Palmer",
+          "team": "England"
+        },
+        {
+          "number": "210",
+          "player": "Lionel Messi",
+          "team": "Argentina"
+        },
+        {
+          "number": "211",
+          "player": "Mike Maignan",
+          "team": "France"
+        },
+        {
+          "number": "212",
+          "player": "Benjamin Šeško",
+          "team": "Slovenia"
+        },
+        {
+          "number": "213",
+          "player": "Serge Gnabry",
+          "team": "Germany"
+        },
+        {
+          "number": "214",
+          "player": "Bruno Fernandes",
+          "team": "Portugal"
+        },
+        {
+          "number": "215",
+          "player": "Victor Froholdt",
+          "team": "Denmark"
+        },
+        {
+          "number": "216",
+          "player": "Jude Bellingham",
+          "team": "England"
+        },
+        {
+          "number": "217",
+          "player": "Gilberto Mora",
+          "team": "Mexico"
+        },
+        {
+          "number": "218",
+          "player": "Erling Haaland",
+          "team": "Norway"
+        },
+        {
+          "number": "219",
+          "player": "Virgil van Dijk",
+          "team": "Netherlands"
+        },
+        {
+          "number": "220",
+          "player": "Lamine Yamal",
+          "team": "Spain"
+        },
+        {
+          "number": "221",
+          "player": "Viktor Gyökeres",
+          "team": "Sweden"
+        },
+        {
+          "number": "222",
+          "player": "Federico Valverde",
+          "team": "Uruguay"
+        },
+        {
+          "number": "223",
+          "player": "Luka Modrić",
+          "team": "Croatia"
+        },
+        {
+          "number": "224",
+          "player": "Alexander Isak",
+          "team": "Sweden"
+        },
+        {
+          "number": "225",
+          "player": "Endrick",
+          "team": "Brazil"
+        },
+        {
+          "number": "226",
+          "player": "Robert Lewandowski",
+          "team": "Poland"
+        },
+        {
+          "number": "227",
+          "player": "Ousmane Dembélé",
+          "team": "France"
+        },
+        {
+          "number": "228",
+          "player": "Vini Jr.",
+          "team": "Brazil"
+        },
+        {
+          "number": "229",
+          "player": "Achraf Hakimi",
+          "team": "Morocco"
+        },
+        {
+          "number": "230",
+          "player": "Moise Kean",
+          "team": "Italy"
+        },
+        {
+          "number": "231",
+          "player": "Christian Pulisic",
+          "team": "United States"
+        },
+        {
+          "number": "232",
+          "player": "William Saliba",
+          "team": "France"
+        },
+        {
+          "number": "233",
+          "player": "Rodrygo",
+          "team": "Brazil"
+        },
+        {
+          "number": "234",
+          "player": "Heung-Min Son",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "235",
+          "player": "Malick Fofana",
+          "team": "Belgium"
+        },
+        {
+          "number": "236",
+          "player": "Nicolò Barella",
+          "team": "Italy"
+        },
+        {
+          "number": "237",
+          "player": "Luis Díaz",
+          "team": "Colombia"
+        },
+        {
+          "number": "238",
+          "player": "Savinho",
+          "team": "Brazil"
+        },
+        {
+          "number": "239",
+          "player": "Mika Biereth",
+          "team": "Denmark"
+        },
+        {
+          "number": "240",
+          "player": "Thibaut Courtois",
+          "team": "Belgium"
+        },
+        {
+          "number": "241",
+          "player": "Cody Gakpo",
+          "team": "Netherlands"
+        },
+        {
+          "number": "242",
+          "player": "Martin Ødegaard",
+          "team": "Norway"
+        },
+        {
+          "number": "243",
+          "player": "Nico Williams",
+          "team": "Spain"
+        },
+        {
+          "number": "244",
+          "player": "Enzo Fernández",
+          "team": "Argentina"
+        },
+        {
+          "number": "245",
+          "player": "Bukayo Saka",
+          "team": "England"
+        },
+        {
+          "number": "246",
+          "player": "Raphinha",
+          "team": "Brazil"
+        },
+        {
+          "number": "247",
+          "player": "Pedri",
+          "team": "Spain"
+        },
+        {
+          "number": "248",
+          "player": "Diego Maradona",
+          "team": "Argentina"
+        },
+        {
+          "number": "249",
+          "player": "Franz Beckenbauer",
+          "team": "Germany"
+        },
+        {
+          "number": "250",
+          "player": "Pele",
+          "team": "Brazil"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Checkerboard",
+          "print_run": null
+        },
+        {
+          "name": "Checkerboard",
+          "print_run": null
+        },
+        {
+          "name": "Flash",
+          "print_run": null
+        },
+        {
+          "name": "Green Ice",
+          "print_run": null
+        },
+        {
+          "name": "Honeycomb",
+          "print_run": null
+        },
+        {
+          "name": "Ice",
+          "print_run": null
+        },
+        {
+          "name": "Multicolor",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Pink Ice",
+          "print_run": null
+        },
+        {
+          "name": "Purple Mojo",
+          "print_run": null
+        },
+        {
+          "name": "Red & Green Flash",
+          "print_run": null
+        },
+        {
+          "name": "Red Ice",
+          "print_run": null
+        },
+        {
+          "name": "Red Pandora",
+          "print_run": null
+        },
+        {
+          "name": "Silver",
+          "print_run": null
+        },
+        {
+          "name": "White Sparkle",
+          "print_run": null
+        },
+        {
+          "name": "Orange Mojo",
+          "print_run": 825
+        },
+        {
+          "name": "Orange Ice",
+          "print_run": 749
+        },
+        {
+          "name": "Purple Ice",
+          "print_run": 599
+        },
+        {
+          "name": "Pink Mojo",
+          "print_run": 399
+        },
+        {
+          "name": "Black & White Ice",
+          "print_run": 380
+        },
+        {
+          "name": "Camo",
+          "print_run": 199
+        },
+        {
+          "name": "Purple",
+          "print_run": 150
+        },
+        {
+          "name": "Bronze Checkerboard",
+          "print_run": 130
+        },
+        {
+          "name": "White Ice",
+          "print_run": 129
+        },
+        {
+          "name": "Blue Ice",
+          "print_run": 125
+        },
+        {
+          "name": "Pink",
+          "print_run": 99
+        },
+        {
+          "name": "Red Wave",
+          "print_run": 68
+        },
+        {
+          "name": "Panini Logo",
+          "print_run": 61
+        },
+        {
+          "name": "Winter Camo",
+          "print_run": 49
+        },
+        {
+          "name": "Purple Dragon Scale",
+          "print_run": 48
+        },
+        {
+          "name": "White Flash",
+          "print_run": 28
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "White",
+          "print_run": 20
+        },
+        {
+          "name": "Jade Dragon Scale",
+          "print_run": 18
+        },
+        {
+          "name": "Pink Wave",
+          "print_run": 13
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Ice",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Mojo",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Wave",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": 3
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        },
+        {
+          "name": "Black Dragon Scale",
+          "print_run": 1
+        },
+        {
+          "name": "Black Ice",
+          "print_run": 1
+        },
+        {
+          "name": "Black Mojo",
+          "print_run": 1
+        },
+        {
+          "name": "Black Snakeskin Pulsar",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Artistic Impressions",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Bukayo Saka",
+          "team": "England"
+        },
+        {
+          "number": "2",
+          "player": "Kylian Mbappé",
+          "team": "France"
+        },
+        {
+          "number": "3",
+          "player": "Viktor Gyökeres",
+          "team": "Sweden"
+        },
+        {
+          "number": "4",
+          "player": "Jamal Musiala",
+          "team": "Germany"
+        },
+        {
+          "number": "5",
+          "player": "Martin Ødegaard",
+          "team": "Norway"
+        },
+        {
+          "number": "6",
+          "player": "Cole Palmer",
+          "team": "England"
+        },
+        {
+          "number": "7",
+          "player": "Cristiano Ronaldo",
+          "team": "Portugal"
+        },
+        {
+          "number": "8",
+          "player": "Nico Williams",
+          "team": "Spain"
+        },
+        {
+          "number": "9",
+          "player": "Nico Paz",
+          "team": "Argentina"
+        },
+        {
+          "number": "10",
+          "player": "Lionel Messi",
+          "team": "Argentina"
+        },
+        {
+          "number": "11",
+          "player": "Gianluigi Donnarumma",
+          "team": "Italy"
+        },
+        {
+          "number": "12",
+          "player": "Nick Woltemade",
+          "team": "Germany"
+        },
+        {
+          "number": "13",
+          "player": "Mika Biereth",
+          "team": "Denmark"
+        },
+        {
+          "number": "14",
+          "player": "Moise Kean",
+          "team": "Italy"
+        },
+        {
+          "number": "15",
+          "player": "Achraf Hakimi",
+          "team": "Morocco"
+        },
+        {
+          "number": "16",
+          "player": "Cody Gakpo",
+          "team": "Netherlands"
+        },
+        {
+          "number": "17",
+          "player": "Wesley Sneijder",
+          "team": "Netherlands"
+        },
+        {
+          "number": "18",
+          "player": "Michel Platini",
+          "team": "France"
+        },
+        {
+          "number": "19",
+          "player": "Miroslav Klose",
+          "team": "Germany"
+        },
+        {
+          "number": "20",
+          "player": "Ronaldo",
+          "team": "Brazil"
+        },
+        {
+          "number": "21",
+          "player": "Luís Figo",
+          "team": "Portugal"
+        },
+        {
+          "number": "22",
+          "player": "Zinédine Zidane",
+          "team": "France"
+        },
+        {
+          "number": "23",
+          "player": "Diego Maradona",
+          "team": "Argentina"
+        },
+        {
+          "number": "24",
+          "player": "Franz Beckenbauer",
+          "team": "Germany"
+        },
+        {
+          "number": "25",
+          "player": "Pele",
+          "team": "Brazil"
+        }
+      ],
+      "parallels": []
+    },
+    {
+      "name": "Equalizers",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Joshua Kimmich",
+          "team": "Germany"
+        },
+        {
+          "number": "2",
+          "player": "Daniel James",
+          "team": "Cymru"
+        },
+        {
+          "number": "3",
+          "player": "Oscar Bobb",
+          "team": "Norway"
+        },
+        {
+          "number": "4",
+          "player": "Jhon Cordoba",
+          "team": "Colombia"
+        },
+        {
+          "number": "5",
+          "player": "Hee-chan Hwang",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "6",
+          "player": "Benjamin Šeško",
+          "team": "Slovenia"
+        },
+        {
+          "number": "7",
+          "player": "Pierre-Emile Højbjerg",
+          "team": "Denmark"
+        },
+        {
+          "number": "8",
+          "player": "Kasper Schmeichel",
+          "team": "Denmark"
+        },
+        {
+          "number": "9",
+          "player": "Hirving Lozano",
+          "team": "Mexico"
+        },
+        {
+          "number": "10",
+          "player": "Mattia Zaccagni",
+          "team": "Italy"
+        },
+        {
+          "number": "11",
+          "player": "Franjo Ivanović",
+          "team": "Croatia"
+        },
+        {
+          "number": "12",
+          "player": "Robert Lewandowski",
+          "team": "Poland"
+        },
+        {
+          "number": "13",
+          "player": "Ollie Watkins",
+          "team": "England"
+        },
+        {
+          "number": "14",
+          "player": "Alexander Isak",
+          "team": "Sweden"
+        },
+        {
+          "number": "15",
+          "player": "Cristiano Ronaldo",
+          "team": "Portugal"
+        },
+        {
+          "number": "16",
+          "player": "Ismael Saibari",
+          "team": "Morocco"
+        },
+        {
+          "number": "17",
+          "player": "Lionel Messi",
+          "team": "Argentina"
+        },
+        {
+          "number": "18",
+          "player": "Romelu Lukaku",
+          "team": "Belgium"
+        },
+        {
+          "number": "19",
+          "player": "Jae-sung Lee",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "20",
+          "player": "Nico Williams",
+          "team": "Spain"
+        },
+        {
+          "number": "21",
+          "player": "Marcus Thuram",
+          "team": "France"
+        },
+        {
+          "number": "22",
+          "player": "Christian Pulisic",
+          "team": "United States"
+        },
+        {
+          "number": "23",
+          "player": "Xavi Simons",
+          "team": "Netherlands"
+        },
+        {
+          "number": "24",
+          "player": "Rubén Vargas",
+          "team": "Switzerland"
+        },
+        {
+          "number": "25",
+          "player": "Raphinha",
+          "team": "Brazil"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Silver",
+          "print_run": null
+        },
+        {
+          "name": "Zebra",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": 49
+        },
+        {
+          "name": "Pink",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Select Future",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Nico Paz",
+          "team": "Argentina"
+        },
+        {
+          "number": "2",
+          "player": "Jesus Rodriguez",
+          "team": "Spain"
+        },
+        {
+          "number": "3",
+          "player": "Franco Mastantuono",
+          "team": "Argentina"
+        },
+        {
+          "number": "4",
+          "player": "Malick Fofana",
+          "team": "Belgium"
+        },
+        {
+          "number": "5",
+          "player": "Myles Lewis-Skelly",
+          "team": "England"
+        },
+        {
+          "number": "6",
+          "player": "Lucas Bergvall",
+          "team": "Sweden"
+        },
+        {
+          "number": "7",
+          "player": "Eliesse Ben Seghir",
+          "team": "Morocco"
+        },
+        {
+          "number": "8",
+          "player": "Andrey Santos",
+          "team": "Brazil"
+        },
+        {
+          "number": "9",
+          "player": "Elliot Anderson",
+          "team": "England"
+        },
+        {
+          "number": "10",
+          "player": "Zeno Debast",
+          "team": "Belgium"
+        },
+        {
+          "number": "11",
+          "player": "Rayan Cherki",
+          "team": "France"
+        },
+        {
+          "number": "12",
+          "player": "Victor Froholdt",
+          "team": "Denmark"
+        },
+        {
+          "number": "13",
+          "player": "Paul Nebel",
+          "team": "Germany"
+        },
+        {
+          "number": "14",
+          "player": "Nick Woltemade",
+          "team": "Germany"
+        },
+        {
+          "number": "15",
+          "player": "Gianluca Prestianni",
+          "team": "Argentina"
+        },
+        {
+          "number": "16",
+          "player": "Pio Esposito",
+          "team": "Italy"
+        },
+        {
+          "number": "17",
+          "player": "Gilberto Mora",
+          "team": "Mexico"
+        },
+        {
+          "number": "18",
+          "player": "Min-Hyuk Yang",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "19",
+          "player": "Bart Verbruggen",
+          "team": "Netherlands"
+        },
+        {
+          "number": "20",
+          "player": "Antonio Nusa",
+          "team": "Norway"
+        },
+        {
+          "number": "21",
+          "player": "Nnamdi Collins",
+          "team": "Germany"
+        },
+        {
+          "number": "22",
+          "player": "Pau Cubarsi",
+          "team": "Spain"
+        },
+        {
+          "number": "23",
+          "player": "Dean Huijsen",
+          "team": "Spain"
+        },
+        {
+          "number": "24",
+          "player": "Endrick",
+          "team": "Brazil"
+        },
+        {
+          "number": "25",
+          "player": "Johan Manzambi",
+          "team": "Switzerland"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Silver",
+          "print_run": null
+        },
+        {
+          "name": "Zebra",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": 49
+        },
+        {
+          "name": "Pink",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Snapshots",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Viktor Gyökeres",
+          "team": "Sweden"
+        },
+        {
+          "number": "2",
+          "player": "Rúben Dias",
+          "team": "Portugal"
+        },
+        {
+          "number": "3",
+          "player": "Yassine Bounou",
+          "team": "Morocco"
+        },
+        {
+          "number": "4",
+          "player": "Aleksandar Mitrovic",
+          "team": "Serbia"
+        },
+        {
+          "number": "5",
+          "player": "Nico González",
+          "team": "Argentina"
+        },
+        {
+          "number": "6",
+          "player": "Kevin de Bruyne",
+          "team": "Belgium"
+        },
+        {
+          "number": "7",
+          "player": "Heung-Min Son",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "8",
+          "player": "Mikel Oyarzabal",
+          "team": "Spain"
+        },
+        {
+          "number": "9",
+          "player": "Jaka Bijol",
+          "team": "Slovenia"
+        },
+        {
+          "number": "10",
+          "player": "Eduardo Camavinga",
+          "team": "France"
+        },
+        {
+          "number": "11",
+          "player": "Timothy Weah",
+          "team": "United States"
+        },
+        {
+          "number": "12",
+          "player": "Cody Gakpo",
+          "team": "Netherlands"
+        },
+        {
+          "number": "13",
+          "player": "Fabian Rieder",
+          "team": "Switzerland"
+        },
+        {
+          "number": "14",
+          "player": "Sadio Mane",
+          "team": "Senegal"
+        },
+        {
+          "number": "15",
+          "player": "Bruno Guimaraes",
+          "team": "Brazil"
+        },
+        {
+          "number": "16",
+          "player": "Kai Havertz",
+          "team": "Germany"
+        },
+        {
+          "number": "17",
+          "player": "Giovanni Di Lorenzo",
+          "team": "Italy"
+        },
+        {
+          "number": "18",
+          "player": "Reece James",
+          "team": "England"
+        },
+        {
+          "number": "19",
+          "player": "Bruno Fernandes",
+          "team": "Portugal"
+        },
+        {
+          "number": "20",
+          "player": "Alexis Mac Allister",
+          "team": "Argentina"
+        },
+        {
+          "number": "21",
+          "player": "Thibaut Courtois",
+          "team": "Belgium"
+        },
+        {
+          "number": "22",
+          "player": "Pedri",
+          "team": "Spain"
+        },
+        {
+          "number": "23",
+          "player": "Jules Koundé",
+          "team": "France"
+        },
+        {
+          "number": "24",
+          "player": "Matt Freese",
+          "team": "United States"
+        },
+        {
+          "number": "25",
+          "player": "Vini Jr.",
+          "team": "Brazil"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Silver",
+          "print_run": null
+        },
+        {
+          "name": "Zebra",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": 49
+        },
+        {
+          "name": "Pink",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Stained Glass",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Robert Lewandowski",
+          "team": "Poland"
+        },
+        {
+          "number": "2",
+          "player": "Lautaro Martínez",
+          "team": "Argentina"
+        },
+        {
+          "number": "3",
+          "player": "Kevin de Bruyne",
+          "team": "Belgium"
+        },
+        {
+          "number": "4",
+          "player": "Harry Kane",
+          "team": "England"
+        },
+        {
+          "number": "5",
+          "player": "Ángel Di María",
+          "team": "Argentina"
+        },
+        {
+          "number": "6",
+          "player": "Pio Esposito",
+          "team": "Italy"
+        },
+        {
+          "number": "7",
+          "player": "Cristiano Ronaldo",
+          "team": "Portugal"
+        },
+        {
+          "number": "8",
+          "player": "Luis Díaz",
+          "team": "Colombia"
+        },
+        {
+          "number": "9",
+          "player": "Désiré Doué",
+          "team": "France"
+        },
+        {
+          "number": "10",
+          "player": "Lionel Messi",
+          "team": "Argentina"
+        },
+        {
+          "number": "11",
+          "player": "Jude Bellingham",
+          "team": "England"
+        },
+        {
+          "number": "12",
+          "player": "Erling Haaland",
+          "team": "Norway"
+        },
+        {
+          "number": "13",
+          "player": "Luka Modrić",
+          "team": "Croatia"
+        },
+        {
+          "number": "14",
+          "player": "Virgil van Dijk",
+          "team": "Netherlands"
+        },
+        {
+          "number": "15",
+          "player": "Florian Wirtz",
+          "team": "Germany"
+        },
+        {
+          "number": "16",
+          "player": "Pedri",
+          "team": "Spain"
+        },
+        {
+          "number": "17",
+          "player": "Gianluigi Buffon",
+          "team": "Italy"
+        },
+        {
+          "number": "18",
+          "player": "Manuel Neuer",
+          "team": "Germany"
+        },
+        {
+          "number": "19",
+          "player": "Thierry Henry",
+          "team": "France"
+        },
+        {
+          "number": "20",
+          "player": "Steven Gerrard",
+          "team": "England"
+        },
+        {
+          "number": "21",
+          "player": "Gareth Bale",
+          "team": "Cymru"
+        },
+        {
+          "number": "22",
+          "player": "Zlatan Ibrahimović",
+          "team": "Sweden"
+        },
+        {
+          "number": "23",
+          "player": "Diego Maradona",
+          "team": "Argentina"
+        },
+        {
+          "number": "24",
+          "player": "Franz Beckenbauer",
+          "team": "Germany"
+        },
+        {
+          "number": "25",
+          "player": "Pele",
+          "team": "Brazil"
+        }
+      ],
+      "parallels": []
+    },
+    {
+      "name": "Team Badges",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Germany"
+        },
+        {
+          "number": "2",
+          "player": "Cymru"
+        },
+        {
+          "number": "3",
+          "player": "Norway"
+        },
+        {
+          "number": "4",
+          "player": "Colombia"
+        },
+        {
+          "number": "5",
+          "player": "Senegal"
+        },
+        {
+          "number": "6",
+          "player": "Uruguay"
+        },
+        {
+          "number": "7",
+          "player": "Denmark"
+        },
+        {
+          "number": "8",
+          "player": "Nigeria"
+        },
+        {
+          "number": "9",
+          "player": "Brazil"
+        },
+        {
+          "number": "10",
+          "player": "Mexico"
+        },
+        {
+          "number": "11",
+          "player": "Czechia"
+        },
+        {
+          "number": "12",
+          "player": "Italy"
+        },
+        {
+          "number": "13",
+          "player": "Croatia"
+        },
+        {
+          "number": "14",
+          "player": "Poland"
+        },
+        {
+          "number": "15",
+          "player": "England"
+        },
+        {
+          "number": "16",
+          "player": "Sweden"
+        },
+        {
+          "number": "17",
+          "player": "Portugal"
+        },
+        {
+          "number": "18",
+          "player": "Morocco"
+        },
+        {
+          "number": "19",
+          "player": "Serbia"
+        },
+        {
+          "number": "20",
+          "player": "Argentina"
+        },
+        {
+          "number": "21",
+          "player": "Belgium"
+        },
+        {
+          "number": "22",
+          "player": "Korea Republic"
+        },
+        {
+          "number": "23",
+          "player": "Spain"
+        },
+        {
+          "number": "24",
+          "player": "Slovenia"
+        },
+        {
+          "number": "25",
+          "player": "France"
+        },
+        {
+          "number": "26",
+          "player": "United States"
+        },
+        {
+          "number": "27",
+          "player": "Netherlands"
+        },
+        {
+          "number": "28",
+          "player": "Switzerland"
+        }
+      ],
+      "parallels": []
+    },
+    {
+      "name": "Unstoppable",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Jamal Musiala",
+          "team": "Germany"
+        },
+        {
+          "number": "2",
+          "player": "Harry Wilson",
+          "team": "Cymru"
+        },
+        {
+          "number": "3",
+          "player": "Alexander Sorloth",
+          "team": "Norway"
+        },
+        {
+          "number": "4",
+          "player": "Luis Díaz",
+          "team": "Colombia"
+        },
+        {
+          "number": "5",
+          "player": "In-Beom Hwang",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "6",
+          "player": "Giorgian de Arrascaeta",
+          "team": "Uruguay"
+        },
+        {
+          "number": "7",
+          "player": "Matt O'Riley",
+          "team": "Denmark"
+        },
+        {
+          "number": "8",
+          "player": "Alex Iwobi",
+          "team": "Nigeria"
+        },
+        {
+          "number": "9",
+          "player": "Christian Eriksen",
+          "team": "Denmark"
+        },
+        {
+          "number": "10",
+          "player": "Edson Alvarez",
+          "team": "Mexico"
+        },
+        {
+          "number": "11",
+          "player": "Ladislav Krejčí",
+          "team": "Czechia"
+        },
+        {
+          "number": "12",
+          "player": "Manuel Locatelli",
+          "team": "Italy"
+        },
+        {
+          "number": "13",
+          "player": "Luka Modrić",
+          "team": "Croatia"
+        },
+        {
+          "number": "14",
+          "player": "Sebastian Szymanski",
+          "team": "Poland"
+        },
+        {
+          "number": "15",
+          "player": "Jarrod Bowen",
+          "team": "England"
+        },
+        {
+          "number": "16",
+          "player": "Maximilian Mittelstädt",
+          "team": "Germany"
+        },
+        {
+          "number": "17",
+          "player": "Moise Kean",
+          "team": "Italy"
+        },
+        {
+          "number": "18",
+          "player": "Morgan Rogers",
+          "team": "England"
+        },
+        {
+          "number": "19",
+          "player": "Vitinha",
+          "team": "Portugal"
+        },
+        {
+          "number": "20",
+          "player": "Thiago Almada",
+          "team": "Argentina"
+        },
+        {
+          "number": "21",
+          "player": "Jérémy Doku",
+          "team": "Belgium"
+        },
+        {
+          "number": "22",
+          "player": "Lamine Yamal",
+          "team": "Spain"
+        },
+        {
+          "number": "23",
+          "player": "Aurélien Tchouameni",
+          "team": "France"
+        },
+        {
+          "number": "24",
+          "player": "Yunus Musah",
+          "team": "United States"
+        },
+        {
+          "number": "25",
+          "player": "Sandi Lovric",
+          "team": "Slovenia"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Silver",
+          "print_run": null
+        },
+        {
+          "name": "Zebra",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": 49
+        },
+        {
+          "name": "Pink",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Visionary",
+      "kind": "insert",
+      "autograph": "none",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Benjamin Šeško",
+          "team": "Slovenia"
+        },
+        {
+          "number": "2",
+          "player": "Lamine Yamal",
+          "team": "Spain"
+        },
+        {
+          "number": "3",
+          "player": "Phil Foden",
+          "team": "England"
+        },
+        {
+          "number": "4",
+          "player": "Vini Jr.",
+          "team": "Brazil"
+        },
+        {
+          "number": "5",
+          "player": "Christian Pulisic",
+          "team": "United States"
+        },
+        {
+          "number": "6",
+          "player": "Kai Havertz",
+          "team": "Germany"
+        },
+        {
+          "number": "7",
+          "player": "Cristiano Ronaldo",
+          "team": "Portugal"
+        },
+        {
+          "number": "8",
+          "player": "Julián Álvarez",
+          "team": "Argentina"
+        },
+        {
+          "number": "9",
+          "player": "Alexander Isak",
+          "team": "Sweden"
+        },
+        {
+          "number": "10",
+          "player": "Lionel Messi",
+          "team": "Argentina"
+        },
+        {
+          "number": "11",
+          "player": "Malick Fofana",
+          "team": "Belgium"
+        },
+        {
+          "number": "12",
+          "player": "Gilberto Mora",
+          "team": "Mexico"
+        },
+        {
+          "number": "13",
+          "player": "Michael Olise",
+          "team": "France"
+        },
+        {
+          "number": "14",
+          "player": "Heung-Min Son",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "15",
+          "player": "Thomas Müller",
+          "team": "Germany"
+        },
+        {
+          "number": "16",
+          "player": "Paolo Maldini",
+          "team": "Italy"
+        },
+        {
+          "number": "17",
+          "player": "Robin van Persie",
+          "team": "Netherlands"
+        },
+        {
+          "number": "18",
+          "player": "Diego Maradona",
+          "team": "Argentina"
+        },
+        {
+          "number": "19",
+          "player": "Franz Beckenbauer",
+          "team": "Germany"
+        },
+        {
+          "number": "20",
+          "player": "Pele",
+          "team": "Brazil"
+        },
+        {
+          "number": "21",
+          "player": "Victor Froholdt",
+          "team": "Denmark"
+        },
+        {
+          "number": "22",
+          "player": "Gabriel Batistuta",
+          "team": "Argentina"
+        }
+      ],
+      "parallels": []
+    },
+    {
+      "name": "Pitchside Signatures",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Cole Palmer",
+          "team": "England"
+        },
+        {
+          "number": "2",
+          "player": "Kang-in Lee",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "3",
+          "player": "Pedri",
+          "team": "Spain"
+        },
+        {
+          "number": "4",
+          "player": "Martin Ødegaard",
+          "team": "Norway"
+        },
+        {
+          "number": "5",
+          "player": "Éder Militão",
+          "team": "Brazil"
+        },
+        {
+          "number": "6",
+          "player": "Mark McKenzie",
+          "team": "United States"
+        },
+        {
+          "number": "7",
+          "player": "Pape Matar Sarr",
+          "team": "Senegal"
+        },
+        {
+          "number": "8",
+          "player": "Dayot Upamecano",
+          "team": "France"
+        },
+        {
+          "number": "9",
+          "player": "Ferran Torres",
+          "team": "Spain"
+        },
+        {
+          "number": "10",
+          "player": "Antonio Rüdiger",
+          "team": "Germany"
+        },
+        {
+          "number": "11",
+          "player": "Teun Koopmeiners",
+          "team": "Netherlands"
+        },
+        {
+          "number": "12",
+          "player": "Gonzalo Montiel",
+          "team": "Argentina"
+        },
+        {
+          "number": "13",
+          "player": "Vitinha",
+          "team": "Portugal"
+        },
+        {
+          "number": "15",
+          "player": "Nikola Vlasic",
+          "team": "Croatia"
+        },
+        {
+          "number": "16",
+          "player": "Ben Davies",
+          "team": "Cymru"
+        },
+        {
+          "number": "17",
+          "player": "Henry Martín",
+          "team": "Mexico"
+        },
+        {
+          "number": "18",
+          "player": "Lucas Beraldo",
+          "team": "Brazil"
+        },
+        {
+          "number": "19",
+          "player": "Zlatan Ibrahimović",
+          "team": "Sweden"
+        },
+        {
+          "number": "20",
+          "player": "Edinson Cavani",
+          "team": "Uruguay"
+        },
+        {
+          "number": "21",
+          "player": "Wesley Sneijder",
+          "team": "Netherlands"
+        },
+        {
+          "number": "22",
+          "player": "Claudio Suarez",
+          "team": "Mexico"
+        },
+        {
+          "number": "23",
+          "player": "Ciro Immobile",
+          "team": "Italy"
+        },
+        {
+          "number": "24",
+          "player": "Manuel Neuer",
+          "team": "Germany"
+        },
+        {
+          "number": "25",
+          "player": "Gareth Bale",
+          "team": "Cymru"
+        },
+        {
+          "number": "26",
+          "player": "Andrea Pirlo",
+          "team": "Italy"
+        },
+        {
+          "number": "27",
+          "player": "Wayne Rooney",
+          "team": "England"
+        },
+        {
+          "number": "28",
+          "player": "Alvaro Recoba",
+          "team": "Uruguay"
+        },
+        {
+          "number": "29",
+          "player": "Ian Rush",
+          "team": "Cymru"
+        },
+        {
+          "number": "30",
+          "player": "Gerardo Arteaga",
+          "team": "Mexico"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": null
+        },
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Orange",
+          "print_run": 49
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Select Few Signatures",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Martín Zubimendi",
+          "team": "Spain"
+        },
+        {
+          "number": "2",
+          "player": "Cavan Sullivan",
+          "team": "United States"
+        },
+        {
+          "number": "3",
+          "player": "Lamine Yamal",
+          "team": "Spain"
+        },
+        {
+          "number": "4",
+          "player": "Raul Jimenez",
+          "team": "Mexico"
+        },
+        {
+          "number": "5",
+          "player": "William Saliba",
+          "team": "France"
+        },
+        {
+          "number": "6",
+          "player": "Mateo Kovačić",
+          "team": "Croatia"
+        },
+        {
+          "number": "7",
+          "player": "Federico Valverde",
+          "team": "Uruguay"
+        },
+        {
+          "number": "8",
+          "player": "Moses Simon",
+          "team": "Nigeria"
+        },
+        {
+          "number": "9",
+          "player": "Ronaldo",
+          "team": "Brazil"
+        },
+        {
+          "number": "10",
+          "player": "Malik Tillman",
+          "team": "United States"
+        },
+        {
+          "number": "12",
+          "player": "Heung-Min Son",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "13",
+          "player": "Lautaro Martínez",
+          "team": "Argentina"
+        },
+        {
+          "number": "14",
+          "player": "Vladimir Darida",
+          "team": "Czechia"
+        },
+        {
+          "number": "15",
+          "player": "Tom Bischof",
+          "team": "Germany"
+        },
+        {
+          "number": "16",
+          "player": "Marten de Roon",
+          "team": "Netherlands"
+        },
+        {
+          "number": "17",
+          "player": "Jérémy Doku",
+          "team": "Belgium"
+        },
+        {
+          "number": "18",
+          "player": "Harry Wilson",
+          "team": "Cymru"
+        },
+        {
+          "number": "19",
+          "player": "Gianfranco Zola",
+          "team": "Italy"
+        },
+        {
+          "number": "21",
+          "player": "Gareth Barry",
+          "team": "England"
+        },
+        {
+          "number": "22",
+          "player": "John Obi Mikel",
+          "team": "Nigeria"
+        },
+        {
+          "number": "23",
+          "player": "Andrea Barzagli",
+          "team": "Italy"
+        },
+        {
+          "number": "24",
+          "player": "Franz Beckenbauer",
+          "team": "Germany"
+        },
+        {
+          "number": "25",
+          "player": "Tomas Skuhravy",
+          "team": "Czechia"
+        },
+        {
+          "number": "26",
+          "player": "David Jarolim",
+          "team": "Czechia"
+        },
+        {
+          "number": "27",
+          "player": "Bebeto",
+          "team": "Brazil"
+        },
+        {
+          "number": "29",
+          "player": "Jay-Jay Okocha",
+          "team": "Nigeria"
+        },
+        {
+          "number": "30",
+          "player": "Patrick Kluivert",
+          "team": "Netherlands"
+        },
+        {
+          "number": "31",
+          "player": "Andrey Santos",
+          "team": "Brazil"
+        },
+        {
+          "number": "32",
+          "player": "Matthias Sammer",
+          "team": "Germany"
+        },
+        {
+          "number": "33",
+          "player": "Denis Zakaria",
+          "team": "Switzerland"
+        },
+        {
+          "number": "34",
+          "player": "Henrik Larsson",
+          "team": "Sweden"
+        },
+        {
+          "number": "35",
+          "player": "Pavel Nedvěd",
+          "team": "Czechia"
+        },
+        {
+          "number": "36",
+          "player": "Luka Modrić",
+          "team": "Croatia"
+        },
+        {
+          "number": "37",
+          "player": "Giovane Élber",
+          "team": "Brazil"
+        },
+        {
+          "number": "38",
+          "player": "Peter Schmeichel",
+          "team": "Denmark"
+        },
+        {
+          "number": "39",
+          "player": "Robin van Persie",
+          "team": "Netherlands"
+        },
+        {
+          "number": "40",
+          "player": "Kaká",
+          "team": "Brazil"
+        },
+        {
+          "number": "41",
+          "player": "Rui Silva",
+          "team": "Portugal"
+        },
+        {
+          "number": "42",
+          "player": "Eric Cantona",
+          "team": "France"
+        },
+        {
+          "number": "43",
+          "player": "Mario Balotelli",
+          "team": "Italy"
+        },
+        {
+          "number": "44",
+          "player": "Pablo Maia",
+          "team": "Brazil"
+        },
+        {
+          "number": "45",
+          "player": "Pele",
+          "team": "Brazil"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": null
+        },
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Orange",
+          "print_run": 49
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Select Pairings Dual Autographs",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Christian Pulisic / Clint Dempsey",
+          "team": "United States"
+        },
+        {
+          "number": "2",
+          "player": "Ivan Perišić / Luka Modrić",
+          "team": "Croatia"
+        },
+        {
+          "number": "3",
+          "player": "Andrés Iniesta / Sergio Busquets",
+          "team": "Spain"
+        },
+        {
+          "number": "4",
+          "player": "Rivaldo / Ronaldo",
+          "team": "Brazil"
+        },
+        {
+          "number": "5",
+          "player": "Andrea Pirlo / Fabio Cannavaro",
+          "team": "Italy"
+        },
+        {
+          "number": "6",
+          "player": "Robin van Persie / Wesley Sneijder",
+          "team": "Netherlands"
+        },
+        {
+          "number": "7",
+          "player": "Ademola Lookman / Victor Boniface",
+          "team": "Nigeria"
+        },
+        {
+          "number": "8",
+          "player": "James Rodríguez / Radamel Falcao",
+          "team": "Colombia"
+        },
+        {
+          "number": "9",
+          "player": "Diego Simeone / Giuliano Simeone",
+          "team": "Argentina"
+        },
+        {
+          "number": "10",
+          "player": "Manuel Neuer / Thomas Müller",
+          "team": "Germany"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": null
+        },
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Orange",
+          "print_run": 49
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Select Signatures",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Bruno Guimaraes",
+          "team": "Brazil"
+        },
+        {
+          "number": "2",
+          "player": "Manuel Akanji",
+          "team": "Switzerland"
+        },
+        {
+          "number": "3",
+          "player": "Dani Olmo",
+          "team": "Spain"
+        },
+        {
+          "number": "4",
+          "player": "Timothy Weah",
+          "team": "United States"
+        },
+        {
+          "number": "5",
+          "player": "Matt Turner",
+          "team": "United States"
+        },
+        {
+          "number": "6",
+          "player": "Ollie Watkins",
+          "team": "England"
+        },
+        {
+          "number": "7",
+          "player": "Gabriel",
+          "team": "Brazil"
+        },
+        {
+          "number": "8",
+          "player": "Weston McKennie",
+          "team": "United States"
+        },
+        {
+          "number": "10",
+          "player": "Douglas Luiz",
+          "team": "Brazil"
+        },
+        {
+          "number": "11",
+          "player": "Matias Vina",
+          "team": "Uruguay"
+        },
+        {
+          "number": "12",
+          "player": "Isco",
+          "team": "Spain"
+        },
+        {
+          "number": "13",
+          "player": "Alex Kral",
+          "team": "Czechia"
+        },
+        {
+          "number": "14",
+          "player": "Maximilian Beier",
+          "team": "Germany"
+        },
+        {
+          "number": "15",
+          "player": "Lazar Samardzic",
+          "team": "Serbia"
+        },
+        {
+          "number": "16",
+          "player": "Ezri Konsa",
+          "team": "England"
+        },
+        {
+          "number": "17",
+          "player": "Aurélien Tchouameni",
+          "team": "France"
+        },
+        {
+          "number": "18",
+          "player": "Cristian Roldan",
+          "team": "United States"
+        },
+        {
+          "number": "19",
+          "player": "Gonçalo Guedes",
+          "team": "Portugal"
+        },
+        {
+          "number": "20",
+          "player": "Ryan Babel",
+          "team": "Netherlands"
+        },
+        {
+          "number": "21",
+          "player": "Paolo Maldini",
+          "team": "Italy"
+        },
+        {
+          "number": "22",
+          "player": "Sergio Agüero",
+          "team": "Argentina"
+        },
+        {
+          "number": "23",
+          "player": "Tim Howard",
+          "team": "United States"
+        },
+        {
+          "number": "24",
+          "player": "Karl-Heinz Rummenigge",
+          "team": "Germany"
+        },
+        {
+          "number": "25",
+          "player": "Gabriel Batistuta",
+          "team": "Argentina"
+        },
+        {
+          "number": "26",
+          "player": "Olivier Giroud",
+          "team": "France"
+        },
+        {
+          "number": "27",
+          "player": "Mario Yepes",
+          "team": "Colombia"
+        },
+        {
+          "number": "28",
+          "player": "Jordan Morris",
+          "team": "United States"
+        },
+        {
+          "number": "29",
+          "player": "Freddie Ljungberg",
+          "team": "Sweden"
+        },
+        {
+          "number": "30",
+          "player": "Tomas Hubschman",
+          "team": "Czechia"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": null
+        },
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Orange",
+          "print_run": 49
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Select Stars Signatures",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Thibaut Courtois",
+          "team": "Belgium"
+        },
+        {
+          "number": "2",
+          "player": "Faustino Asprilla",
+          "team": "Colombia"
+        },
+        {
+          "number": "3",
+          "player": "Adam Wharton",
+          "team": "England"
+        },
+        {
+          "number": "4",
+          "player": "Josh Sargent",
+          "team": "United States"
+        },
+        {
+          "number": "5",
+          "player": "Joško Gvardiol",
+          "team": "Croatia"
+        },
+        {
+          "number": "6",
+          "player": "Gavi",
+          "team": "Spain"
+        },
+        {
+          "number": "7",
+          "player": "Benjamin Cremaschi",
+          "team": "United States"
+        },
+        {
+          "number": "8",
+          "player": "Giuliano Simeone",
+          "team": "Argentina"
+        },
+        {
+          "number": "10",
+          "player": "Luis Malagon",
+          "team": "Mexico"
+        },
+        {
+          "number": "11",
+          "player": "Giovani Lo Celso",
+          "team": "Argentina"
+        },
+        {
+          "number": "12",
+          "player": "Yasin Ayari",
+          "team": "Sweden"
+        },
+        {
+          "number": "13",
+          "player": "Yerry Mina",
+          "team": "Colombia"
+        },
+        {
+          "number": "14",
+          "player": "Luis Chavez",
+          "team": "Mexico"
+        },
+        {
+          "number": "15",
+          "player": "Dušan Vlahović",
+          "team": "Serbia"
+        },
+        {
+          "number": "16",
+          "player": "Amadou Onana",
+          "team": "Belgium"
+        },
+        {
+          "number": "17",
+          "player": "David Brooks",
+          "team": "Cymru"
+        },
+        {
+          "number": "18",
+          "player": "Michel Platini",
+          "team": "France"
+        },
+        {
+          "number": "19",
+          "player": "Romário",
+          "team": "Brazil"
+        },
+        {
+          "number": "20",
+          "player": "Mesut Özil",
+          "team": "Germany"
+        },
+        {
+          "number": "21",
+          "player": "Dennis Bergkamp",
+          "team": "Netherlands"
+        },
+        {
+          "number": "22",
+          "player": "Dirk Kuyt",
+          "team": "Netherlands"
+        },
+        {
+          "number": "23",
+          "player": "Fabio Cannavaro",
+          "team": "Italy"
+        },
+        {
+          "number": "24",
+          "player": "Leonardo Bonucci",
+          "team": "Italy"
+        },
+        {
+          "number": "25",
+          "player": "Tecatito Corona",
+          "team": "Mexico"
+        },
+        {
+          "number": "26",
+          "player": "Michael Laudrup",
+          "team": "Denmark"
+        },
+        {
+          "number": "27",
+          "player": "Edwin van der Sar",
+          "team": "Netherlands"
+        },
+        {
+          "number": "28",
+          "player": "Matej Kovar",
+          "team": "Czechia"
+        },
+        {
+          "number": "30",
+          "player": "Sergio Busquets",
+          "team": "Spain"
+        },
+        {
+          "number": "31",
+          "player": "Ángel Di María",
+          "team": "Argentina"
+        },
+        {
+          "number": "32",
+          "player": "Gary Lineker",
+          "team": "England"
+        },
+        {
+          "number": "33",
+          "player": "Uriel Antuna",
+          "team": "Mexico"
+        },
+        {
+          "number": "34",
+          "player": "Oliver Kahn",
+          "team": "Germany"
+        },
+        {
+          "number": "35",
+          "player": "Jamie Vardy",
+          "team": "England"
+        },
+        {
+          "number": "36",
+          "player": "Marc-André ter Stegen",
+          "team": "Germany"
+        },
+        {
+          "number": "37",
+          "player": "Diego Forlan",
+          "team": "Uruguay"
+        },
+        {
+          "number": "38",
+          "player": "Zinédine Zidane",
+          "team": "France"
+        },
+        {
+          "number": "39",
+          "player": "Paul Scholes",
+          "team": "England"
+        },
+        {
+          "number": "40",
+          "player": "Gerard Pique",
+          "team": "Spain"
+        },
+        {
+          "number": "41",
+          "player": "Marcio Amoroso",
+          "team": "Brazil"
+        },
+        {
+          "number": "42",
+          "player": "Carlos Tevez",
+          "team": "Argentina"
+        },
+        {
+          "number": "43",
+          "player": "Thiago Silva",
+          "team": "Brazil"
+        },
+        {
+          "number": "44",
+          "player": "Thomas Müller",
+          "team": "Germany"
+        },
+        {
+          "number": "45",
+          "player": "Carlos Vela",
+          "team": "Mexico"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": null
+        },
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Orange",
+          "print_run": 49
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Signatures",
+      "kind": "insert",
+      "relic": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Antonee Robinson",
+          "team": "United States"
+        },
+        {
+          "number": "2",
+          "player": "Emiliano Martínez",
+          "team": "Argentina"
+        },
+        {
+          "number": "3",
+          "player": "Marcus Rashford",
+          "team": "England"
+        },
+        {
+          "number": "4",
+          "player": "Deniz Undav",
+          "team": "Germany"
+        },
+        {
+          "number": "5",
+          "player": "Mikel Oyarzabal",
+          "team": "Spain"
+        },
+        {
+          "number": "6",
+          "player": "James Rodríguez",
+          "team": "Colombia"
+        },
+        {
+          "number": "7",
+          "player": "Kieffer Moore",
+          "team": "Cymru"
+        },
+        {
+          "number": "8",
+          "player": "Álvaro Morata",
+          "team": "Spain"
+        },
+        {
+          "number": "9",
+          "player": "Bradley Barcola",
+          "team": "France"
+        },
+        {
+          "number": "10",
+          "player": "Gonçalo Ramos",
+          "team": "Portugal"
+        },
+        {
+          "number": "11",
+          "player": "Kevin de Bruyne",
+          "team": "Belgium"
+        },
+        {
+          "number": "12",
+          "player": "Matty Cash",
+          "team": "Poland"
+        },
+        {
+          "number": "13",
+          "player": "Dodi Lukebakio",
+          "team": "Belgium"
+        },
+        {
+          "number": "14",
+          "player": "Borna Sosa",
+          "team": "Croatia"
+        },
+        {
+          "number": "15",
+          "player": "Ebbe Sand",
+          "team": "Denmark"
+        },
+        {
+          "number": "16",
+          "player": "Dominic Solanke",
+          "team": "England"
+        },
+        {
+          "number": "17",
+          "player": "Samuele Ricci",
+          "team": "Italy"
+        },
+        {
+          "number": "18",
+          "player": "Emile Heskey",
+          "team": "England"
+        },
+        {
+          "number": "19",
+          "player": "Jean-Pierre Papin",
+          "team": "France"
+        },
+        {
+          "number": "20",
+          "player": "Philipp Lahm",
+          "team": "Germany"
+        },
+        {
+          "number": "21",
+          "player": "Rodrigo Huescas",
+          "team": "Mexico"
+        },
+        {
+          "number": "22",
+          "player": "Arkadiusz Milik",
+          "team": "Poland"
+        },
+        {
+          "number": "23",
+          "player": "Ladislav Vizek",
+          "team": "Czechia"
+        },
+        {
+          "number": "24",
+          "player": "Luis Suárez",
+          "team": "Uruguay"
+        },
+        {
+          "number": "25",
+          "player": "Franck Ribéry",
+          "team": "France"
+        },
+        {
+          "number": "26",
+          "player": "Neymar Jr",
+          "team": "Brazil"
+        },
+        {
+          "number": "27",
+          "player": "Zico",
+          "team": "Brazil"
+        },
+        {
+          "number": "28",
+          "player": "Andrés Iniesta",
+          "team": "Spain"
+        },
+        {
+          "number": "29",
+          "player": "Ruud Gullit",
+          "team": "Netherlands"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": null
+        },
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Orange",
+          "print_run": 49
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Dual Swatches",
+      "kind": "insert",
+      "autograph": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Nico González / Thiago Almada",
+          "team": "Argentina"
+        },
+        {
+          "number": "2",
+          "player": "Gabriel / Gabriel Martinelli",
+          "team": "Brazil"
+        },
+        {
+          "number": "3",
+          "player": "Jude Bellingham / Trent Alexander-Arnold",
+          "team": "England"
+        },
+        {
+          "number": "4",
+          "player": "Mateo Retegui / Moise Kean",
+          "team": "Italy"
+        },
+        {
+          "number": "5",
+          "player": "Tijjani Reijnders / Xavi Simons",
+          "team": "Netherlands"
+        },
+        {
+          "number": "6",
+          "player": "Cristiano Ronaldo / João Félix",
+          "team": "Portugal"
+        },
+        {
+          "number": "7",
+          "player": "Dean Huijsen / Pau Cubarsi",
+          "team": "Spain"
+        },
+        {
+          "number": "8",
+          "player": "Alexander Isak / Viktor Gyökeres",
+          "team": "Sweden"
+        },
+        {
+          "number": "9",
+          "player": "Diego Luna / Jack McGlynn",
+          "team": "United States"
+        },
+        {
+          "number": "10",
+          "player": "Darwin Núñez / Federico Valverde",
+          "team": "Uruguay"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Jumbo Swatches",
+      "kind": "insert",
+      "autograph": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Franco Mastantuono",
+          "team": "Argentina"
+        },
+        {
+          "number": "2",
+          "player": "Lionel Messi",
+          "team": "Argentina"
+        },
+        {
+          "number": "3",
+          "player": "Loïs Openda",
+          "team": "Belgium"
+        },
+        {
+          "number": "4",
+          "player": "Jérémy Doku",
+          "team": "Belgium"
+        },
+        {
+          "number": "5",
+          "player": "Raphinha",
+          "team": "Brazil"
+        },
+        {
+          "number": "6",
+          "player": "Vini Jr.",
+          "team": "Brazil"
+        },
+        {
+          "number": "7",
+          "player": "Luis Díaz",
+          "team": "Colombia"
+        },
+        {
+          "number": "8",
+          "player": "Bukayo Saka",
+          "team": "England"
+        },
+        {
+          "number": "9",
+          "player": "Declan Rice",
+          "team": "England"
+        },
+        {
+          "number": "10",
+          "player": "Désiré Doué",
+          "team": "France"
+        },
+        {
+          "number": "11",
+          "player": "Ousmane Dembélé",
+          "team": "France"
+        },
+        {
+          "number": "12",
+          "player": "Joshua Kimmich",
+          "team": "Germany"
+        },
+        {
+          "number": "13",
+          "player": "Karim Adeyemi",
+          "team": "Germany"
+        },
+        {
+          "number": "14",
+          "player": "Manuel Locatelli",
+          "team": "Italy"
+        },
+        {
+          "number": "15",
+          "player": "Lautaro Martínez",
+          "team": "Argentina"
+        },
+        {
+          "number": "16",
+          "player": "Heung-Min Son",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "17",
+          "player": "Gilberto Mora",
+          "team": "Mexico"
+        },
+        {
+          "number": "18",
+          "player": "Wout Weghorst",
+          "team": "Netherlands"
+        },
+        {
+          "number": "19",
+          "player": "Virgil van Dijk",
+          "team": "Netherlands"
+        },
+        {
+          "number": "20",
+          "player": "Martin Ødegaard",
+          "team": "Norway"
+        },
+        {
+          "number": "21",
+          "player": "Erling Haaland",
+          "team": "Norway"
+        },
+        {
+          "number": "22",
+          "player": "Robert Lewandowski",
+          "team": "Poland"
+        },
+        {
+          "number": "23",
+          "player": "Cristiano Ronaldo",
+          "team": "Portugal"
+        },
+        {
+          "number": "24",
+          "player": "Bruno Fernandes",
+          "team": "Portugal"
+        },
+        {
+          "number": "25",
+          "player": "Mika Biereth",
+          "team": "Denmark"
+        },
+        {
+          "number": "26",
+          "player": "Nico Williams",
+          "team": "Spain"
+        },
+        {
+          "number": "27",
+          "player": "Lamine Yamal",
+          "team": "Spain"
+        },
+        {
+          "number": "28",
+          "player": "Alexander Isak",
+          "team": "Sweden"
+        },
+        {
+          "number": "29",
+          "player": "Viktor Gyökeres",
+          "team": "Sweden"
+        },
+        {
+          "number": "30",
+          "player": "Christian Pulisic",
+          "team": "United States"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Select Memorabilia",
+      "kind": "insert",
+      "autograph": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Nico Paz",
+          "team": "Argentina"
+        },
+        {
+          "number": "2",
+          "player": "Kevin de Bruyne",
+          "team": "Belgium"
+        },
+        {
+          "number": "3",
+          "player": "Endrick",
+          "team": "Brazil"
+        },
+        {
+          "number": "4",
+          "player": "James Rodríguez",
+          "team": "Colombia"
+        },
+        {
+          "number": "5",
+          "player": "Luka Modrić",
+          "team": "Croatia"
+        },
+        {
+          "number": "6",
+          "player": "Tomas Soucek",
+          "team": "Czechia"
+        },
+        {
+          "number": "7",
+          "player": "Mikkel Damsgaard",
+          "team": "Denmark"
+        },
+        {
+          "number": "8",
+          "player": "Harry Kane",
+          "team": "England"
+        },
+        {
+          "number": "9",
+          "player": "Marcus Thuram",
+          "team": "France"
+        },
+        {
+          "number": "10",
+          "player": "Serge Gnabry",
+          "team": "Germany"
+        },
+        {
+          "number": "11",
+          "player": "Rasmus Højlund",
+          "team": "Denmark"
+        },
+        {
+          "number": "12",
+          "player": "Nicolò Barella",
+          "team": "Italy"
+        },
+        {
+          "number": "13",
+          "player": "Min-Jae Kim",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "14",
+          "player": "Kang-in Lee",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "15",
+          "player": "Roberto Alvarado",
+          "team": "Mexico"
+        },
+        {
+          "number": "16",
+          "player": "Achraf Hakimi",
+          "team": "Morocco"
+        },
+        {
+          "number": "17",
+          "player": "Denzel Dumfries",
+          "team": "Netherlands"
+        },
+        {
+          "number": "18",
+          "player": "Jonathan Burkardt",
+          "team": "Germany"
+        },
+        {
+          "number": "19",
+          "player": "Andreas Schjelderup",
+          "team": "Norway"
+        },
+        {
+          "number": "20",
+          "player": "Jakub Moder",
+          "team": "Poland"
+        },
+        {
+          "number": "21",
+          "player": "Nuno Mendes",
+          "team": "Portugal"
+        },
+        {
+          "number": "22",
+          "player": "Nicolas Jackson",
+          "team": "Senegal"
+        },
+        {
+          "number": "23",
+          "player": "Sasa Lukic",
+          "team": "Serbia"
+        },
+        {
+          "number": "24",
+          "player": "Manu Kone",
+          "team": "France"
+        },
+        {
+          "number": "25",
+          "player": "Pedri",
+          "team": "Spain"
+        },
+        {
+          "number": "26",
+          "player": "Jules Koundé",
+          "team": "France"
+        },
+        {
+          "number": "27",
+          "player": "Noah Okafor",
+          "team": "Switzerland"
+        },
+        {
+          "number": "28",
+          "player": "Sergino Dest",
+          "team": "United States"
+        },
+        {
+          "number": "29",
+          "player": "Mathias Olivera",
+          "team": "Uruguay"
+        },
+        {
+          "number": "30",
+          "player": "Neco Williams",
+          "team": "Cymru"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Select Swatches",
+      "kind": "insert",
+      "autograph": "none",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Julián Álvarez",
+          "team": "Argentina"
+        },
+        {
+          "number": "2",
+          "player": "Arthur Theate",
+          "team": "Belgium"
+        },
+        {
+          "number": "3",
+          "player": "Richarlison",
+          "team": "Brazil"
+        },
+        {
+          "number": "4",
+          "player": "Jefferson Lerma",
+          "team": "Colombia"
+        },
+        {
+          "number": "5",
+          "player": "Ivan Perišić",
+          "team": "Croatia"
+        },
+        {
+          "number": "6",
+          "player": "Patrik Schick",
+          "team": "Czechia"
+        },
+        {
+          "number": "7",
+          "player": "Christian Eriksen",
+          "team": "Denmark"
+        },
+        {
+          "number": "8",
+          "player": "Curtis Jones",
+          "team": "England"
+        },
+        {
+          "number": "9",
+          "player": "Michael Olise",
+          "team": "France"
+        },
+        {
+          "number": "10",
+          "player": "Aleksandar Pavlović",
+          "team": "Germany"
+        },
+        {
+          "number": "11",
+          "player": "Victor Froholdt",
+          "team": "Denmark"
+        },
+        {
+          "number": "12",
+          "player": "Alessandro Bastoni",
+          "team": "Italy"
+        },
+        {
+          "number": "13",
+          "player": "Young-woo Seol",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "14",
+          "player": "Hyeon-gyu Oh",
+          "team": "Korea Republic"
+        },
+        {
+          "number": "15",
+          "player": "Johan Vasquez",
+          "team": "Mexico"
+        },
+        {
+          "number": "16",
+          "player": "Azzedine Ounahi",
+          "team": "Morocco"
+        },
+        {
+          "number": "17",
+          "player": "Donyell Malen",
+          "team": "Netherlands"
+        },
+        {
+          "number": "18",
+          "player": "Niclas Füllkrug",
+          "team": "Germany"
+        },
+        {
+          "number": "19",
+          "player": "Sander Berge",
+          "team": "Norway"
+        },
+        {
+          "number": "20",
+          "player": "Karol Swiderski",
+          "team": "Poland"
+        },
+        {
+          "number": "21",
+          "player": "João Neves",
+          "team": "Portugal"
+        },
+        {
+          "number": "22",
+          "player": "Habib Diarra",
+          "team": "Senegal"
+        },
+        {
+          "number": "23",
+          "player": "Nikola Milenkovic",
+          "team": "Serbia"
+        },
+        {
+          "number": "24",
+          "player": "Dayot Upamecano",
+          "team": "France"
+        },
+        {
+          "number": "25",
+          "player": "Mikel Oyarzabal",
+          "team": "Spain"
+        },
+        {
+          "number": "26",
+          "player": "Isak Hien",
+          "team": "Sweden"
+        },
+        {
+          "number": "27",
+          "player": "Dan Ndoye",
+          "team": "Switzerland"
+        },
+        {
+          "number": "28",
+          "player": "Max Arfsten",
+          "team": "United States"
+        },
+        {
+          "number": "29",
+          "player": "Rodrigo Bentancur",
+          "team": "Uruguay"
+        },
+        {
+          "number": "30",
+          "player": "Brennan Johnson",
+          "team": "Cymru"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Autographed Memorabilia",
+      "kind": "insert",
+      "cards": [
+        {
+          "number": "1",
+          "player": "Florian Wirtz",
+          "team": "Germany"
+        },
+        {
+          "number": "2",
+          "player": "Harry Kane",
+          "team": "England"
+        },
+        {
+          "number": "3",
+          "player": "Raphinha",
+          "team": "Brazil"
+        },
+        {
+          "number": "4",
+          "player": "Erling Haaland",
+          "team": "Norway"
+        },
+        {
+          "number": "5",
+          "player": "Robert Lewandowski",
+          "team": "Poland"
+        },
+        {
+          "number": "6",
+          "player": "Christian Pulisic",
+          "team": "United States"
+        },
+        {
+          "number": "7",
+          "player": "Kylian Mbappé",
+          "team": "France"
+        },
+        {
+          "number": "8",
+          "player": "Lionel Messi",
+          "team": "Argentina"
+        },
+        {
+          "number": "9",
+          "player": "Rafael Leão",
+          "team": "Portugal"
+        },
+        {
+          "number": "10",
+          "player": "Davide Frattesi",
+          "team": "Italy"
+        }
+      ],
+      "parallels": [
+        {
+          "name": "Blue Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Neon Purple Pulsar",
+          "print_run": null
+        },
+        {
+          "name": "Peacock",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": null
+        },
+        {
+          "name": "Purple",
+          "print_run": 99
+        },
+        {
+          "name": "Orange",
+          "print_run": 49
+        },
+        {
+          "name": "Tie-Dye",
+          "print_run": 25
+        },
+        {
+          "name": "Gold",
+          "print_run": 10
+        },
+        {
+          "name": "Green",
+          "print_run": 5
+        },
+        {
+          "name": "Black",
+          "print_run": 1
+        }
+      ]
+    }
+  ]
+}
