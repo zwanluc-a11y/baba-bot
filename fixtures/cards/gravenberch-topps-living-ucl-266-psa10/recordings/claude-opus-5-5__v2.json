@@ -1,0 +1,117 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v2",
+  "recordedAt": "2026-12-01T22:26:40.290Z",
+  "raw": {
+    "photo_check": {
+      "cards_visible_front": 1,
+      "cards_visible_back": 1,
+      "same_card_front_and_back": "yes",
+      "readable": true,
+      "issues": [
+        "back photo slightly blurred and angled; back text and card number hard to read",
+        "minor glare on slab"
+      ]
+    },
+    "scope": {
+      "is_sticker": false,
+      "is_match_attax_or_similar_game_card": false,
+      "looks_like_reprint_or_custom": false,
+      "notes": "Topps football card in a PSA slab; PSA cert 58762142 matches on front and back labels."
+    },
+    "category": {
+      "value": "football",
+      "confidence": 0.98,
+      "evidence": "Front: 'AFC AJAX', UEFA Champions League logo; back: Topps logo, 'MIDFIELDER'"
+    },
+    "manufacturer": {
+      "value": "Topps",
+      "confidence": 0.95,
+      "evidence": "PSA label 'TOPPS'; Topps logo bottom left of card back"
+    },
+    "season_or_year": {
+      "value": "2021",
+      "confidence": 0.85,
+      "evidence": "PSA label '2021'; back stats line '20/21' and 'as of 12/14/20'; copyright line not legible"
+    },
+    "set_name": {
+      "value": "Living UCL",
+      "confidence": 0.8,
+      "evidence": "PSA label '2021 TOPPS LIVING UCL'; hand-drawn retro design matches Topps Living"
+    },
+    "card_number": {
+      "value": "266",
+      "confidence": 0.85,
+      "evidence": "PSA label '#266'; back top right ball shows number, blurry but consistent"
+    },
+    "player": {
+      "value": "RYAN GRAVENBERCH",
+      "confidence": 0.98,
+      "evidence": "Front name bar, back header and PSA label"
+    },
+    "team": {
+      "value": "AFC AJAX",
+      "confidence": 0.97,
+      "evidence": "Front red banner 'AFC AJAX'; back 'Club Corner: AFC Ajax'"
+    },
+    "insert_name": {
+      "value": "",
+      "confidence": 0.85,
+      "evidence": "No insert name printed; appears to be base card (RC logo on front)"
+    },
+    "parallel_observed": {
+      "value": "base, white border, no colour parallel",
+      "confidence": 0.8,
+      "evidence": "Front shows standard white border design; label lists no parallel"
+    },
+    "serial_number": {
+      "value": "",
+      "confidence": 0.9,
+      "evidence": "No serial number visible on front or back"
+    },
+    "print_run": {
+      "value": 0,
+      "confidence": 0.9,
+      "evidence": "No print run visible"
+    },
+    "autograph": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "No signature visible on front"
+    },
+    "relic": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "No memorabilia window visible"
+    },
+    "graded": {
+      "is_graded": true,
+      "company": "PSA",
+      "grade": "10",
+      "cert_number": "58762142",
+      "confidence": 0.97,
+      "evidence": "PSA label front: 'GEM MT 10', '58762142'; same cert on back label"
+    },
+    "condition_notes": {
+      "corners": "Appear sharp through slab",
+      "edges": "Appear clean, no visible chipping",
+      "surface": "No visible scratches or creases through slab; slab glare limits detail",
+      "centering": "Front approx. 50/50 left/right and 50/50 top/bottom",
+      "summary": "Card appears in gem mint condition consistent with its PSA 10 grade.",
+      "confidence": 0.6,
+      "evidence": "Observed through slab plastic; back photo is blurred and angled"
+    }
+  },
+  "usage": {
+    "provider": "anthropic",
+    "operation": "extract",
+    "model": "claude-opus-5-5",
+    "inputTokens": 4783,
+    "outputTokens": 1552,
+    "cacheReadTokens": 3596,
+    "cacheWriteTokens": 0,
+    "costUsd": 0.0508912,
+    "durationMs": 20411
+  },
+  "servedByFallback": false
+}

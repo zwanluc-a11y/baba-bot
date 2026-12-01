@@ -1,0 +1,132 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v3",
+  "recordedAt": "2026-12-01T22:34:34.453Z",
+  "raw": {
+    "photo_check": {
+      "cards_visible_front": 1,
+      "cards_visible_back": 1,
+      "same_card_front_and_back": "yes",
+      "readable": true,
+      "issues": [
+        "back photo slightly blurred and dim; small print on card back (copyright line, card number digits) hard to read",
+        "glare on slab surface"
+      ]
+    },
+    "scope": {
+      "is_sticker": false,
+      "is_match_attax_or_similar_game_card": false,
+      "looks_like_reprint_or_custom": false,
+      "notes": "Genuine-looking Topps card in a PSA slab; PSA cert number 58762142 matches on front and back of the slab. Front shows RC logo."
+    },
+    "category": {
+      "value": "football",
+      "confidence": 0.98,
+      "evidence": "Front: 'AFC AJAX' banner and UEFA Champions League logo; back: 'MIDFIELDER'",
+      "source": "photo"
+    },
+    "manufacturer": {
+      "value": "Topps",
+      "confidence": 0.95,
+      "evidence": "PSA label '2021 TOPPS LIVING UCL'; Topps logo bottom left of card back",
+      "source": "photo"
+    },
+    "season_or_year": {
+      "value": "2021",
+      "confidence": 0.8,
+      "evidence": "PSA label '2021 TOPPS LIVING UCL'; copyright line on card back not legible; back stats show '20/21' season",
+      "source": "photo"
+    },
+    "set_name": {
+      "value": "Living UCL",
+      "confidence": 0.85,
+      "evidence": "PSA label '2021 TOPPS LIVING UCL'; card design (hand-drawn art) consistent",
+      "source": "photo"
+    },
+    "card_number": {
+      "value": "266",
+      "confidence": 0.85,
+      "evidence": "PSA label '#266'; back, top right in ball icon: number partly blurred (reads 266/206), consistent with label",
+      "source": "photo"
+    },
+    "player": {
+      "value": "RYAN GRAVENBERCH",
+      "confidence": 0.98,
+      "evidence": "Front name bar 'RYAN GRAVENBERCH'; back header; PSA label",
+      "source": "photo"
+    },
+    "team": {
+      "value": "AFC AJAX",
+      "confidence": 0.97,
+      "evidence": "Front top banner 'AFC AJAX'; back Club Corner 'AFC Ajax'",
+      "source": "photo"
+    },
+    "insert_name": {
+      "value": "",
+      "confidence": 0.85,
+      "evidence": "Base card; no insert name printed on front, back or label",
+      "source": "none"
+    },
+    "parallel_observed": {
+      "value": "standard white border, no parallel colour or foil visible",
+      "confidence": 0.8,
+      "evidence": "Front: plain white border; PSA label lists no parallel",
+      "source": "photo"
+    },
+    "serial_number": {
+      "value": "",
+      "confidence": 0.9,
+      "evidence": "No serial number visible on front or back",
+      "source": "none"
+    },
+    "print_run": {
+      "value": 0,
+      "confidence": 0.9,
+      "evidence": "No print run printed",
+      "source": "none"
+    },
+    "autograph": {
+      "value": "none",
+      "confidence": 0.97,
+      "evidence": "No signature on front; label has no auto designation",
+      "source": "photo"
+    },
+    "relic": {
+      "value": "none",
+      "confidence": 0.97,
+      "evidence": "No memorabilia window on the card",
+      "source": "photo"
+    },
+    "graded": {
+      "is_graded": true,
+      "company": "PSA",
+      "grade": "10",
+      "cert_number": "58762142",
+      "confidence": 0.97,
+      "evidence": "PSA slab label: 'GEM MT 10', cert '58762142'; same cert on back label",
+      "source": "photo"
+    },
+    "condition_notes": {
+      "corners": "Appear sharp through the slab",
+      "edges": "Appear clean, no visible whitening",
+      "surface": "No visible scratches or print lines on front; slab glare limits inspection",
+      "centering": "Front approx. 50/50 left/right and roughly 50/50 top/bottom",
+      "summary": "Card appears clean and well-centered inside a PSA 10 slab.",
+      "confidence": 0.6,
+      "evidence": "Front photo through slab, some glare; back photo dim and blurry",
+      "source": "photo"
+    }
+  },
+  "usage": {
+    "provider": "anthropic",
+    "operation": "extract",
+    "model": "claude-opus-5-5",
+    "inputTokens": 4783,
+    "outputTokens": 1804,
+    "cacheReadTokens": 4398,
+    "cacheWriteTokens": 0,
+    "costUsd": 0.0560916,
+    "durationMs": 16856
+  },
+  "servedByFallback": false
+}

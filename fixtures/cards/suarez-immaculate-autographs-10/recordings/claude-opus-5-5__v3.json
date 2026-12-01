@@ -1,0 +1,133 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v3",
+  "recordedAt": "2026-12-01T22:35:53.093Z",
+  "raw": {
+    "photo_check": {
+      "cards_visible_front": 1,
+      "cards_visible_back": 1,
+      "same_card_front_and_back": "yes",
+      "readable": true,
+      "issues": [
+        "card inside semi-rigid holder (Tcg-Store), reflections reduce detail",
+        "front serial number printed vertically and small, slightly hard to read",
+        "back photo somewhat dark"
+      ]
+    },
+    "scope": {
+      "is_sticker": false,
+      "is_match_attax_or_similar_game_card": false,
+      "looks_like_reprint_or_custom": false,
+      "notes": "Panini Immaculate Collection autograph card in a semi-rigid card saver; licensed Panini back with copyright line, no signs of a custom or reprint visible."
+    },
+    "category": {
+      "value": "football",
+      "confidence": 0.98,
+      "evidence": "Back: '2024-25 PANINI – IMMACULATE COLLECTION SOCCER', FC Barcelona crest",
+      "source": "photo"
+    },
+    "manufacturer": {
+      "value": "Panini",
+      "confidence": 0.98,
+      "evidence": "Back bottom: '2024-25 PANINI' and Panini logo, '© 2025 Panini America, Inc.'",
+      "source": "photo"
+    },
+    "season_or_year": {
+      "value": "2024-25",
+      "confidence": 0.95,
+      "evidence": "Back copyright line: '2024-25 PANINI – IMMACULATE COLLECTION SOCCER'",
+      "source": "photo"
+    },
+    "set_name": {
+      "value": "Immaculate Collection Soccer",
+      "confidence": 0.92,
+      "evidence": "Back copyright line; front logo 'IMMACULATE COLLECTION'",
+      "source": "photo"
+    },
+    "card_number": {
+      "value": "IA-LS",
+      "confidence": 0.95,
+      "evidence": "Back top: 'No. IA-LS'",
+      "source": "photo"
+    },
+    "player": {
+      "value": "LUIS SUÁREZ",
+      "confidence": 0.98,
+      "evidence": "Front bottom and back nameplate: 'LUIS SUÁREZ'",
+      "source": "photo"
+    },
+    "team": {
+      "value": "FC BARCELONA",
+      "confidence": 0.97,
+      "evidence": "Back under name: 'FC BARCELONA'; club crest on back; vertical team text on front",
+      "source": "photo"
+    },
+    "insert_name": {
+      "value": "Immaculate Autographs",
+      "confidence": 0.93,
+      "evidence": "Back bottom banner: 'IMMACULATE AUTOGRAPHS'",
+      "source": "photo"
+    },
+    "parallel_observed": {
+      "value": "blue foil accents (logo, frame lines and serial in blue)",
+      "confidence": 0.45,
+      "evidence": "Front: logo, border lines and serial printed in blue; cannot confirm from photo whether this is a named blue parallel or the standard design",
+      "source": "photo"
+    },
+    "serial_number": {
+      "value": "10/10",
+      "confidence": 0.7,
+      "evidence": "Front right side, printed vertically: appears '10/10'; small and rotated, verify with close-up",
+      "source": "photo"
+    },
+    "print_run": {
+      "value": 10,
+      "confidence": 0.7,
+      "evidence": "Denominator of front serial '/10'",
+      "source": "photo"
+    },
+    "autograph": {
+      "value": "sticker",
+      "confidence": 0.8,
+      "evidence": "Front: signature sits on a distinct rectangular clear label with a different textured sheen than the surrounding card surface",
+      "source": "photo"
+    },
+    "relic": {
+      "value": "none",
+      "confidence": 0.9,
+      "evidence": "No swatch window on front; back has no memorabilia statement, only autograph guarantee",
+      "source": "photo"
+    },
+    "graded": {
+      "is_graded": false,
+      "company": "",
+      "grade": "",
+      "cert_number": "",
+      "confidence": 0.95,
+      "evidence": "Card is in a 'Tcg-Store' semi-rigid card saver, not a grading slab",
+      "source": "photo"
+    },
+    "condition_notes": {
+      "corners": "Corners appear sharp as far as visible through the holder",
+      "edges": "Edges look clean; no obvious chipping visible through the plastic",
+      "surface": "No obvious scratches or dents visible; holder reflections limit inspection",
+      "centering": "Front roughly centered, approx. 50/50 left/right and 50/50 top/bottom; hard to judge precisely through holder",
+      "summary": "Card appears in good to near-mint condition as far as can be seen through the semi-rigid holder.",
+      "confidence": 0.4,
+      "evidence": "Assessed through plastic card saver with glare; card slightly tilted in holder",
+      "source": "photo"
+    }
+  },
+  "usage": {
+    "provider": "anthropic",
+    "operation": "extract",
+    "model": "claude-opus-5-5",
+    "inputTokens": 4783,
+    "outputTokens": 1843,
+    "cacheReadTokens": 4398,
+    "cacheWriteTokens": 0,
+    "costUsd": 0.0568716,
+    "durationMs": 17093
+  },
+  "servedByFallback": false
+}

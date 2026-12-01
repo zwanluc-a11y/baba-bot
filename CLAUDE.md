@@ -32,5 +32,13 @@ Inkoopbot voor trading cards (BabaYan Enterprise). Lees `PLAN.md` voor de archit
 - `pnpm db:migrate`: migraties
 - `docker compose up -d db`: lokale Postgres
 
+## Tests & tooling
+- DB-tests draaien op PGlite (in-memory Postgres) met de echte migraties. Docker is niet nodig voor `pnpm test`.
+- Schema gewijzigd? Draai `pnpm db:generate` en commit de nieuwe migratie in `db/migrations/`.
+- `pnpm typecheck` controleert `core/`, `adapters/`, `db/`, `scripts/` en `tests/`. Nuxt-code wordt gecontroleerd via `nuxt build`/`nuxt typecheck`.
+- De Claude-adapter wordt getest met een nep-`fetch` (zie `tests/anthropic-adapter.test.ts`). Tests doen nooit echte API-calls.
+- Eval-resultaten (`eval-results/*.json`) worden gecommit om runs over tijd te vergelijken. Opnames staan in `fixtures/cards/<slug>/recordings/`.
+
 ## Git
 - Kleine, duidelijke commits. Branch per fase (`phase-1-extraction`, …), merge na review.
+- Commitbericht: onderwerpregel, **lege regel**, dan eventuele body en trailers.

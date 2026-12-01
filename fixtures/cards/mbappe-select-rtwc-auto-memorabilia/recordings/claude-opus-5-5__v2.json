@@ -1,0 +1,117 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v2",
+  "recordedAt": "2026-12-01T22:27:20.526Z",
+  "raw": {
+    "photo_check": {
+      "cards_visible_front": 1,
+      "cards_visible_back": 1,
+      "same_card_front_and_back": "yes",
+      "readable": true,
+      "issues": [
+        "card inside magnetic holder causes minor reflections",
+        "slight angle on photos"
+      ]
+    },
+    "scope": {
+      "is_sticker": false,
+      "is_match_attax_or_similar_game_card": false,
+      "looks_like_reprint_or_custom": false,
+      "notes": "Licensed Panini autograph memorabilia card in a magnetic one-touch holder with a 'Baba Yan Enterprise' sticker on the holder (not a grading label)."
+    },
+    "category": {
+      "value": "football",
+      "confidence": 0.98,
+      "evidence": "Back copyright: 'SELECT ROAD TO FIFA WORLD CUP 2026 SOCCER'; France national team."
+    },
+    "manufacturer": {
+      "value": "Panini",
+      "confidence": 0.97,
+      "evidence": "Back: '© 2026 Panini America, Inc.' and Panini logo bottom right"
+    },
+    "season_or_year": {
+      "value": "2025-26",
+      "confidence": 0.95,
+      "evidence": "Back copyright line: '2025-26 PANINI'; front logo '25 26'"
+    },
+    "set_name": {
+      "value": "Select Road to FIFA World Cup 2026",
+      "confidence": 0.9,
+      "evidence": "Back copyright line: 'SELECT ROAD TO FIFA WORLD CUP 2026™ SOCCER'; front 'SELECT' logo and 'Road to FIFA World Cup 2026' badge"
+    },
+    "card_number": {
+      "value": "AM-KM",
+      "confidence": 0.95,
+      "evidence": "Back, top center: 'No. AM-KM'"
+    },
+    "player": {
+      "value": "Kylian Mbappé",
+      "confidence": 0.97,
+      "evidence": "Front and back nameplate: 'KYLIAN MBAPPÉ'"
+    },
+    "team": {
+      "value": "France",
+      "confidence": 0.97,
+      "evidence": "Front and back: 'FRANCE'; FFF crest on back"
+    },
+    "insert_name": {
+      "value": "",
+      "confidence": 0,
+      "evidence": "No insert name printed; autograph memorabilia card (AM prefix) but name not shown"
+    },
+    "parallel_observed": {
+      "value": "Silver Prizm, rainbow refractive finish, no colour tint",
+      "confidence": 0.65,
+      "evidence": "Back left edge printed 'PRIZM'; front shows silver/rainbow refractive sheen; colour variant judged from photo only"
+    },
+    "serial_number": {
+      "value": "",
+      "confidence": 0,
+      "evidence": "No serial number visible on front or back"
+    },
+    "print_run": {
+      "value": 0,
+      "confidence": 0,
+      "evidence": "No serial numbering visible"
+    },
+    "autograph": {
+      "value": "on_card",
+      "confidence": 0.6,
+      "evidence": "Blue ink signature on white area of front; no visible sticker edges, but holder reflection limits certainty. Back: 'The autograph is guaranteed by Panini America, Inc.'"
+    },
+    "relic": {
+      "value": "jersey",
+      "confidence": 0.85,
+      "evidence": "Front: dark blue fabric swatch in window; back: 'The enclosed authentic memorabilia is not from any specific game or event.'"
+    },
+    "graded": {
+      "is_graded": false,
+      "company": "",
+      "grade": "",
+      "cert_number": "",
+      "confidence": 0.95,
+      "evidence": "Card is in a magnetic one-touch holder with a seller sticker, not a grading slab"
+    },
+    "condition_notes": {
+      "corners": "Corners appear sharp; no obvious whitening visible through holder",
+      "edges": "Edges look clean, no visible chipping",
+      "surface": "No obvious scratches or dents visible; holder reflections may hide fine surface issues",
+      "centering": "Front approximately 50/50 left/right and 50/50 top/bottom",
+      "summary": "Card appears in clean, near mint condition as far as visible through the magnetic holder.",
+      "confidence": 0.5,
+      "evidence": "Judged through plastic holder at slight angle; fine details not resolvable"
+    }
+  },
+  "usage": {
+    "provider": "anthropic",
+    "operation": "extract",
+    "model": "claude-opus-5-5",
+    "inputTokens": 4783,
+    "outputTokens": 1792,
+    "cacheReadTokens": 3596,
+    "cacheWriteTokens": 0,
+    "costUsd": 0.055691199999999996,
+    "durationMs": 17277
+  },
+  "servedByFallback": false
+}

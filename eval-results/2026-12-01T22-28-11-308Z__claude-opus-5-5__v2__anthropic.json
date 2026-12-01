@@ -1,0 +1,1266 @@
+{
+  "stamp": "2026-12-01T22-28-11-308Z",
+  "env": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "fallbacks": true,
+    "baseURL": "https://api.anthropic.com"
+  },
+  "promptVersion": "v2",
+  "overall": 0.963963963963964,
+  "summary": [
+    {
+      "field": "category",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "manufacturer",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "season_or_year",
+      "scored": 8,
+      "correct": 7,
+      "wrong": 1,
+      "abstained": 0,
+      "accuracy": 0.875,
+      "confidentWrong": 0
+    },
+    {
+      "field": "set_name",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "card_number",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "player",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "team",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "insert_name",
+      "scored": 8,
+      "correct": 7,
+      "wrong": 0,
+      "abstained": 1,
+      "accuracy": 0.875,
+      "confidentWrong": 0
+    },
+    {
+      "field": "parallel_observed",
+      "scored": 7,
+      "correct": 7,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "serial_number",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "print_run",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "autograph",
+      "scored": 8,
+      "correct": 6,
+      "wrong": 2,
+      "abstained": 0,
+      "accuracy": 0.75,
+      "confidentWrong": 0
+    },
+    {
+      "field": "relic",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    },
+    {
+      "field": "graded",
+      "scored": 8,
+      "correct": 8,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "confidentWrong": 0
+    }
+  ],
+  "calibration": [
+    {
+      "range": [
+        0,
+        0.5
+      ],
+      "count": 1,
+      "accuracy": 1
+    },
+    {
+      "range": [
+        0.5,
+        0.8
+      ],
+      "count": 17,
+      "accuracy": 0.8235294117647058
+    },
+    {
+      "range": [
+        0.8,
+        0.95
+      ],
+      "count": 20,
+      "accuracy": 1
+    },
+    {
+      "range": [
+        0.95,
+        1
+      ],
+      "count": 57,
+      "accuracy": 1
+    }
+  ],
+  "totalCostEur": 0.40950156800000004,
+  "perCard": [
+    {
+      "slug": "dembele-chrome-sapphire-auto-orange-25",
+      "model": "claude-opus-5-5",
+      "servedByFallback": false,
+      "costEur": 0.06799904000000001,
+      "durationMs": 26827,
+      "intakeIssues": [],
+      "metrics": [
+        {
+          "name": "front.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 207.4780406964479
+        },
+        {
+          "name": "back.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 112.82180965919652
+        }
+      ],
+      "scores": [
+        {
+          "field": "category",
+          "predicted": "football",
+          "confidence": 0.99,
+          "expected": "football",
+          "outcome": "correct"
+        },
+        {
+          "field": "manufacturer",
+          "predicted": "Topps",
+          "confidence": 0.98,
+          "expected": "Topps",
+          "outcome": "correct"
+        },
+        {
+          "field": "season_or_year",
+          "predicted": "2025/26",
+          "confidence": 0.95,
+          "expected": "2025-26",
+          "outcome": "correct"
+        },
+        {
+          "field": "set_name",
+          "predicted": "Chrome Sapphire UEFA Club Competitions",
+          "confidence": 0.93,
+          "expected": [
+            "Chrome Sapphire UEFA Club Competitions",
+            "Topps Chrome Sapphire UEFA Club Competitions",
+            "Chrome Sapphire UEFA Club Competitions 2025/26"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "card_number",
+          "predicted": "CA-OD",
+          "confidence": 0.92,
+          "expected": "CA-OD",
+          "outcome": "correct"
+        },
+        {
+          "field": "player",
+          "predicted": "Ousmane Dembélé",
+          "confidence": 0.97,
+          "expected": [
+            "Ousmane Dembélé",
+            "Ousmane Dembele"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "team",
+          "predicted": "Paris Saint-Germain",
+          "confidence": 0.97,
+          "expected": [
+            "Paris Saint-Germain",
+            "PSG",
+            "Paris Saint Germain"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "insert_name",
+          "predicted": "Autograph Card",
+          "confidence": 0.6,
+          "expected": [
+            "Chrome Autographs",
+            "Autographs",
+            "Autograph Card",
+            "Autograph"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "parallel_observed",
+          "predicted": "orange sapphire border with cracked-ice/shattered pattern",
+          "confidence": 0.7,
+          "expected": [
+            "orange"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "serial_number",
+          "predicted": "07/25",
+          "confidence": 0.85,
+          "expected": "07/25",
+          "outcome": "correct"
+        },
+        {
+          "field": "print_run",
+          "predicted": 25,
+          "confidence": 0.85,
+          "expected": 25,
+          "outcome": "correct"
+        },
+        {
+          "field": "autograph",
+          "predicted": "on_card",
+          "confidence": 0.7,
+          "expected": "sticker",
+          "outcome": "wrong"
+        },
+        {
+          "field": "relic",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "graded",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        }
+      ]
+    },
+    {
+      "slug": "giggs-topps-silky-skills-1of1",
+      "model": "claude-opus-5-5",
+      "servedByFallback": false,
+      "costEur": 0.048549504,
+      "durationMs": 21387,
+      "intakeIssues": [],
+      "metrics": [
+        {
+          "name": "front.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 96.84892512754624
+        },
+        {
+          "name": "back.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 152.90704764841874
+        }
+      ],
+      "scores": [
+        {
+          "field": "category",
+          "predicted": "football",
+          "confidence": 0.98,
+          "expected": "football",
+          "outcome": "correct"
+        },
+        {
+          "field": "manufacturer",
+          "predicted": "Topps",
+          "confidence": 0.97,
+          "expected": "Topps",
+          "outcome": "correct"
+        },
+        {
+          "field": "season_or_year",
+          "predicted": "2024",
+          "confidence": 0.75,
+          "expected": "2024-25",
+          "outcome": "wrong"
+        },
+        {
+          "field": "set_name",
+          "predicted": "Decades",
+          "confidence": 0.7,
+          "expected": [
+            "Decades",
+            "Topps Decades",
+            "Decades UEFA Champions League",
+            "Topps Decades UEFA Champions League"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "card_number",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        },
+        {
+          "field": "player",
+          "predicted": "RYAN GIGGS",
+          "confidence": 0.98,
+          "expected": "Ryan Giggs",
+          "outcome": "correct"
+        },
+        {
+          "field": "team",
+          "predicted": "Manchester United",
+          "confidence": 0.97,
+          "expected": [
+            "Manchester United",
+            "Man United",
+            "Man Utd"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "insert_name",
+          "predicted": "Silky Skills",
+          "confidence": 0.85,
+          "expected": "Silky Skills",
+          "outcome": "correct"
+        },
+        {
+          "field": "parallel_observed",
+          "predicted": "gold border/background design with foil accents",
+          "confidence": 0.55,
+          "expected": [
+            "gold"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "serial_number",
+          "predicted": "1/1",
+          "confidence": 0.5,
+          "expected": "1/1",
+          "outcome": "correct"
+        },
+        {
+          "field": "print_run",
+          "predicted": 1,
+          "confidence": 0.45,
+          "expected": 1,
+          "outcome": "correct"
+        },
+        {
+          "field": "autograph",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "relic",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "graded",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        }
+      ]
+    },
+    {
+      "slug": "gravenberch-topps-living-ucl-266-psa10",
+      "model": "claude-opus-5-5",
+      "servedByFallback": false,
+      "costEur": 0.046819904,
+      "durationMs": 20411,
+      "intakeIssues": [],
+      "metrics": [
+        {
+          "name": "front.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 357.92402169592776
+        },
+        {
+          "name": "back.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 92.07125439964636
+        }
+      ],
+      "scores": [
+        {
+          "field": "category",
+          "predicted": "football",
+          "confidence": 0.98,
+          "expected": "football",
+          "outcome": "correct"
+        },
+        {
+          "field": "manufacturer",
+          "predicted": "Topps",
+          "confidence": 0.95,
+          "expected": "Topps",
+          "outcome": "correct"
+        },
+        {
+          "field": "season_or_year",
+          "predicted": "2021",
+          "confidence": 0.85,
+          "expected": [
+            "2021",
+            "2020-21"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "set_name",
+          "predicted": "Living UCL",
+          "confidence": 0.8,
+          "expected": [
+            "Living UEFA Champions League",
+            "Topps Living UEFA Champions League",
+            "Living UCL",
+            "Topps Living UCL",
+            "Living"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "card_number",
+          "predicted": "266",
+          "confidence": 0.85,
+          "expected": "266",
+          "outcome": "correct"
+        },
+        {
+          "field": "player",
+          "predicted": "RYAN GRAVENBERCH",
+          "confidence": 0.98,
+          "expected": "Ryan Gravenberch",
+          "outcome": "correct"
+        },
+        {
+          "field": "team",
+          "predicted": "AFC AJAX",
+          "confidence": 0.97,
+          "expected": [
+            "AFC Ajax",
+            "Ajax"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "insert_name",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        },
+        {
+          "field": "parallel_observed",
+          "predicted": "base, white border, no colour parallel",
+          "confidence": 0.8,
+          "expected": [],
+          "outcome": "correct"
+        },
+        {
+          "field": "serial_number",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        },
+        {
+          "field": "print_run",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        },
+        {
+          "field": "autograph",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "relic",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "graded",
+          "predicted": {
+            "company": "PSA",
+            "grade": "10",
+            "cert_number": "58762142"
+          },
+          "confidence": 0.97,
+          "expected": {
+            "company": "PSA",
+            "grade": "10",
+            "cert_number": "58762142"
+          },
+          "outcome": "correct"
+        }
+      ]
+    },
+    {
+      "slug": "mbappe-select-fifa-field-level-zebra",
+      "model": "claude-opus-5-5",
+      "servedByFallback": false,
+      "costEur": 0.050555104000000003,
+      "durationMs": 22656,
+      "intakeIssues": [],
+      "metrics": [
+        {
+          "name": "front.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 123.92744842907526
+        },
+        {
+          "name": "back.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 160.66416665809925
+        }
+      ],
+      "scores": [
+        {
+          "field": "category",
+          "predicted": "football",
+          "confidence": 0.98,
+          "expected": "football",
+          "outcome": "correct"
+        },
+        {
+          "field": "manufacturer",
+          "predicted": "Panini",
+          "confidence": 0.97,
+          "expected": "Panini",
+          "outcome": "correct"
+        },
+        {
+          "field": "season_or_year",
+          "predicted": "2024-25",
+          "confidence": 0.95,
+          "expected": "2024-25",
+          "outcome": "correct"
+        },
+        {
+          "field": "set_name",
+          "predicted": "Select FIFA Soccer",
+          "confidence": 0.9,
+          "expected": [
+            "Select FIFA",
+            "Select FIFA Soccer",
+            "Select"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "card_number",
+          "predicted": "209",
+          "confidence": 0.95,
+          "expected": "209",
+          "outcome": "correct"
+        },
+        {
+          "field": "player",
+          "predicted": "Kylian Mbappé",
+          "confidence": 0.97,
+          "expected": [
+            "Kylian Mbappé",
+            "Kylian Mbappe"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "team",
+          "predicted": "Real Madrid",
+          "confidence": 0.95,
+          "expected": "Real Madrid",
+          "outcome": "correct"
+        },
+        {
+          "field": "insert_name",
+          "predicted": "Field Level",
+          "confidence": 0.8,
+          "expected": [
+            "Field Level"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "parallel_observed",
+          "predicted": "zebra pattern prizm (black/white stripe border with gold/silver shimmer)",
+          "confidence": 0.75,
+          "expected": [
+            "zebra"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "serial_number",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        },
+        {
+          "field": "print_run",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        },
+        {
+          "field": "autograph",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "relic",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "graded",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        }
+      ]
+    },
+    {
+      "slug": "mbappe-select-rtwc-auto-memorabilia",
+      "model": "claude-opus-5-5",
+      "servedByFallback": false,
+      "costEur": 0.051235904,
+      "durationMs": 17277,
+      "intakeIssues": [],
+      "metrics": [
+        {
+          "name": "front.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 227.14814599645388
+        },
+        {
+          "name": "back.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 141.16953210651155
+        }
+      ],
+      "scores": [
+        {
+          "field": "category",
+          "predicted": "football",
+          "confidence": 0.98,
+          "expected": "football",
+          "outcome": "correct"
+        },
+        {
+          "field": "manufacturer",
+          "predicted": "Panini",
+          "confidence": 0.97,
+          "expected": "Panini",
+          "outcome": "correct"
+        },
+        {
+          "field": "season_or_year",
+          "predicted": "2025-26",
+          "confidence": 0.95,
+          "expected": "2025-26",
+          "outcome": "correct"
+        },
+        {
+          "field": "set_name",
+          "predicted": "Select Road to FIFA World Cup 2026",
+          "confidence": 0.9,
+          "expected": [
+            "Select Road to FIFA World Cup 2026",
+            "Select Road to FIFA World Cup",
+            "Select Road to FIFA World Cup 2026 Soccer"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "card_number",
+          "predicted": "AM-KM",
+          "confidence": 0.95,
+          "expected": "AM-KM",
+          "outcome": "correct"
+        },
+        {
+          "field": "player",
+          "predicted": "Kylian Mbappé",
+          "confidence": 0.97,
+          "expected": [
+            "Kylian Mbappé",
+            "Kylian Mbappe"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "team",
+          "predicted": "France",
+          "confidence": 0.97,
+          "expected": [
+            "France",
+            "Frankrijk"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "insert_name",
+          "predicted": null,
+          "confidence": 0,
+          "expected": [
+            "Autograph Memorabilia",
+            "Autographed Memorabilia"
+          ],
+          "outcome": "abstained"
+        },
+        {
+          "field": "parallel_observed",
+          "predicted": "Silver Prizm, rainbow refractive finish, no colour tint",
+          "confidence": 0.65,
+          "expected": [
+            "silver"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "serial_number",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        },
+        {
+          "field": "print_run",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        },
+        {
+          "field": "autograph",
+          "predicted": "on_card",
+          "confidence": 0.6,
+          "expected": "sticker",
+          "outcome": "wrong"
+        },
+        {
+          "field": "relic",
+          "predicted": "jersey",
+          "confidence": 0.85,
+          "expected": "jersey",
+          "outcome": "correct"
+        },
+        {
+          "field": "graded",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        }
+      ]
+    },
+    {
+      "slug": "reijnders-chrome-sapphire-black-10-psa10",
+      "model": "claude-opus-5-5",
+      "servedByFallback": false,
+      "costEur": 0.050297504,
+      "durationMs": 22083,
+      "intakeIssues": [],
+      "metrics": [
+        {
+          "name": "front.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 274.35685796605713
+        },
+        {
+          "name": "back.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 288.51018112121125
+        }
+      ],
+      "scores": [
+        {
+          "field": "category",
+          "predicted": "football",
+          "confidence": 0.98,
+          "expected": "football",
+          "outcome": "correct"
+        },
+        {
+          "field": "manufacturer",
+          "predicted": "Topps",
+          "confidence": 0.97,
+          "expected": "Topps",
+          "outcome": "correct"
+        },
+        {
+          "field": "season_or_year",
+          "predicted": "2024-25",
+          "confidence": 0.92,
+          "expected": "2024-25",
+          "outcome": "correct"
+        },
+        {
+          "field": "set_name",
+          "predicted": "Chrome Sapphire UEFA Club Competitions",
+          "confidence": 0.72,
+          "expected": [
+            "Chrome Sapphire UEFA Club Competitions",
+            "Topps Chrome Sapphire UEFA Club Competitions",
+            "Sapphire UCC",
+            "Topps Sapphire UCC"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "card_number",
+          "predicted": "139",
+          "confidence": 0.97,
+          "expected": "139",
+          "outcome": "correct"
+        },
+        {
+          "field": "player",
+          "predicted": "Tijjani Reijnders",
+          "confidence": 0.98,
+          "expected": "Tijjani Reijnders",
+          "outcome": "correct"
+        },
+        {
+          "field": "team",
+          "predicted": "AC Milan",
+          "confidence": 0.97,
+          "expected": [
+            "AC Milan",
+            "Milan"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "insert_name",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        },
+        {
+          "field": "parallel_observed",
+          "predicted": "black border with shattered/crystal refractor pattern visible at bottom",
+          "confidence": 0.75,
+          "expected": [
+            "black"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "serial_number",
+          "predicted": "04/10",
+          "confidence": 0.8,
+          "expected": "04/10",
+          "outcome": "correct"
+        },
+        {
+          "field": "print_run",
+          "predicted": 10,
+          "confidence": 0.88,
+          "expected": 10,
+          "outcome": "correct"
+        },
+        {
+          "field": "autograph",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "relic",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "graded",
+          "predicted": {
+            "company": "PSA",
+            "grade": "10",
+            "cert_number": "138733963"
+          },
+          "confidence": 0.97,
+          "expected": {
+            "company": "PSA",
+            "grade": "10",
+            "cert_number": "138733963"
+          },
+          "outcome": "correct"
+        }
+      ]
+    },
+    {
+      "slug": "suarez-immaculate-autographs-10",
+      "model": "claude-opus-5-5",
+      "servedByFallback": false,
+      "costEur": 0.048475904,
+      "durationMs": 15189,
+      "intakeIssues": [],
+      "metrics": [
+        {
+          "name": "front.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 126.78577028249025
+        },
+        {
+          "name": "back.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 169.40128107678373
+        }
+      ],
+      "scores": [
+        {
+          "field": "category",
+          "predicted": "football",
+          "confidence": 0.98,
+          "expected": "football",
+          "outcome": "correct"
+        },
+        {
+          "field": "manufacturer",
+          "predicted": "Panini",
+          "confidence": 0.97,
+          "expected": "Panini",
+          "outcome": "correct"
+        },
+        {
+          "field": "season_or_year",
+          "predicted": "2024-25",
+          "confidence": 0.95,
+          "expected": "2024-25",
+          "outcome": "correct"
+        },
+        {
+          "field": "set_name",
+          "predicted": "Immaculate Collection Soccer",
+          "confidence": 0.93,
+          "expected": [
+            "Immaculate Collection",
+            "Immaculate Collection Soccer",
+            "Immaculate"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "card_number",
+          "predicted": "IA-LS",
+          "confidence": 0.95,
+          "expected": "IA-LS",
+          "outcome": "correct"
+        },
+        {
+          "field": "player",
+          "predicted": "LUIS SUÁREZ",
+          "confidence": 0.97,
+          "expected": [
+            "Luis Suárez",
+            "Luis Suarez"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "team",
+          "predicted": "FC BARCELONA",
+          "confidence": 0.96,
+          "expected": [
+            "FC Barcelona",
+            "Barcelona"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "insert_name",
+          "predicted": "Immaculate Autographs",
+          "confidence": 0.94,
+          "expected": "Immaculate Autographs",
+          "outcome": "correct"
+        },
+        {
+          "field": "parallel_observed",
+          "predicted": "blue foil accents (name, logo, frame lines) on white/blue design",
+          "confidence": 0.45,
+          "outcome": "skipped"
+        },
+        {
+          "field": "serial_number",
+          "predicted": "10/10",
+          "confidence": 0.7,
+          "expected": "10/10",
+          "outcome": "correct"
+        },
+        {
+          "field": "print_run",
+          "predicted": 10,
+          "confidence": 0.7,
+          "expected": 10,
+          "outcome": "correct"
+        },
+        {
+          "field": "autograph",
+          "predicted": "sticker",
+          "confidence": 0.75,
+          "expected": "sticker",
+          "outcome": "correct"
+        },
+        {
+          "field": "relic",
+          "predicted": "none",
+          "confidence": 0.9,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "graded",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        }
+      ]
+    },
+    {
+      "slug": "yamal-select-fifa-field-level-camo-30",
+      "model": "claude-opus-5-5",
+      "servedByFallback": false,
+      "costEur": 0.045568704,
+      "durationMs": 13018,
+      "intakeIssues": [],
+      "metrics": [
+        {
+          "name": "front.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 98.09225192496285
+        },
+        {
+          "name": "back.jpg",
+          "width": 1500,
+          "height": 2000,
+          "sharpness": 90.80913290961402
+        }
+      ],
+      "scores": [
+        {
+          "field": "category",
+          "predicted": "football",
+          "confidence": 0.98,
+          "expected": "football",
+          "outcome": "correct"
+        },
+        {
+          "field": "manufacturer",
+          "predicted": "Panini",
+          "confidence": 0.98,
+          "expected": "Panini",
+          "outcome": "correct"
+        },
+        {
+          "field": "season_or_year",
+          "predicted": "2024-25",
+          "confidence": 0.97,
+          "expected": "2024-25",
+          "outcome": "correct"
+        },
+        {
+          "field": "set_name",
+          "predicted": "Select FIFA Soccer",
+          "confidence": 0.93,
+          "expected": [
+            "Select FIFA",
+            "Select FIFA Soccer",
+            "Select"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "card_number",
+          "predicted": "221",
+          "confidence": 0.97,
+          "expected": "221",
+          "outcome": "correct"
+        },
+        {
+          "field": "player",
+          "predicted": "Lamine Yamal",
+          "confidence": 0.98,
+          "expected": "Lamine Yamal",
+          "outcome": "correct"
+        },
+        {
+          "field": "team",
+          "predicted": "Spain",
+          "confidence": 0.96,
+          "expected": [
+            "Spain",
+            "Spanje"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "insert_name",
+          "predicted": "Field Level",
+          "confidence": 0.75,
+          "expected": [
+            "Field Level"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "parallel_observed",
+          "predicted": "blue and white camo pattern prizm border",
+          "confidence": 0.7,
+          "expected": [
+            "camo"
+          ],
+          "outcome": "correct"
+        },
+        {
+          "field": "serial_number",
+          "predicted": "18/30",
+          "confidence": 0.95,
+          "expected": "18/30",
+          "outcome": "correct"
+        },
+        {
+          "field": "print_run",
+          "predicted": 30,
+          "confidence": 0.95,
+          "expected": 30,
+          "outcome": "correct"
+        },
+        {
+          "field": "autograph",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "relic",
+          "predicted": "none",
+          "confidence": 0.95,
+          "expected": "none",
+          "outcome": "correct"
+        },
+        {
+          "field": "graded",
+          "predicted": null,
+          "confidence": 0,
+          "expected": null,
+          "outcome": "correct"
+        }
+      ]
+    }
+  ]
+}
