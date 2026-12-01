@@ -113,7 +113,8 @@ function findCards(set: ChecklistSet, ext: Extraction): CardHit[] {
   for (const subset of set.subsets) {
     for (const card of subset.cards) {
       const playerSim = player ? similarity(player, card.player) : 0
-      if (num && card.number && normCardNumber(card.number) === num) byNumber.push({ subset, card, how: 'number', playerSim })
+      const numbers = [card.number, card.printed_number].filter((x): x is string => !!x).map(normCardNumber)
+      if (num && numbers.includes(num)) byNumber.push({ subset, card, how: 'number', playerSim })
       else if (playerSim >= 0.8) byPlayer.push({ subset, card, how: 'player', playerSim })
     }
   }
@@ -122,9 +123,24 @@ function findCards(set: ChecklistSet, ext: Extraction): CardHit[] {
   // must fit what the photo shows: an autographed or relic card cannot be a plain base card.
   const hits = byNumber.length ? byNumber : byPlayer.filter((h) => fitsFeatures(h.subset, ext))
   const insert = ext.insert_name.value
-  const rank = (h: CardHit) =>
-    h.playerSim + 1.5 * (insert && h.subset.name ? similarity(insert, h.subset.name) : 0) + prefixFit(num, h.subset.name)
+  const subsetSim = (sub: ChecklistSubset) =>
+    insert ? Math.max(0, ...[sub.name, ...(sub.aliases ?? [])].filter((x): x is string => !!x).map((n) => similarity(insert, n))) : 0
+  const prefix = (sub: ChecklistSubset) => Math.max(0, ...[sub.name, ...(sub.aliases ?? [])].map((n) => prefixFit(num, n)))
+  const rank = (h: CardHit) => h.playerSim + 1.5 * subsetSim(h.subset) + prefix(h.subset)
   return hits.sort((a, b) => rank(b) - rank(a))
+}
+
+function printedNumber(hit: CardHit, ext: Extraction): string | null {
+  if (hit.card.printed_number) return hit.card.printed_number
+  if (hit.how === 'player' && ext.card_number.value && ext.card_number.confidence >= 0.5) return normCardNumber(ext.card_number.value)
+  return hit.card.number
+}
+
+const COLOURS = ['gold', 'orange', 'red', 'blue', 'green', 'purple', 'pink', 'black', 'silver', 'yellow', 'white', 'bronze', 'platinum', 'ruby', 'sapphire', 'emerald', 'teal', 'aqua']
+
+function colours(text: string): string[] {
+  const words = new Set(normText(text).split(' '))
+  return COLOURS.filter((c) => words.has(c))
 }
 
 const SIGNED = /signature|signed|autograph|ink/i
@@ -155,12 +171,12 @@ function observedPrintRun(ext: Extraction): number | null {
   return ext.print_run.value ?? null
 }
 
-function scoreVariants(subset: ChecklistSubset, ext: Extraction): VariantCandidate[] {
+function scoreVariants(subset: ChecklistSubset, card: ChecklistCard, ext: Extraction): VariantCandidate[] {
   const text = [ext.parallel_observed.value, ext.parallel_observed.evidence].filter(Boolean).join(' ')
   const pr = observedPrintRun(ext)
   const prConf = ext.print_run.confidence
   const variants: { parallel: ChecklistParallel | null; printRun: number | null }[] = []
-  if (subset.has_base_version !== false) variants.push({ parallel: null, printRun: subset.base_print_run ?? null })
+  if (subset.has_base_version !== false) variants.push({ parallel: null, printRun: card.print_run ?? subset.base_print_run ?? null })
   for (const p of subset.parallels) variants.push({ parallel: p, printRun: p.print_run })
 
   return variants
@@ -189,6 +205,13 @@ function scoreVariants(subset: ChecklistSubset, ext: Extraction): VariantCandida
         const cov = text ? Math.max(...words.map((w) => tokenCoverage(w, text))) : 0
         score += 0.4 * cov
         if (cov > 0) reasons.push(`finish words match ${(cov * 100).toFixed(0)}%`)
+        // A clearly seen colour that differs from the parallel's colour counts against it.
+        const own = colours(words.join(' '))
+        const seen = colours(text)
+        if (own.length && seen.length && !own.some((c) => seen.includes(c))) {
+          score -= 0.2
+          reasons.push(`seen ${seen.join('/')} ≠ ${own.join('/')}`)
+        }
       } else {
         // Base version: no colour words expected.
         const colourish = /\b(gold|orange|red|blue|green|purple|pink|black|silver|camo|zebra|refractor|prizm|sapphire|wave|shimmer)\b/.test(
@@ -254,7 +277,7 @@ export function matchChecklist(ext: Extraction, sets: ChecklistSet[], cfg: Cfg):
   }
 
   // 3. Variant.
-  const candidates = scoreVariants(hit.subset, ext)
+  const candidates = scoreVariants(hit.subset, hit.card, ext)
   const top = candidates[0]
   const second = candidates[1]
   let status: MatchResult['status'] = 'matched'
@@ -294,7 +317,8 @@ export function matchChecklist(ext: Extraction, sets: ChecklistSet[], cfg: Cfg):
     manufacturer: set.manufacturer,
     season: set.season,
     setName: set.name,
-    number: hit.card.number,
+    // The code printed on the card is what buyers search for (choice confirmed by BabaYan).
+    number: printedNumber(hit, ext),
     player: hit.card.player,
     team: hit.card.team ?? ext.team.value,
     rookie: hit.card.rookie ?? false,
