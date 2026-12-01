@@ -19,7 +19,7 @@ Inkoopbot voor trading cards (BabaYan Enterprise). Lees `PLAN.md` voor de archit
 - Bedragen in **euro-centen als integer** (`*_cents`) in DB en logica. Pas in de UI formatteren.
 - Alle drempels, percentages en termijnen komen uit de config (`core/config`, versioned in `config_versions`). Nooit hardcoden.
 - Een nieuwe categorie komt in `core/categories/<naam>/` en wordt geregistreerd in `registry.ts`. De plugin levert ook `formatCanonicalName`.
-- Checklistdata: `data/checklists/<categorie>/*.json` (formaat in `core/checklist/types.ts`). Alleen bekende feiten, verzin geen kaarten of parallels. De matcher (`core/checklist/match.ts`) kiest uitsluitend uit de checklist; bij twijfel: vlag + fotoverzoek.
+- Checklistdata: zie `data/checklists/README.md`. Collectosk-imports (`pnpm checklist:import`) nooit met de hand bewerken; correcties en weergavenamen in `data/checklists/overrides/`. Alleen bekende feiten, verzin geen kaarten of parallels. De matcher (`core/checklist/match.ts`) kiest uitsluitend uit de checklist; bij twijfel: vlag + fotoverzoek.
 - Extractie-prompts zijn versioned (`PROMPT_VERSION`). Na een wijziging: eval draaien en de resultaten vergelijken.
 - Claude API: officiële SDK `@anthropic-ai/sdk`, model uit env (`VISION_MODEL`, standaard `claude-opus-5-5`), structured outputs via `output_config.format`, adaptive thinking (staat standaard aan), effort instelbaar, server-side fallback bij een refusal. Controleer bij twijfel de actuele docs.
 - Teksten voor gebruikers: Nederlands als hoofdtaal, Engels als tweede taal. Elk bod bevat "onder voorbehoud van controle bij ontvangst".
@@ -31,6 +31,7 @@ Inkoopbot voor trading cards (BabaYan Enterprise). Lees `PLAN.md` voor de archit
 - `pnpm test`: Vitest
 - `pnpm eval [--live]`: eval op `fixtures/cards/` (zonder `--live` met replay, gratis)
 - `pnpm db:migrate`: migraties
+- `pnpm checklist:import [--url …]`: Collectosk-checklists importeren (beleefd, met cache)
 - `docker compose up -d db`: lokale Postgres
 
 ## Tests & tooling

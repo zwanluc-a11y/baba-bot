@@ -1,5 +1,5 @@
 # Collectosk set pages to import (one URL per line). Permission confirmed by BabaYan 2026-12-01.
-# Output goes to data/checklists-import/collectosk/*.json (NOT loaded by the matcher until reviewed).
+# Output: data/checklists/football/collectosk/*.json (overwritten on re-import; corrections go in data/checklists/overrides/).
 https://www.collectosk.com/2025-26-topps-chrome-sapphire-edition-uefa-club-competitions-soccer-cards/
 https://www.collectosk.com/2024-25-topps-chrome-sapphire-edition-uefa-club-competitions-soccer-cards/
 https://www.collectosk.com/2025-26-panini-select-road-to-fifa-world-cup-2026-soccer-cards/

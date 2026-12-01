@@ -1,11 +1,11 @@
 /**
  * Import Collectosk checklists into local JSON (permission confirmed by BabaYan, 2026-12-01).
  *
- *   pnpm checklist:import                     # all URLs in data/checklists-import/collectosk/sets.txt
+ *   pnpm checklist:import                     # all URLs in data/checklists/football/collectosk/sets.txt
  *   pnpm checklist:import --url <set page>    # one page
  *
- * Writes data/checklists-import/collectosk/<slug>.json. These files are NOT used by the matcher
- * until reviewed and moved/merged into data/checklists/. Polite: ≥ 3 s between requests, 7-day cache.
+ * Writes data/checklists/football/collectosk/<slug>.json (overwritten on re-import: never edit by hand,
+ * put corrections in data/checklists/overrides/). Polite: ≥ 3 s between requests, 7-day cache.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
@@ -14,7 +14,7 @@ import { CollectoskClient } from '../adapters/checklist/collectosk/client.ts'
 import { parseCollectoskPage } from '../adapters/checklist/collectosk/parse.ts'
 import { checklistSetSchema } from '../core/checklist/types.ts'
 
-const OUT = path.resolve('data/checklists-import/collectosk')
+const OUT = path.resolve('data/checklists/football/collectosk')
 const { values: args } = parseArgs({ options: { url: { type: 'string' } } })
 
 const urls = args.url

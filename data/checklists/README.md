@@ -1,13 +1,24 @@
 # Checklistdata
 
-Eén JSON-bestand per set: `data/checklists/<categorie>/<seizoen>-<fabrikant>-<set>.json`.
-Formaat: zie `core/checklist/types.ts` (gevalideerd bij het laden; een fout bestand faalt direct).
+```
+data/checklists/
+  football/
+    collectosk/*.json      # import uit Collectosk (pnpm checklist:import), NIET met de hand bewerken
+    collectosk/sets.txt    # welke Collectosk-pagina's geïmporteerd worden
+    2021-topps-living-ucl.json   # handmatige set (geen bruikbare Collectosk-pagina)
+  overrides/
+    football/*.json        # onze correctielaag, overleeft elke herimport
+```
 
-- Vul alleen in wat je zeker weet. `partial: true` = niet de hele set staat erin.
-- `subsets`: de base set (`name: null`) en inserts. Per subset: kaarten (`number`, `player`, `team`, `rookie`) en parallels (`name`, `print_run`, `finish_hint`).
-- `autograph` per subset (`sticker` / `on_card` / `none`) als dat vaststaat: dit wint van een onzekere foto.
-- `name: null` bij een parallel = bestaat, maar naam onbekend (bijv. de goud 1/1 van Giggs).
-- `base_print_run`: als de "gewone" versie van een subset al genummerd is (bijv. Immaculate Autographs /10).
+**Bronvolgorde** (bevestigd door BabaYan, 2026-12-01):
+1. Collectosk bepaalt welke sets, kaarten, parallels en oplages bestaan (toestemming bevestigd).
+2. Overrides vullen aan en corrigeren: weergavenamen (hoe kaarten verkocht en gezocht worden; de
+   bronnaam blijft als alias), feiten die de bron niet heeft (sticker/on-card), en fouten in de
+   bron (met een `note` waarom).
+3. In de canonieke naam staat de code die op de kaart gedrukt staat (#AM-KM), niet het volgnummer
+   van de bron. Gebruik `printed_number` in een override als het model de code niet kan lezen.
 
-De huidige sets bevatten alleen de kaarten uit de evaluatieset. Een import uit Collectosk
-(toestemming bevestigd) vult ze later aan; die moet dezelfde structuur opleveren.
+Formaten: sets in `core/checklist/types.ts`, overrides in `core/checklist/overrides.ts`. Een
+override die geen set, subset, parallel of kaart vindt, faalt bij het laden: typefouten vallen op.
+
+Vul alleen in wat je zeker weet. `partial: true` = niet de hele set staat erin.

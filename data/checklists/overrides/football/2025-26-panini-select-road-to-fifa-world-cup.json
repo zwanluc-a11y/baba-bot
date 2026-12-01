@@ -1,0 +1,36 @@
+{
+  "match": {
+    "manufacturer": "Panini",
+    "season": "2025-26",
+    "name": "Select Road to FIFA World Cup 2026"
+  },
+  "display_name": "Select Road to FIFA World Cup",
+  "aliases": [
+    "Select Road to FIFA World Cup 2026 Soccer",
+    "Panini Select Road to FIFA World Cup"
+  ],
+  "subsets": [
+    {
+      "subset": "Autographed Memorabilia",
+      "display_name": "Autograph Memorabilia",
+      "autograph": "sticker",
+      "add_parallels": [
+        {
+          "name": "Silver Prizm",
+          "print_run": null,
+          "finish_hint": "silver prizm",
+          "aliases": [
+            "Silver"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "player": "Kylian Mbappé",
+          "printed_number": "AM-KM"
+        }
+      ],
+      "note": "Collectosk mist de Silver Prizm-parallel en nummert '7' i.p.v. 'AM-KM'. Bevestigd door BabaYan, 2026-12-01."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "match": {
+    "manufacturer": "Panini",
+    "season": "2024-25",
+    "name": "Immaculate Collection"
+  },
+  "aliases": [
+    "Immaculate Collection Soccer",
+    "Panini Immaculate Collection",
+    "Immaculate"
+  ],
+  "subsets": [
+    {
+      "subset": "Immaculate Autographs",
+      "autograph": "sticker",
+      "cards": [
+        {
+          "player": "Luis Suárez",
+          "printed_number": "IA-LS",
+          "print_run": 10
+        }
+      ],
+      "note": "Collectosk noemt Suárez /49 en /10 = Gold. De kaart van BabaYan is 10/10 en geen Gold: gewone versie /10. Bevestigd door BabaYan, 2026-12-01."
+    }
+  ]
+}
