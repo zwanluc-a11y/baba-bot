@@ -4,15 +4,28 @@
     "category": "football",
     "manufacturer": "Panini",
     "season_or_year": "2024-25",
-    "set_name": ["Immaculate Collection", "Immaculate Collection Soccer", "Immaculate"],
+    "set_name": [
+      "Immaculate Collection",
+      "Immaculate Collection Soccer",
+      "Immaculate"
+    ],
     "card_number": "IA-LS",
-    "player": ["Luis Suárez", "Luis Suarez"],
-    "team": ["FC Barcelona", "Barcelona"],
+    "player": [
+      "Luis Suárez",
+      "Luis Suarez"
+    ],
+    "team": [
+      "FC Barcelona",
+      "Barcelona"
+    ],
     "insert_name": "Immaculate Autographs",
     "serial_number": "10/10",
     "print_run": 10,
     "relic": "none",
-    "graded": null
+    "graded": null,
+    "autograph": "sticker",
+    "parallel": null
   },
-  "notes": "TE BEVESTIGEN: autograph (lijkt sticker: rechthoekig glanzend vlak rond de handtekening), exacte parallelnaam (blauw /10?). Serienummer staat verticaal en klein op de voorkant."
+  "notes": "Bevestigd door BabaYan: sticker auto, geen aparte parallelnaam (standaardversie /10).",
+  "canonical_name": "2024-25 Panini Immaculate Collection #IA-LS Luis Suárez Immaculate Autographs /10"
 }

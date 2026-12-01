@@ -4,17 +4,30 @@
     "category": "football",
     "manufacturer": "Panini",
     "season_or_year": "2024-25",
-    "set_name": ["Select FIFA", "Select FIFA Soccer", "Select"],
+    "set_name": [
+      "Select FIFA",
+      "Select FIFA Soccer",
+      "Select"
+    ],
     "card_number": "209",
-    "player": ["Kylian Mbappé", "Kylian Mbappe"],
+    "player": [
+      "Kylian Mbappé",
+      "Kylian Mbappe"
+    ],
     "team": "Real Madrid",
-    "insert_name": ["Field Level"],
-    "parallel_observed_keywords": ["zebra"],
+    "insert_name": [
+      "Field Level"
+    ],
+    "parallel_observed_keywords": [
+      "zebra"
+    ],
     "serial_number": null,
     "print_run": null,
     "autograph": "none",
     "relic": "none",
-    "graded": null
+    "graded": null,
+    "parallel": "Zebra"
   },
-  "notes": "TE BEVESTIGEN: exacte parallelnaam ('Zebra Prizm'?). Tweede Mbappé in de set: goede test dat het model kaarten niet door elkaar haalt."
+  "notes": "Bevestigd door BabaYan: parallel 'Zebra', niet genummerd.",
+  "canonical_name": "2024-25 Panini Select FIFA #209 Kylian Mbappé Field Level Zebra"
 }
