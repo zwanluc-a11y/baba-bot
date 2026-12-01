@@ -30,10 +30,19 @@ export const appConfigSchema = z.object({
     useAdjacentForIndicative: z.boolean(),
   }),
   newSetWeeks: z.number().int().nonnegative(),
-  fx: z.object({ nlCorrectionFactor: z.number().positive() }),
+  fx: z.object({
+    /** Multiplier on converted foreign prices for the Dutch market (e.g. 0.9 = 10% lower). */
+    nlCorrectionFactor: z.number().positive(),
+    /** Currencies the correction applies to (EUR comps are already Dutch/European market). */
+    correctCurrencies: z.array(z.enum(['USD', 'GBP'])),
+  }),
   grading: z.object({
     psa10ToRawFactor: z.number().positive(),
     requireGoodCondition: z.boolean(),
+    /** Words in the condition notes that rule out "good condition". */
+    conditionRedFlags: z.array(z.string()),
+    /** Minimum PSA 10 comps for the ratio. */
+    minPsa10Comps: z.number().int().positive(),
   }),
   submission: z.object({ maxCardsForAutoOffer: z.number().int().positive() }),
   intake: z.object({
@@ -96,8 +105,13 @@ export const defaultConfig: AppConfig = appConfigSchema.parse({
   rounding: { toNearestCents: 500, direction: 'down' },
   comps: { windowDays: 90, minExact: 3, useAdjacentForIndicative: true },
   newSetWeeks: 6,
-  fx: { nlCorrectionFactor: 0.9 },
-  grading: { psa10ToRawFactor: 3, requireGoodCondition: true },
+  fx: { nlCorrectionFactor: 0.9, correctCurrencies: ['USD', 'GBP'] },
+  grading: {
+    psa10ToRawFactor: 3,
+    requireGoodCondition: true,
+    conditionRedFlags: ['crease', 'ding', 'dent', 'scratch', 'whitening', 'soft corner', 'rounded', 'chipping', 'off-center', 'off center', 'print line', 'stain', 'bend'],
+    minPsa10Comps: 2,
+  },
   submission: { maxCardsForAutoOffer: 10 },
   intake: { minShortEdgePx: 600, minSharpness: 60 },
   extraction: { minFieldConfidence: 0.5, maxConfidenceSellerNoteOnly: 0.6 },
