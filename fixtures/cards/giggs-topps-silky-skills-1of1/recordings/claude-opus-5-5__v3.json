@@ -1,0 +1,133 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v3",
+  "recordedAt": "2026-12-01T22:34:17.397Z",
+  "raw": {
+    "photo_check": {
+      "cards_visible_front": 1,
+      "cards_visible_back": 1,
+      "same_card_front_and_back": "yes",
+      "readable": true,
+      "issues": [
+        "Card photographed inside a magnetic holder; slight glare and reduced sharpness",
+        "Serial number in top right of front is small and faint gold foil, hard to read with certainty",
+        "No close-ups of corners/edges"
+      ]
+    },
+    "scope": {
+      "is_sticker": false,
+      "is_match_attax_or_similar_game_card": false,
+      "looks_like_reprint_or_custom": false,
+      "notes": "Topps football trading card in an Ultra Pro magnetic one-touch holder; official Topps and UEFA Champions League copyright lines on back."
+    },
+    "category": {
+      "value": "football",
+      "confidence": 0.98,
+      "evidence": "Ryan Giggs, Manchester United, UEFA Champions League logos",
+      "source": "photo"
+    },
+    "manufacturer": {
+      "value": "Topps",
+      "confidence": 0.97,
+      "evidence": "front top left 'Topps' logo; back bottom left 'Topps' logo and copyright line",
+      "source": "photo"
+    },
+    "season_or_year": {
+      "value": "2024",
+      "confidence": 0.85,
+      "evidence": "back copyright line: '® & © 2024 The Topps Company, Inc.'",
+      "source": "photo"
+    },
+    "set_name": {
+      "value": "Decades",
+      "confidence": 0.75,
+      "evidence": "front top left logo reads 'Topps DECADES' with UEFA Champions League logo below; full product name not printed",
+      "source": "photo"
+    },
+    "card_number": {
+      "value": "",
+      "confidence": 0,
+      "evidence": "no card number visible on front or back",
+      "source": "none"
+    },
+    "player": {
+      "value": "RYAN GIGGS",
+      "confidence": 0.98,
+      "evidence": "front nameplate and back top: 'RYAN GIGGS'",
+      "source": "photo"
+    },
+    "team": {
+      "value": "Manchester United",
+      "confidence": 0.97,
+      "evidence": "back: 'Club: Manchester United' and club crest",
+      "source": "photo"
+    },
+    "insert_name": {
+      "value": "Silky Skills",
+      "confidence": 0.6,
+      "evidence": "front, below name: 'SILKY SKILLS'; unclear whether this is an insert name or a player caption",
+      "source": "photo"
+    },
+    "parallel_observed": {
+      "value": "gold background/border with black squiggle and geometric pattern, gold foil serial",
+      "confidence": 0.45,
+      "evidence": "front design is gold toned; cannot tell from photo whether this is a gold parallel or the standard design; any refractor sheen not visible through holder",
+      "source": "photo"
+    },
+    "serial_number": {
+      "value": "1/1",
+      "confidence": 0.6,
+      "evidence": "front top right, small faint gold foil stamp appears to read '1/1'; close-up needed to confirm",
+      "source": "photo"
+    },
+    "print_run": {
+      "value": 1,
+      "confidence": 0.6,
+      "evidence": "derived from faint serial '1/1' on front top right",
+      "source": "photo"
+    },
+    "autograph": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "no signature on front or back",
+      "source": "photo"
+    },
+    "relic": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "no relic window or material on card",
+      "source": "photo"
+    },
+    "graded": {
+      "is_graded": false,
+      "company": "",
+      "grade": "",
+      "cert_number": "",
+      "confidence": 0.97,
+      "evidence": "card in Ultra Pro magnetic one-touch holder, not a grading slab",
+      "source": "photo"
+    },
+    "condition_notes": {
+      "corners": "Corners appear reasonably sharp through the holder; no close-up available",
+      "edges": "Edges look generally clean; a white area on the right border of the back near mid-height could be a design element, reflection or edge wear",
+      "surface": "Back shows a thin white line/scratch in the black area right of center above the crest; front surface hard to judge through holder plastic",
+      "centering": "Front roughly 50/50 left/right and top/bottom as far as visible; card sits slightly tilted in holder",
+      "summary": "Card appears in good condition overall, with a possible thin scratch on the back; inspection outside the holder is needed.",
+      "confidence": 0.4,
+      "evidence": "photos taken through magnetic holder at slight angle with glare; no corner close-ups",
+      "source": "photo"
+    }
+  },
+  "usage": {
+    "provider": "anthropic",
+    "operation": "extract",
+    "model": "claude-opus-5-5",
+    "inputTokens": 4783,
+    "outputTokens": 2020,
+    "cacheReadTokens": 4398,
+    "cacheWriteTokens": 0,
+    "costUsd": 0.060411599999999996,
+    "durationMs": 18873
+  },
+  "servedByFallback": false
+}

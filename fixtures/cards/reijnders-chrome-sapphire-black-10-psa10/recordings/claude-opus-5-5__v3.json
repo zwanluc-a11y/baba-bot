@@ -1,0 +1,133 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v3",
+  "recordedAt": "2026-12-01T22:35:35.810Z",
+  "raw": {
+    "photo_check": {
+      "cards_visible_front": 1,
+      "cards_visible_back": 1,
+      "same_card_front_and_back": "yes",
+      "readable": true,
+      "issues": [
+        "photos taken at an angle",
+        "serial number on front is faint/partly hard to read against the background",
+        "slab reflections limit close condition inspection"
+      ]
+    },
+    "scope": {
+      "is_sticker": false,
+      "is_match_attax_or_similar_game_card": false,
+      "looks_like_reprint_or_custom": false,
+      "notes": "PSA-graded Topps Chrome football card; cert number 138733963 matches on front and back label."
+    },
+    "category": {
+      "value": "football",
+      "confidence": 0.98,
+      "evidence": "AC Milan player, UEFA Champions League logos front and back",
+      "source": "photo"
+    },
+    "manufacturer": {
+      "value": "Topps",
+      "confidence": 0.98,
+      "evidence": "front 'Topps Chrome' logo; back 'topps' logo and copyright line; PSA label 'TOPPS'",
+      "source": "photo"
+    },
+    "season_or_year": {
+      "value": "2024-25",
+      "confidence": 0.92,
+      "evidence": "PSA label '2024-25'; back copyright line '© 2025 The Topps Company'",
+      "source": "photo"
+    },
+    "set_name": {
+      "value": "Sapphire UCC",
+      "confidence": 0.8,
+      "evidence": "PSA label '2024-25 TOPPS SAPPHIRE UCC'; front shows Topps Chrome logo and sapphire-style shattered pattern",
+      "source": "photo"
+    },
+    "card_number": {
+      "value": "139",
+      "confidence": 0.97,
+      "evidence": "back, purple circle: '139'; PSA label '#139'",
+      "source": "photo"
+    },
+    "player": {
+      "value": "Tijani Reijnders",
+      "confidence": 0.98,
+      "evidence": "front bottom 'TIJANI REIJNDERS'; back top; PSA label",
+      "source": "photo"
+    },
+    "team": {
+      "value": "AC Milan",
+      "confidence": 0.97,
+      "evidence": "back: 'AC MILAN • MIDFIELDER'; Milan crest on front",
+      "source": "photo"
+    },
+    "insert_name": {
+      "value": "",
+      "confidence": 0.8,
+      "evidence": "no insert name printed; base design with card number 139",
+      "source": "none"
+    },
+    "parallel_observed": {
+      "value": "Black parallel: black background/border with sapphire shattered-prism pattern along bottom",
+      "confidence": 0.85,
+      "evidence": "PSA label 'BLACK'; front shows black design with crystal/shatter foil pattern near the bottom",
+      "source": "photo"
+    },
+    "serial_number": {
+      "value": "04/10",
+      "confidence": 0.75,
+      "evidence": "front, lower left next to Milan crest: gold foil '04/10', first digit faint",
+      "source": "photo"
+    },
+    "print_run": {
+      "value": 10,
+      "confidence": 0.88,
+      "evidence": "front serial '/10'",
+      "source": "photo"
+    },
+    "autograph": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "no signature visible on front",
+      "source": "photo"
+    },
+    "relic": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "no memorabilia window visible",
+      "source": "photo"
+    },
+    "graded": {
+      "is_graded": true,
+      "company": "PSA",
+      "grade": "10",
+      "cert_number": "138733963",
+      "confidence": 0.97,
+      "evidence": "PSA slab label front 'GEM MT 10', cert '138733963'; same cert on back label",
+      "source": "photo"
+    },
+    "condition_notes": {
+      "corners": "appear sharp through the slab",
+      "edges": "appear clean, no visible chipping",
+      "surface": "no visible scratches or print lines; slab reflections limit inspection",
+      "centering": "approx. 50/50 left/right and 50/50 top/bottom, hard to judge exactly due to angle",
+      "summary": "Card appears clean and well centered inside a PSA 10 slab; photos are angled so fine detail cannot be confirmed.",
+      "confidence": 0.6,
+      "evidence": "front and back photos through slab, taken at an angle",
+      "source": "photo"
+    }
+  },
+  "usage": {
+    "provider": "anthropic",
+    "operation": "extract",
+    "model": "claude-opus-5-5",
+    "inputTokens": 4783,
+    "outputTokens": 1962,
+    "cacheReadTokens": 4398,
+    "cacheWriteTokens": 0,
+    "costUsd": 0.0592516,
+    "durationMs": 17845
+  },
+  "servedByFallback": false
+}

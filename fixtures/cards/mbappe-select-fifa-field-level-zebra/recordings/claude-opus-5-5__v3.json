@@ -1,0 +1,132 @@
+{
+  "model": "claude-opus-5-5",
+  "promptVersion": "v3",
+  "recordedAt": "2026-12-01T22:34:57.830Z",
+  "raw": {
+    "photo_check": {
+      "cards_visible_front": 1,
+      "cards_visible_back": 1,
+      "same_card_front_and_back": "yes",
+      "readable": true,
+      "issues": [
+        "card inside semi-rigid card saver, slight reflection over surface",
+        "dim, warm lighting limits condition assessment"
+      ]
+    },
+    "scope": {
+      "is_sticker": false,
+      "is_match_attax_or_similar_game_card": false,
+      "looks_like_reprint_or_custom": false,
+      "notes": "Licensed Panini card with full copyright line and FIFA licensing on back; in a semi-rigid card saver, not graded."
+    },
+    "category": {
+      "value": "football",
+      "confidence": 0.99,
+      "evidence": "back: '2024-25 PANINI – SELECT FIFA SOCCER', Real Madrid player",
+      "source": "photo"
+    },
+    "manufacturer": {
+      "value": "Panini",
+      "confidence": 0.98,
+      "evidence": "back: Panini logo and '© 2025 Panini America, Inc.'",
+      "source": "photo"
+    },
+    "season_or_year": {
+      "value": "2024-25",
+      "confidence": 0.97,
+      "evidence": "back copyright line '2024-25 PANINI'; front logo '24 25'",
+      "source": "photo"
+    },
+    "set_name": {
+      "value": "Select FIFA Soccer",
+      "confidence": 0.95,
+      "evidence": "back copyright line 'SELECT FIFA SOCCER'; front 'SELECT' logo",
+      "source": "photo"
+    },
+    "card_number": {
+      "value": "209",
+      "confidence": 0.96,
+      "evidence": "back, top left: 'No. 209'",
+      "source": "photo"
+    },
+    "player": {
+      "value": "KYLIAN MBAPPÉ",
+      "confidence": 0.98,
+      "evidence": "front and back nameplate",
+      "source": "photo"
+    },
+    "team": {
+      "value": "REAL MADRID",
+      "confidence": 0.98,
+      "evidence": "front and back under name; Real Madrid crest on back",
+      "source": "photo"
+    },
+    "insert_name": {
+      "value": "Field Level",
+      "confidence": 0.8,
+      "evidence": "back, bottom center: 'FIELD LEVEL' (Select base-set tier/subset)",
+      "source": "photo"
+    },
+    "parallel_observed": {
+      "value": "zebra pattern prizm (black/white zebra-stripe border with gold shimmer)",
+      "confidence": 0.8,
+      "evidence": "front: zebra-stripe border with prismatic shimmer; back top right: 'PRIZM'",
+      "source": "photo"
+    },
+    "serial_number": {
+      "value": "",
+      "confidence": 0.85,
+      "evidence": "no stamped serial visible on front or back",
+      "source": "none"
+    },
+    "print_run": {
+      "value": 0,
+      "confidence": 0.85,
+      "evidence": "no serial numbering visible",
+      "source": "none"
+    },
+    "autograph": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "no signature on front or back",
+      "source": "photo"
+    },
+    "relic": {
+      "value": "none",
+      "confidence": 0.95,
+      "evidence": "no memorabilia window on front or back",
+      "source": "photo"
+    },
+    "graded": {
+      "is_graded": false,
+      "company": "",
+      "grade": "",
+      "cert_number": "",
+      "confidence": 0.95,
+      "evidence": "card in semi-rigid card saver (embossed text on holder), not a grading slab",
+      "source": "photo"
+    },
+    "condition_notes": {
+      "corners": "appear sharp, no obvious whitening visible through holder",
+      "edges": "look clean; minor detail obscured by holder",
+      "surface": "no obvious scratches or creases visible; small light speck near 'FIELD LEVEL' on back, possibly debris on holder",
+      "centering": "front roughly 50/50 left/right and 50/50 top/bottom; back roughly 52/48 left/right, 50/50 top/bottom (estimate)",
+      "summary": "Card appears in clean, near-mint-looking condition, but holder reflection and lighting limit a close assessment.",
+      "confidence": 0.55,
+      "evidence": "front and back photos through card saver, moderate resolution",
+      "source": "photo"
+    }
+  },
+  "usage": {
+    "provider": "anthropic",
+    "operation": "extract",
+    "model": "claude-opus-5-5",
+    "inputTokens": 4783,
+    "outputTokens": 1736,
+    "cacheReadTokens": 4398,
+    "cacheWriteTokens": 0,
+    "costUsd": 0.0547316,
+    "durationMs": 23188
+  },
+  "servedByFallback": false
+}
