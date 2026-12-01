@@ -3,6 +3,7 @@ import { LocalJsonChecklistProvider } from '../adapters/checklist/local-json.ts'
 import { EcbFxProvider } from '../adapters/fx/ecb.ts'
 import { MockFxProvider } from '../adapters/fx/mock.ts'
 import { prepareForVision } from '../adapters/image/sharp-image.ts'
+import { EbaySoldProvider } from '../adapters/prices/ebay.ts'
 import { MockPriceProvider } from '../adapters/prices/mock.ts'
 import { LocalPhotoStorage } from '../adapters/storage/local.ts'
 import { createVisionProvider, visionEnvFromProcess } from '../adapters/vision/index.ts'
@@ -20,6 +21,12 @@ export function depsFromEnv(db: AnyDb, queue: JobQueue): PipelineDeps {
     .filter(Boolean)
     .map((p) => {
       if (p === 'mock') return new MockPriceProvider(path.resolve('fixtures/prices'))
+      if (p === 'ebay')
+        return new EbaySoldProvider({
+          clientId: process.env.EBAY_CLIENT_ID ?? '',
+          clientSecret: process.env.EBAY_CLIENT_SECRET ?? '',
+          marketplaces: (process.env.EBAY_MARKETPLACES ?? 'EBAY_US').split(',').map((m) => m.trim()),
+        })
       throw new Error(`Unknown price provider "${p}" (real providers follow once API keys exist)`)
     })
   return {
