@@ -84,7 +84,11 @@ export function parseCollectoskPage(html: string, url: string, category = 'footb
   if (!season) warnings.push('no season in title')
 
   const start = html.indexOf('id="checklist"')
-  if (start < 0) throw new Error(`Collectosk: no #checklist section on ${url}`)
+  if (start < 0) {
+    const legacy = parseLegacyChecklist(html)
+    if (legacy) return { set: { category, manufacturer, season, name, aliases: [], release_date: parseReleaseDate(html), source: `collectosk ${url}`, partial: false, subsets: legacy.subsets }, tabs: legacy.tabs, warnings: [...warnings, 'legacy page layout'] }
+    throw new Error(`Collectosk: no checklist section on ${url}`)
+  }
   const end = html.indexOf('id="latest', start)
   const checklist = html.slice(start, end > 0 ? end : undefined)
 
@@ -154,4 +158,73 @@ export function parseCollectoskPage(html: string, url: string, category = 'footb
     tabs,
     warnings,
   }
+}
+
+/**
+ * Older Collectosk pages (≈ up to 2021-22): Kadence tabs (Base / Inserts / Autographs /
+ * Memorabilia / Teams), <h3> per subset, parallels as <li><strong>Name – /N</strong>, cards as
+ * paragraph lines "18 Diogo Jota (Portugal)". The "Teams" tab repeats the same cards and is skipped.
+ */
+const LEGACY_TAB_KIND: Record<string, { kind: 'base' | 'insert'; auto: boolean; relic: boolean } | null> = {
+  base: { kind: 'base', auto: false, relic: false },
+  inserts: { kind: 'insert', auto: false, relic: false },
+  autographs: { kind: 'insert', auto: true, relic: false },
+  memorabilia: { kind: 'insert', auto: false, relic: true },
+  'autographs & memorabilia': { kind: 'insert', auto: true, relic: true },
+  teams: null,
+}
+
+function parseLegacyChecklist(html: string): { subsets: ChecklistSubset[]; tabs: Record<string, string[]> } | null {
+  const at = html.search(/<h2[^>]*>\s*Checklist\s*<\/h2>/i)
+  if (at < 0) return null
+  const seg = html.slice(at)
+  const titles = [...seg.matchAll(/<span class="kt-title-text"[^>]*>([\s\S]*?)<\/span>/g)].map((m) => decode(m[1]!.replace(/<[^>]+>/g, '')).trim())
+  const panels = seg.split(/<div class="wp-block-kadence-tab kt-tab-inner-content kt-inner-tab-(\d+)[^"]*"[^>]*>/)
+  if (panels.length < 3) return null
+  const subsets: ChecklistSubset[] = []
+  const tabs: Record<string, string[]> = {}
+  for (let i = 1; i < panels.length; i += 2) {
+    const title = titles[Number(panels[i]) - 1] ?? `tab ${panels[i]}`
+    const kind = LEGACY_TAB_KIND[title.toLowerCase()]
+    if (kind === null) continue // Teams view: duplicates
+    const meta = kind ?? { kind: 'insert' as const, auto: /autograph|signature/i.test(title), relic: /memorabilia|relic|swatch|kit/i.test(title) }
+    tabs[title] = []
+    let body = panels[i + 1] ?? ''
+    const stop = body.search(/<h2[^>]*>/)
+    if (stop >= 0) body = body.slice(0, stop)
+    for (const block of body.split(/<h3[^>]*>/).slice(1)) {
+      const name = decode(block.slice(0, block.indexOf('</h3>')).replace(/<[^>]+>/g, '')).trim()
+      if (!name) continue
+      tabs[title]!.push(name)
+      const parallels = [...block.matchAll(/<li[^>]*>\s*<strong>([\s\S]*?)<\/strong>/g)]
+        .map((m) => parseParallel(m[1]!))
+        .filter((p): p is NonNullable<typeof p> => !!p)
+      const lines = [...block.matchAll(/<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/g)]
+        .flatMap((m) => m[1]!.split(/<br\s*\/?>/i))
+        .map((l) => l.trim())
+        .filter((l) => l && !/^<strong>/i.test(l))
+      const cards = lines
+        .map((l) => parseCardEntry(l))
+        .filter((c): c is NonNullable<typeof c> => !!c && (c.number !== null || c.team !== undefined))
+      if (!cards.length) continue
+      const printRuns = [...new Set(cards.map((c) => c.printRun))]
+      const isBase = meta.kind === 'base' && /^base( set)?$/i.test(name)
+      subsets.push({
+        name: isBase ? null : name,
+        kind: meta.kind,
+        ...(meta.auto ? {} : { autograph: 'none' as const }),
+        ...(meta.relic ? {} : { relic: 'none' as const }),
+        ...(printRuns.length === 1 && printRuns[0] ? { base_print_run: printRuns[0] } : {}),
+        cards: cards.map((c) => ({
+          number: c.number,
+          player: c.player,
+          ...(c.team ? { team: c.team } : {}),
+          ...(c.rookie || /\bRC\b/.test(c.player) ? { rookie: true } : {}),
+          ...(c.printRun && printRuns.length > 1 ? { print_run: c.printRun } : {}),
+        })),
+        parallels: parallels.map((p) => ({ name: p.name, print_run: p.print_run })),
+      })
+    }
+  }
+  return subsets.length ? { subsets, tabs } : null
 }
